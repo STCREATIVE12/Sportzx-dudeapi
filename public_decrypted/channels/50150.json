@@ -1,30 +1,42 @@
 [
   {
-    "api": "cdb7927eb5f63195e53e9f51f9054918:6b584bcedb9c9c4932c344a71066aa22",
-    "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sv1bx9yw5/out/v1/26b74e9137124b068661c7ef0737af55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-    "logo": "https://eu-west-2.graphassets.com/A8GWmnWu9Qnm5RDdmqFaKz/hV82a315RyeeBrtjZUVh",
-    "title": "NFL GAMEPASS FHD",
-    "type": "1"
+    "name": "HD SERVER",
+    "link": "https://taifood-blog.asia/embed/nbl/2026-12-02/adl-pnx",
+    "scheme": 0,
+    "api": "",
+    "tokenApi": {
+      "url": "",
+      "api": "https://taifood-blog.asia/embed/nbl/2026-12-02/adl-pnx",
+      "type": "embed",
+      "link_key": "playback_url",
+      "default_string": "N8x7Y%m+6n",
+      "request_type": "get",
+      "request_body_type": "text",
+      "ip_api": "https://api.ipify.org/"
+    },
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "title": "HD SERVER",
+    "type": "2"
   },
   {
+    "name": "SD SERVER",
+    "link": "https://taifood-blog.asia/embed/nbl/2026-12-02/adl-pnx_540p",
+    "scheme": 0,
     "api": "",
-    "link": "https://chatgpt.hereisman.net/playlist/60758/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-    "logo": "",
-    "title": "DUDE Tv Live",
-    "type": "0"
-  },
-  {
-    "api": "",
-    "link": "http://193.47.62.59/hls/G6666AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-    "logo": "",
-    "title": "LOW QUALITY",
-    "type": "0"
-  },
-  {
-    "api": "",
-    "link": "https://taifood-blog.asia/embed/nfl/2026-11-22/tb-det",
-    "logo": "",
-    "title": "NFL LIVE [FHD]",
+    "tokenApi": {
+      "url": "",
+      "api": "https://taifood-blog.asia/embed/nbl/2026-12-02/adl-pnx_540p",
+      "type": "embed",
+      "link_key": "playback_url",
+      "default_string": "N8x7Y%m+6n",
+      "request_type": "get",
+      "request_body_type": "text",
+      "ip_api": "https://api.ipify.org/"
+    },
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "title": "SD SERVER",
     "type": "2"
   }
 ]
