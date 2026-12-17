@@ -127,8 +127,8 @@
       "eventName": "AEW Dynamite",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 01:00:00 +0000",
-      "endTime": "2026/12/17 03:30:00 +0000"
+      "startTime": "2026/12/24 01:00:00 +0000",
+      "endTime": "2026/12/24 03:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -340,8 +340,8 @@
       "eventType": "null",
       "eventBanner": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 08:00:00 +0000",
-      "endTime": "2026/12/17 16:00:00 +0000"
+      "startTime": "2026/12/18 08:00:00 +0000",
+      "endTime": "2026/12/18 16:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -399,61 +399,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "ESPN SPORTS FHD",
       "TSN SPORTS FHD",
-      "TSN4 SPORTS FHD",
+      "TSN 3 SPORTS FHD",
       "SKY SPORTS DE FHD",
-      "ESPN DEPORTES FHD",
-      "ESPN MNF HD",
-      "ESPN MNF FHD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "SERVER 3 HD",
-      "LOW QUALITY"
+      "SporTV BR FHD"
     ],
     "formatsNew": [
-      {
-        "title": "ESPN SPORTS FHD",
-        "logo": ""
-      },
       {
         "title": "TSN SPORTS FHD",
         "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
       },
       {
-        "title": "TSN4 SPORTS FHD",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+        "title": "TSN 3 SPORTS FHD",
+        "logo": ""
       },
       {
         "title": "SKY SPORTS DE FHD",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVqp1Plsy44x_6pIyvUttdbXc5LMugRMGfldjYKQbI9X_X7txzS2d7WPph"
       },
       {
-        "title": "ESPN DEPORTES FHD",
-        "logo": ""
-      },
-      {
-        "title": "ESPN MNF HD",
-        "logo": ""
-      },
-      {
-        "title": "ESPN MNF FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 3 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "SporTV BR FHD",
         "logo": ""
       }
     ]
@@ -588,8 +553,8 @@
       "eventName": "International League T20",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 14:30:00 +0000",
-      "endTime": "2026/12/17 18:15:00 +0000"
+      "startTime": "2026/12/18 14:30:00 +0000",
+      "endTime": "2026/12/18 18:15:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -634,6 +599,62 @@
       },
       {
         "title": "UNITE8 SPORTS (IND)",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50034,
+    "title": "Murray St. vs Illinois State",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Murray St.",
+      "teamB": "Illinois State",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/41201/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/86780/image",
+      "eventName": "Murray State Racers vs Illinois State Redbirds",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/17 23:00:00 +0000",
+      "endTime": "2026/12/18 01:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50042,
+    "title": "Liberty vs Coppin St.",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Liberty",
+      "teamB": "Coppin St.",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/101873/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/101897/image",
+      "eventName": "Liberty Flames vs Coppin State Eagles",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 02:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
         "logo": ""
       }
     ]
@@ -685,11 +706,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "TSN SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "TSN SPORTS FHD",
         "logo": ""
       }
     ]
@@ -709,6 +730,90 @@
       "isHot": "0",
       "startTime": "2026/12/18 02:00:00 +0000",
       "endTime": "2026/12/18 05:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50052,
+    "title": "Nebraska vs Mount St Mary's",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Nebraska",
+      "teamB": "Mount St Mary's",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/86762/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/86808/image",
+      "eventName": "Nebraska Cornhuskers vs Mount St Mary's Mountaineers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 02:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50053,
+    "title": "Texas A&M vs Holy Cross",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Texas A&M",
+      "teamB": "Holy Cross",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34605/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/89126/image",
+      "eventName": "Texas A&M Aggies vs Holy Cross Crusaders",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 02:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50054,
+    "title": "UAB vs Middle Tennessee St.",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "UAB",
+      "teamB": "Middle Tennessee St.",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/49848/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/86754/image",
+      "eventName": "Uab Blazers vs Middle Tennessee State Blue Raiders",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:30:00 +0000",
+      "endTime": "2026/12/18 03:20:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -786,20 +891,20 @@
     ]
   },
   {
-    "id": 50070,
-    "title": "West Indies W vs Pakistan W",
+    "id": 50064,
+    "title": "Duke vs Grambling St.",
     "image": "o",
-    "cat": "Cricket",
+    "cat": "NCAA",
     "eventInfo": {
-      "teamA": "WI-W",
-      "teamB": "PAK-W",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-      "eventName": "West Indies Women vs Pakistan Women",
+      "teamA": "Duke",
+      "teamB": "Grambling St.",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34622/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/101901/image",
+      "eventName": "Duke Blue Devils vs Grambling St Tigers",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 18:00:00 +0000",
-      "endTime": "2026/12/18 01:30:00 +0000"
+      "startTime": "2026/12/18 01:00:00 +0000",
+      "endTime": "2026/12/18 03:50:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -832,11 +937,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PREMIER SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PREMIER SPORTS FHD",
         "logo": ""
       }
     ]
@@ -1000,11 +1105,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PREMIER SPORTS FHD",
+      "SKY SPORTS MIX FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PREMIER SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS MIX FHD",
         "logo": ""
       }
     ]
@@ -1136,49 +1246,85 @@
     ]
   },
   {
-    "id": 50086,
-    "title": "Indian Super League",
+    "id": 50087,
+    "title": "Houston Baptist vs Nicholls St.",
     "image": "o",
-    "cat": "ISL",
+    "cat": "NCAA",
     "eventInfo": {
-      "teamA": "ISL",
-      "teamB": "ISL",
-      "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "eventName": "Indian Super League",
+      "teamA": "Houston Baptist",
+      "teamB": "Nicholls St.",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/236873/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/86834/image",
+      "eventName": "Houston Baptist Huskies vs Nicholls State Colonels",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 14:00:00 +0000",
-      "endTime": "2026/12/17 16:05:00 +0000"
+      "startTime": "2026/12/18 01:30:00 +0000",
+      "endTime": "2026/12/18 04:20:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SonyLiv - FHD",
-      "SonyLiv (ENG)",
-      "SonyLiv (HIN)",
-      "SonyLiv (BEN)",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SonyLiv - FHD",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50088,
+    "title": "Iowa Hawkeyes vs Bethune-Cookman",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Iowa Hawkeyes",
+      "teamB": "Bethune-Cookman",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/86816/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/88918/image",
+      "eventName": "Iowa Hawkeyes vs Bethune-Cookman Wildcats",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 02:00:00 +0000",
+      "endTime": "2026/12/18 04:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "SonyLiv (ENG)",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50089,
+    "title": "Oklahoma vs Jackson State",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Oklahoma",
+      "teamB": "Jackson State",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34624/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/88336/image",
+      "eventName": "Oklahoma Sooners vs Jackson State Tigers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 02:00:00 +0000",
+      "endTime": "2026/12/18 04:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "SonyLiv (HIN)",
-        "logo": ""
-      },
-      {
-        "title": "SonyLiv (BEN)",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
@@ -1196,18 +1342,43 @@
       "eventName": "Real Ávila CF vs Real Madrid",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/17 20:00:00 +0000",
       "endTime": "2026/12/17 22:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PREMIER SPORTS FHD",
+      "FANCODE FHD",
+      "DAZN DE FHD",
+      "ESPN DEPORTES FHD",
+      "DUDE Tv TV+ HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PREMIER SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "FANCODE FHD",
+        "logo": ""
+      },
+      {
+        "title": "DAZN DE FHD",
+        "logo": ""
+      },
+      {
+        "title": "ESPN DEPORTES FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1231,11 +1402,41 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "beIN ENGLISH FHD",
+      "SKY SPORT PL FHD",
+      "CBS SPORTS FHD",
+      "FANCODE FHD",
+      "NOVA SPORTS FHD",
+      "DUDE Tv TV+ HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "beIN ENGLISH FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORT PL FHD",
+        "logo": ""
+      },
+      {
+        "title": "CBS SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "FANCODE FHD",
+        "logo": ""
+      },
+      {
+        "title": "NOVA SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1260,11 +1461,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1281,7 +1487,7 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
       "eventName": "New Zealand Women vs Bangladesh Women",
       "eventType": "null",
-      "eventBanner": "https://wsrv.nl/?url=https://tikolu.net/i/xdvdd",
+      "eventBanner": "null",
       "isHot": "0",
       "startTime": "2026/12/17 22:00:00 +0000",
       "endTime": "2026/12/18 05:30:00 +0000"
@@ -1289,12 +1495,12 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "TNT SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
-        "logo": ""
+        "title": "TNT SPORTS FHD",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
       }
     ]
   },
@@ -1317,11 +1523,36 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN SPORTS FHD",
+      "PARAMOUNT+ FHD",
+      "TNT SPORTS FHD",
+      "DUDE Tv TV+ HD",
+      "SonyLiv (Asia)",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "TNT SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "SonyLiv (Asia)",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1345,11 +1576,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN SPORTS FHD",
+      "PARAMOUNT+ FHD",
+      "SonyLiv (Asia)",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "SonyLiv (Asia)",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1373,11 +1619,31 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN SPORTS FHD",
+      "PARAMOUNT+ FHD",
+      "SPORT 1 CZ FHD",
+      "SonyLiv (Asia)",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "SPORT 1 CZ FHD",
+        "logo": ""
+      },
+      {
+        "title": "SonyLiv (Asia)",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1401,11 +1667,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "TNT SPORTS FHD",
+      "PREMIER SPORTS FHD",
+      "DUDE Tv TV+ HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "TNT SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PREMIER SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1429,11 +1710,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN SPORTS FHD",
+      "PARAMOUNT+ FHD",
+      "SonyLiv (Asia)",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "SonyLiv (Asia)",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1457,11 +1753,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN SPORTS FHD",
+      "PARAMOUNT+ FHD",
+      "SonyLiv (Asia)",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "SonyLiv (Asia)",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1485,11 +1796,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1513,11 +1829,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "SPORT 2 CZ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "SPORT 2 CZ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1541,11 +1867,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "TNT SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "TNT SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1569,11 +1905,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1597,11 +1938,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1625,11 +1971,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1653,11 +2004,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1681,11 +2037,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1709,11 +2070,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1737,11 +2103,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1765,11 +2136,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1793,11 +2169,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1821,11 +2202,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "beIN SPORTS FHD",
+      "beIN XTRA ES FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "beIN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "beIN XTRA ES FHD",
         "logo": ""
       }
     ]
@@ -1849,11 +2235,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "beIN ENGLISH FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "beIN ENGLISH FHD",
         "logo": ""
       }
     ]
@@ -1877,11 +2263,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "beIN SPORTS FHD",
+      "beIN ESPNAOL FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "beIN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "beIN ESPNAOL FHD",
         "logo": ""
       }
     ]
@@ -1905,11 +2296,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv TV+ HD",
+      "DUDE Tv Live",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1933,11 +2339,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv TV+ HD",
+      "DUDE Tv Live",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1957,77 +2378,6 @@
       "isHot": "0",
       "startTime": "2026/12/17 17:45:00 +0000",
       "endTime": "2026/12/17 19:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50153,
-    "title": "Al-Hilal vs Abha",
-    "image": "o",
-    "cat": "Pro League 🇸🇦",
-    "eventInfo": {
-      "teamA": "Al-Hilal",
-      "teamB": "Abha",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/168090/image",
-      "eventName": "Al-Hilal vs Abha",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/17 16:00:00 +0000",
-      "endTime": "2026/12/17 18:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "FOX DEPORTES",
-      "FOX SOCCER+ HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "FOX DEPORTES",
-        "logo": ""
-      },
-      {
-        "title": "FOX SOCCER+ HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50154,
-    "title": "Al-Riyadh vs Al-Ittihad",
-    "image": "o",
-    "cat": "Pro League 🇸🇦",
-    "eventInfo": {
-      "teamA": "Al-Riyadh",
-      "teamB": "Al-Ittihad",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-      "eventName": "Al-Riyadh vs Al-Ittihad",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/17 14:45:00 +0000",
-      "endTime": "2026/12/17 16:50:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -2059,8 +2409,8 @@
       "eventName": "Darts Live - WM",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 12:45:00 +0000",
-      "endTime": "2026/12/17 16:30:00 +0000"
+      "startTime": "2026/12/17 19:15:00 +0000",
+      "endTime": "2026/12/17 23:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -2117,8 +2467,8 @@
       "eventName": "SNOOKER vs SNOOKER",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 13:00:00 +0000",
-      "endTime": "2026/12/17 16:30:00 +0000"
+      "startTime": "2026/12/17 19:00:00 +0000",
+      "endTime": "2026/12/17 22:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -2176,11 +2526,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2204,11 +2554,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2232,11 +2582,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
