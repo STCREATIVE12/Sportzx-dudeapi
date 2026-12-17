@@ -159,43 +159,28 @@
   },
   {
     "id": 50007,
-    "title": "Hobart Hurricanes vs Brisbane Heat",
+    "title": "Melbourne Stars vs Adelaide Strikers",
     "image": "o",
     "cat": "BBL",
     "eventInfo": {
-      "teamA": "HUR",
-      "teamB": "HEA",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-      "eventName": "Hobart Hurricanes vs Brisbane Heat",
+      "teamA": "STA",
+      "teamB": "STR",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+      "eventName": "Melbourne Stars vs Adelaide Strikers",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 08:15:00 +0000",
-      "endTime": "2026/12/17 12:15:00 +0000"
+      "startTime": "2026/12/18 08:15:00 +0000",
+      "endTime": "2026/12/18 12:15:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "WILLOW FHD",
-      "WILLOW ALT",
-      "TAPMAD FHD",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "WILLOW FHD",
-        "logo": ""
-      },
-      {
-        "title": "WILLOW ALT",
-        "logo": ""
-      },
-      {
-        "title": "TAPMAD FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
@@ -363,23 +348,27 @@
     "formats": [
       "WILLOW FHD",
       "WILLOW ALT",
+      "TAPMAD FHD",
       "FANCODE FHD",
       "LOW QUALITY",
-      "SKY CRICKET FHD",
-      "TAPMAD FHD"
+      "SKY CRICKET FHD"
     ],
     "formatsNew": [
       {
         "title": "WILLOW FHD",
-        "logo": ""
+        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
       },
       {
         "title": "WILLOW ALT",
+        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
+      },
+      {
+        "title": "TAPMAD FHD",
         "logo": ""
       },
       {
         "title": "FANCODE FHD",
-        "logo": ""
+        "logo": "https://m.media-amazon.com/images/I/21K+HipHr6L.png"
       },
       {
         "title": "LOW QUALITY",
@@ -388,9 +377,83 @@
       {
         "title": "SKY CRICKET FHD",
         "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50013,
+    "title": "Los Angeles Chargers",
+    "image": "o",
+    "cat": "NFL",
+    "eventInfo": {
+      "teamA": "Chargers",
+      "teamB": "49ers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+      "eventName": "Los Angeles Chargers vs San Francisco 49ers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 01:15:00 +0000",
+      "endTime": "2026/12/18 04:45:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "ESPN SPORTS FHD",
+      "TSN SPORTS FHD",
+      "TSN4 SPORTS FHD",
+      "SKY SPORTS DE FHD",
+      "ESPN DEPORTES FHD",
+      "ESPN MNF HD",
+      "ESPN MNF FHD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "LOW QUALITY"
+    ],
+    "formatsNew": [
+      {
+        "title": "ESPN SPORTS FHD",
+        "logo": ""
       },
       {
-        "title": "TAPMAD FHD",
+        "title": "TSN SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "TSN4 SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "SKY SPORTS DE FHD",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVqp1Plsy44x_6pIyvUttdbXc5LMugRMGfldjYKQbI9X_X7txzS2d7WPph"
+      },
+      {
+        "title": "ESPN DEPORTES FHD",
+        "logo": ""
+      },
+      {
+        "title": "ESPN MNF HD",
+        "logo": ""
+      },
+      {
+        "title": "ESPN MNF FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -576,6 +639,90 @@
     ]
   },
   {
+    "id": 50043,
+    "title": "Pacers vs Trail Blazers",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Pacers",
+      "teamB": "Trail Blazers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+      "eventName": "Indiana Pacers vs Portland Trail Blazers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50044,
+    "title": "76ers vs Mavericks",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "76ers",
+      "teamB": "Mavericks",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+      "eventName": "Philadelphia 76ers vs Dallas Mavericks",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50048,
+    "title": "Nuggets vs Hawks",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Nuggets",
+      "teamB": "Hawks",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+      "eventName": "Denver Nuggets vs Atlanta Hawks",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 02:00:00 +0000",
+      "endTime": "2026/12/18 05:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
     "id": 50062,
     "title": "Australia vs New Zealand",
     "image": "o",
@@ -640,48 +787,252 @@
   },
   {
     "id": 50070,
-    "title": "South Africa W vs India W",
+    "title": "West Indies W vs Pakistan W",
     "image": "o",
     "cat": "Cricket",
     "eventInfo": {
-      "teamA": "SA-W",
-      "teamB": "IND-W",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-      "eventName": "South Africa Women vs India Women",
+      "teamA": "WI-W",
+      "teamB": "PAK-W",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+      "eventName": "West Indies Women vs Pakistan Women",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/19 12:00:00 +0000",
-      "endTime": "2026/12/19 19:30:00 +0000"
+      "startTime": "2026/12/17 18:00:00 +0000",
+      "endTime": "2026/12/18 01:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "WILLOW FHD",
-      "WILLOW ALT",
-      "SKY CRICKET FHD",
-      "A SPORTS HD",
-      "HOTSTAR (IND)"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "WILLOW FHD",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50072,
+    "title": "Bruins vs Blues",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Bruins",
+      "teamB": "Blues",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3677/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3695/image",
+      "eventName": "Boston Bruins vs St. Louis Blues",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "WILLOW ALT",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50075,
+    "title": "Blue Jackets vs Kraken",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Blue Jackets",
+      "teamB": "Kraken",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3683/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+      "eventName": "Columbus Blue Jackets vs Seattle Kraken",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "SKY CRICKET FHD",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50076,
+    "title": "Penguins vs Kings",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Penguins",
+      "teamB": "Kings",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3688/image",
+      "eventName": "Pittsburgh Penguins vs Los Angeles Kings",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "A SPORTS HD",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50077,
+    "title": "Lightning vs Flames",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Lightning",
+      "teamB": "Flames",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3694/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3679/image",
+      "eventName": "Tampa Bay Lightning vs Calgary Flames",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "HOTSTAR (IND)",
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50078,
+    "title": "Capitals vs Red Wings",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Capitals",
+      "teamB": "Red Wings",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3691/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3685/image",
+      "eventName": "Washington Capitals vs Detroit Red Wings",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:00:00 +0000",
+      "endTime": "2026/12/18 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50081,
+    "title": "Devils vs Maple Leafs",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Devils",
+      "teamB": "Maple Leafs",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3704/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
+      "eventName": "New Jersey Devils vs Toronto Maple Leafs",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 00:30:00 +0000",
+      "endTime": "2026/12/18 03:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50082,
+    "title": "Oilers vs Stars",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Oilers",
+      "teamB": "Stars",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3686/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3684/image",
+      "eventName": "Edmonton Oilers vs Dallas Stars",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 01:00:00 +0000",
+      "endTime": "2026/12/18 04:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50083,
+    "title": "Mammoth vs Hurricanes",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Mammoth",
+      "teamB": "Hurricanes",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/530472/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+      "eventName": "Utah Mammoth vs Carolina Hurricanes",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/18 02:00:00 +0000",
+      "endTime": "2026/12/18 05:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
         "logo": ""
       }
     ]
@@ -797,23 +1148,33 @@
       "eventName": "Indian Super League",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 11:30:00 +0000",
+      "startTime": "2026/12/17 14:00:00 +0000",
       "endTime": "2026/12/17 16:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "SonyLiv - FHD",
       "SonyLiv (ENG)",
       "SonyLiv (HIN)",
+      "SonyLiv (BEN)",
       "LOW QUALITY"
     ],
     "formatsNew": [
+      {
+        "title": "SonyLiv - FHD",
+        "logo": ""
+      },
       {
         "title": "SonyLiv (ENG)",
         "logo": ""
       },
       {
         "title": "SonyLiv (HIN)",
+        "logo": ""
+      },
+      {
+        "title": "SonyLiv (BEN)",
         "logo": ""
       },
       {
@@ -895,6 +1256,35 @@
       "isHot": "0",
       "startTime": "2026/12/17 20:00:00 +0000",
       "endTime": "2026/12/17 22:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50121,
+    "title": "New Zealand W vs Bangladesh W",
+    "image": "o",
+    "cat": "Cricket",
+    "eventInfo": {
+      "teamA": "NZ-W",
+      "teamB": "BAN-W",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+      "eventName": "New Zealand Women vs Bangladesh Women",
+      "eventType": "null",
+      "eventBanner": "https://wsrv.nl/?url=https://tikolu.net/i/xdvdd",
+      "isHot": "0",
+      "startTime": "2026/12/17 22:00:00 +0000",
+      "endTime": "2026/12/18 05:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1599,11 +1989,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "FOX DEPORTES",
+      "FOX SOCCER+ HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "FOX DEPORTES",
+        "logo": ""
+      },
+      {
+        "title": "FOX SOCCER+ HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1627,6 +2032,150 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "HD QUALITY",
+      "LOW QUALITY"
+    ],
+    "formatsNew": [
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50155,
+    "title": "Darts",
+    "image": "o",
+    "cat": "Darts",
+    "eventInfo": {
+      "teamA": "Darts",
+      "teamB": "Darts",
+      "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+      "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+      "eventName": "Darts Live - WM",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/17 12:45:00 +0000",
+      "endTime": "2026/12/17 16:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "DAZN SPORTS DE",
+      "SPORT 1 DE",
+      "NOVA SPORT FHD",
+      "SKY DARTS FHD",
+      "LOW QUALITY",
+      "PDC.TV FHD",
+      "PDC.TV SD"
+    ],
+    "formatsNew": [
+      {
+        "title": "DAZN SPORTS DE",
+        "logo": ""
+      },
+      {
+        "title": "SPORT 1 DE",
+        "logo": ""
+      },
+      {
+        "title": "NOVA SPORT FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY DARTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "PDC.TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "PDC.TV SD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50156,
+    "title": "SNOOKER",
+    "image": "o",
+    "cat": "Snooker",
+    "eventInfo": {
+      "teamA": "SNOOKER",
+      "teamB": "SNOOKER",
+      "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+      "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+      "eventName": "SNOOKER vs SNOOKER",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/17 13:00:00 +0000",
+      "endTime": "2026/12/17 16:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TNT SPORTS FHD",
+      "TNT SPORTS 4 FHD",
+      "EUROSPORT EN FHD",
+      "EUROSPORT CZ FHD",
+      "TABLE 1 SD",
+      "TABLE 2 SD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TNT SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TNT SPORTS 4 FHD",
+        "logo": ""
+      },
+      {
+        "title": "EUROSPORT EN FHD",
+        "logo": ""
+      },
+      {
+        "title": "EUROSPORT CZ FHD",
+        "logo": ""
+      },
+      {
+        "title": "TABLE 1 SD",
+        "logo": ""
+      },
+      {
+        "title": "TABLE 2 SD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50157,
+    "title": "Real Madrid vs Valencia",
+    "image": "o",
+    "cat": "Euroleague",
+    "eventInfo": {
+      "teamA": "Real Madrid",
+      "teamB": "Valencia",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3540/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3545/image",
+      "eventName": "Real Madrid vs Valencia Basket",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/17 19:45:00 +0000",
+      "endTime": "2026/12/17 22:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
       "Default"
     ],
     "formatsNew": [
@@ -1637,58 +2186,86 @@
     ]
   },
   {
-    "id": 50155,
-    "title": "Italy vs Kuwait",
+    "id": 50158,
+    "title": "Fenerbahçe vs Maccabi Tel-Aviv",
     "image": "o",
-    "cat": "Cricket",
+    "cat": "Euroleague",
     "eventInfo": {
-      "teamA": "ITA",
-      "teamB": "KUW",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/417772/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187773/image",
-      "eventName": "Italy vs Kuwait",
+      "teamA": "Fenerbahçe",
+      "teamB": "Maccabi Tel-Aviv",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3514/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/6655/image",
+      "eventName": "Fenerbahçe Tarfin vs Maccabi Tel Aviv",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 03:15:00 +0000",
-      "endTime": "2026/12/17 10:45:00 +0000"
+      "startTime": "2026/12/17 19:00:00 +0000",
+      "endTime": "2026/12/17 21:45:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "ICC TV FHD"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "ICC TV FHD",
-        "logo": "https://m.media-amazon.com/images/I/31F7ropt9OL.png"
+        "title": "Default",
+        "logo": ""
       }
     ]
   },
   {
-    "id": 50156,
-    "title": "Jersey vs Canada",
+    "id": 50159,
+    "title": "ASVEL vs Dubai",
     "image": "o",
-    "cat": "Cricket",
+    "cat": "Euroleague",
     "eventInfo": {
-      "teamA": "JSY",
-      "teamB": "CAN",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/199277/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/189195/image",
-      "eventName": "Jersey vs Canada",
+      "teamA": "ASVEL",
+      "teamB": "Dubai",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3536/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/526165/image",
+      "eventName": "LDLC ASVEL Lyon-Villeurbanne vs BC Dubai",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/17 03:15:00 +0000",
-      "endTime": "2026/12/17 10:45:00 +0000"
+      "startTime": "2026/12/17 19:00:00 +0000",
+      "endTime": "2026/12/17 21:45:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "ICC TV FHD"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "ICC TV FHD",
-        "logo": "https://m.media-amazon.com/images/I/31F7ropt9OL.png"
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50160,
+    "title": "Hapoel TA vs Žalgiris",
+    "image": "o",
+    "cat": "Euroleague",
+    "eventInfo": {
+      "teamA": "Hapoel TA",
+      "teamB": "Žalgiris",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/82179/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/6662/image",
+      "eventName": "Hapoel Tel-Aviv vs Kauno Žalgiris",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/17 18:00:00 +0000",
+      "endTime": "2026/12/17 20:45:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
       }
     ]
   }
