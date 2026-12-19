@@ -392,7 +392,7 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
       "eventName": "Buffalo Bills vs Chicago Bears",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/20 01:20:00 +0000",
       "endTime": "2026/12/20 03:20:00 +0000"
     },
@@ -401,18 +401,7 @@
     "formats": [
       "TSN SPORTS FHD",
       "TSN 3 SPORTS FHD",
-      "SKY SPORTS DE FHD",
-      "SporTV BR FHD",
-      "MAIN EVENT FHD",
-      "DUDE Tv NFL HD",
-      "DUDE Tv NFL FHD",
-      "NOW SPORTS FHD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "SERVER 3 HD",
-      "SERVER 4 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
+      "TSN 4 SPORTS FHD"
     ],
     "formatsNew": [
       {
@@ -424,51 +413,7 @@
         "logo": ""
       },
       {
-        "title": "SKY SPORTS DE FHD",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVqp1Plsy44x_6pIyvUttdbXc5LMugRMGfldjYKQbI9X_X7txzS2d7WPph"
-      },
-      {
-        "title": "SporTV BR FHD",
-        "logo": ""
-      },
-      {
-        "title": "MAIN EVENT FHD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv NFL HD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv NFL FHD",
-        "logo": ""
-      },
-      {
-        "title": "NOW SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 3 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 4 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "TSN 4 SPORTS FHD",
         "logo": ""
       }
     ]
@@ -733,11 +678,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SKY SPORTS MIX",
+      "SKY TOP EVENT"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SKY SPORTS MIX",
+        "logo": ""
+      },
+      {
+        "title": "SKY TOP EVENT",
         "logo": ""
       }
     ]
@@ -817,11 +767,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "TSN SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "TSN SPORTS FHD",
         "logo": ""
       }
     ]
@@ -845,11 +795,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1041,18 +991,28 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
       "eventName": "Philadelphia Eagles vs Seattle Seahawks",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/19 22:00:00 +0000",
-      "endTime": "2026/12/20 00:00:00 +0000"
+      "endTime": "2026/12/20 01:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD"
+      "TSN SPORTS FHD",
+      "TSN 3 SPORTS FHD",
+      "FOX DEPORTES"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 3 SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "FOX DEPORTES",
         "logo": ""
       }
     ]
@@ -1070,8 +1030,8 @@
       "eventName": "South Africa Women vs India Women",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/19 12:00:00 +0000",
-      "endTime": "2026/12/19 19:30:00 +0000"
+      "startTime": "2026/12/22 12:00:00 +0000",
+      "endTime": "2026/12/22 19:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1114,11 +1074,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SKY SPORTS MIX",
+      "SKY TOP EVENT",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SKY SPORTS MIX",
+        "logo": ""
+      },
+      {
+        "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1226,11 +1201,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PREMIER SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PREMIER SPORTS FHD",
         "logo": ""
       }
     ]
@@ -1518,6 +1493,34 @@
     ]
   },
   {
+    "id": 50093,
+    "title": "Sri Lanka W vs Australia W",
+    "image": "o",
+    "cat": "Cricket",
+    "eventInfo": {
+      "teamA": "SL-W",
+      "teamB": "AUS-W",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+      "eventName": "Sri Lanka Women vs Australia Women",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/20 04:30:00 +0000",
+      "endTime": "2026/12/20 12:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
     "id": 50118,
     "title": "Barcelona vs Real Sociedad",
     "image": "o",
@@ -1530,18 +1533,53 @@
       "eventName": "FC Barcelona vs Real Sociedad",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/19 20:00:00 +0000",
       "endTime": "2026/12/19 22:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN Multi Commentary",
+      "beIN ENGLISH FHD",
+      "FANCODE FHD",
+      "ESPN DEPORTES FHD",
+      "ESPN DEPORTES HD",
+      "DUDE Tv TV+ HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN Multi Commentary",
+        "logo": ""
+      },
+      {
+        "title": "beIN ENGLISH FHD",
+        "logo": ""
+      },
+      {
+        "title": "FANCODE FHD",
+        "logo": ""
+      },
+      {
+        "title": "ESPN DEPORTES FHD",
+        "logo": ""
+      },
+      {
+        "title": "ESPN DEPORTES HD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1558,18 +1596,58 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
       "eventName": "AS Roma vs Juventus",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/19 19:45:00 +0000",
       "endTime": "2026/12/19 21:50:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PARAMOUNT+ FHD",
+      "FUBO SPORTS FHD",
+      "beIN ENGLISH FHD",
+      "DAZN ITALIA FHD",
+      "SPORT1 CZ FHD",
+      "DAZN DE FHD",
+      "DUDE Tv TV+ HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PARAMOUNT+ FHD",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "beIN ENGLISH FHD",
+        "logo": ""
+      },
+      {
+        "title": "DAZN ITALIA FHD",
+        "logo": ""
+      },
+      {
+        "title": "SPORT1 CZ FHD",
+        "logo": ""
+      },
+      {
+        "title": "DAZN DE FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1623,59 +1701,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50122,
-    "title": "Liverpool vs Tottenham",
-    "image": "o",
-    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Liverpool",
-      "teamB": "Tottenham",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
-      "eventName": "Liverpool FC vs Tottenham Hotspur",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/19 17:30:00 +0000",
-      "endTime": "2026/12/19 19:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "FUBO SPORTS FHD",
-      "FUBO SPORTS ALT",
-      "SKY SPORT PL FHD",
-      "DUDE Tv TV+ HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "FUBO SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "FUBO SPORTS ALT",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORT PL FHD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv TV+ HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1739,102 +1769,6 @@
     ]
   },
   {
-    "id": 50130,
-    "title": "Leipzig vs Dortmund",
-    "image": "o",
-    "cat": "Bundesliga 🇩🇪",
-    "eventInfo": {
-      "teamA": "Leipzig",
-      "teamB": "Dortmund",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-      "eventName": "RB Leipzig vs Borussia Dortmund",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/19 17:30:00 +0000",
-      "endTime": "2026/12/19 19:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DAZN SPORTS FHD",
-      "SKY SPORT DE FHD",
-      "LOW QUALITY",
-      "DUDE Tv TV+ HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "DAZN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORT DE FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv TV+ HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50135,
-    "title": "Milan vs Como",
-    "image": "o",
-    "cat": "Serie A 🇮🇹",
-    "eventInfo": {
-      "teamA": "Milan",
-      "teamB": "Como",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-      "eventName": "AC Milan vs Como",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/19 17:00:00 +0000",
-      "endTime": "2026/12/19 19:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DAZN Multi Commentary",
-      "PARAMOUNT+ FHD",
-      "FUBO SPORTS FHD",
-      "SPORT1 CZ FHD",
-      "DUDE Tv TV+ HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DAZN Multi Commentary",
-        "logo": ""
-      },
-      {
-        "title": "PARAMOUNT+ FHD",
-        "logo": ""
-      },
-      {
-        "title": "FUBO SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SPORT1 CZ FHD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv TV+ HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50137,
     "title": "Saint-Pierre Milizac vs PSG",
     "image": "o",
@@ -1846,7 +1780,7 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/1644/image",
       "eventName": "Saint-Pierre Milizac vs Paris Saint-Germain",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/19 20:00:00 +0000",
       "endTime": "2026/12/19 22:05:00 +0000"
     },
@@ -1919,11 +1853,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1947,11 +1881,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2003,11 +1937,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SKY BUNDESLIGA FHD",
+      "SKY TOP EVENT FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SKY BUNDESLIGA FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY TOP EVENT FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2269,7 +2213,8 @@
     "publish": "1",
     "formats": [
       "DAZN SPORTS FHD",
-      "DAZN SPORTS ALT"
+      "DAZN SPORTS ALT",
+      "DAZN SPORTS HD"
     ],
     "formatsNew": [
       {
@@ -2279,155 +2224,9 @@
       {
         "title": "DAZN SPORTS ALT",
         "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50167,
-    "title": "Chateaubriant vs Brest",
-    "image": "o",
-    "cat": "Coupe de France 🇫🇷",
-    "eventInfo": {
-      "teamA": "Chateaubriant",
-      "teamB": "Brest",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/6929/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1715/image",
-      "eventName": "Chateaubriant vs Stade Brestois",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/19 17:00:00 +0000",
-      "endTime": "2026/12/19 19:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "HD QUALITY",
-        "logo": ""
       },
       {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50168,
-    "title": "St Paul en Jarez vs Troyes",
-    "image": "o",
-    "cat": "Coupe de France 🇫🇷",
-    "eventInfo": {
-      "teamA": "St Paul en Jarez",
-      "teamB": "Troyes",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1074340/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1652/image",
-      "eventName": "FC St Paul en Jarez vs Troyes",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/19 17:00:00 +0000",
-      "endTime": "2026/12/19 19:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50169,
-    "title": "Lannion vs Le Mans",
-    "image": "o",
-    "cat": "Coupe de France 🇫🇷",
-    "eventInfo": {
-      "teamA": "Lannion",
-      "teamB": "Le Mans",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/304000/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1672/image",
-      "eventName": "Lannion vs Le Mans",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/19 17:00:00 +0000",
-      "endTime": "2026/12/19 19:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50170,
-    "title": "Racing Club vs Le Havre",
-    "image": "o",
-    "cat": "Coupe de France 🇫🇷",
-    "eventInfo": {
-      "teamA": "Racing Club",
-      "teamB": "Le Havre",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/271880/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1662/image",
-      "eventName": "Racing Club de France vs Le Havre",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/19 17:00:00 +0000",
-      "endTime": "2026/12/19 19:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50171,
-    "title": "Cosne vs Auxerre",
-    "image": "o",
-    "cat": "Coupe de France 🇫🇷",
-    "eventInfo": {
-      "teamA": "Cosne",
-      "teamB": "Auxerre",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/455451/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-      "eventName": "US Cosne vs AJ Auxerre",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/19 17:00:00 +0000",
-      "endTime": "2026/12/19 19:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "LOW QUALITY",
+        "title": "DAZN SPORTS HD",
         "logo": ""
       }
     ]
@@ -2444,9 +2243,8 @@
       "teamBFlag": "https://yt3.googleusercontent.com/2sXP0EwHX5QronQ5w9UtRF6UYT5zP49pLNzRXM9-C7LrcotFI61yK0KENyfcMEIGDbWg9yR5KA=s900-c-k-c0x00ffffff-no-rj",
       "eventName": "Snooker - Scottish Open",
       "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/19 13:00:00 +0000",
-      "endTime": "2026/12/19 17:30:00 +0000"
+      "startTime": "2026/12/19 19:00:00 +0000",
+      "endTime": "2026/12/19 23:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -2494,12 +2292,17 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "DAZN SPORTS DE",
       "SPORT 1 DE - FHD",
       "NOVA SPORTS - FHD",
       "SKY DARTS - FHD",
       "LOW QUALITY"
     ],
     "formatsNew": [
+      {
+        "title": "DAZN SPORTS DE",
+        "logo": ""
+      },
       {
         "title": "SPORT 1 DE - FHD",
         "logo": ""
@@ -2537,11 +2340,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "PREMIER SPORTS FHD"
+      "PREMIER SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "PREMIER SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2565,11 +2373,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "PREMIER SPORTS FHD"
+      "PREMIER SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "PREMIER SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2589,72 +2402,6 @@
       "isHot": "0",
       "startTime": "2026/12/19 17:30:00 +0000",
       "endTime": "2026/12/19 20:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50179,
-    "title": "Cardiff vs Dragons",
-    "image": "o",
-    "cat": "Rugby",
-    "eventInfo": {
-      "teamA": "Cardiff",
-      "teamB": "Dragons",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4215/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/8084/image",
-      "eventName": "Cardiff Rugby vs Dragons",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/19 15:00:00 +0000",
-      "endTime": "2026/12/19 18:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50180,
-    "title": "Stormers vs Lions",
-    "image": "o",
-    "cat": "Rugby",
-    "eventInfo": {
-      "teamA": "Stormers",
-      "teamB": "Lions",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4188/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4184/image",
-      "eventName": "Stormers vs Fidelity ADT Lions",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/19 14:00:00 +0000",
-      "endTime": "2026/12/19 17:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -2768,11 +2515,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2824,11 +2571,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2852,11 +2609,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2951,11 +2708,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2979,11 +2736,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -3007,11 +2764,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -3035,11 +2792,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
