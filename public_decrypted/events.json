@@ -176,11 +176,41 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "WILLOW FHD",
+      "WILLOW ALT",
+      "SKY CRICKET FHD",
+      "TEN SPORTS HD",
+      "PTV SPORTS HD",
+      "TAPMAD FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "WILLOW FHD",
+        "logo": ""
+      },
+      {
+        "title": "WILLOW ALT",
+        "logo": ""
+      },
+      {
+        "title": "SKY CRICKET FHD",
+        "logo": ""
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "TAPMAD FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -328,19 +358,19 @@
   },
   {
     "id": 50013,
-    "title": "Vikings vs Lions",
+    "title": "Kansas City Chiefs",
     "image": "o",
     "cat": "NFL",
     "eventInfo": {
-      "teamA": "Vikings",
-      "teamB": "Lions",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-      "eventName": "Minnesota Vikings vs Detroit Lions",
+      "teamA": "Chiefs",
+      "teamB": "Patriots",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+      "eventName": "Kansas City Chiefs vs New England Patriots",
       "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/21 01:20:00 +0000",
-      "endTime": "2026/12/21 04:50:00 +0000"
+      "isHot": "0",
+      "startTime": "2026/12/22 01:15:00 +0000",
+      "endTime": "2026/12/22 04:15:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -489,401 +519,6 @@
     ]
   },
   {
-    "id": 50034,
-    "title": "Loyola Chicago vs Nevada",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Loyola Chicago",
-      "teamB": "Nevada",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86628/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86606/image",
-      "eventName": "Loyola Chicago Ramblers vs Nevada Wolf Pack",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 01:30:00 +0000",
-      "endTime": "2026/12/21 04:20:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50048,
-    "title": "Cavaliers vs Jazz",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Cavaliers",
-      "teamB": "Jazz",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-      "eventName": "Cleveland Cavaliers vs Utah Jazz",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 23:00:00 +0000",
-      "endTime": "2026/12/21 02:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "JAZZ (IN-ARENA)",
-      "CAVALIERS (IN-ARENA)",
-      "SERVER 1 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "JAZZ (IN-ARENA)",
-        "logo": ""
-      },
-      {
-        "title": "CAVALIERS (IN-ARENA)",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50051,
-    "title": "Heat vs Kings",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Heat",
-      "teamB": "Kings",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-      "eventName": "Miami Heat vs Sacramento Kings",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 23:00:00 +0000",
-      "endTime": "2026/12/21 02:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "HEAT (IN-ARENA)",
-      "KINGS (IN-ARENA)",
-      "SERVER 1 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "HEAT (IN-ARENA)",
-        "logo": ""
-      },
-      {
-        "title": "KINGS (IN-ARENA)",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50052,
-    "title": "Missouri vs Illinois",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Missouri",
-      "teamB": "Illinois",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34640/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34628/image",
-      "eventName": "Missouri Tigers vs Illinois Fighting Illini",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 00:30:00 +0000",
-      "endTime": "2026/12/21 03:20:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50053,
-    "title": "Colorado St. vs FL Atlantic",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Colorado St.",
-      "teamB": "FL Atlantic",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/66372/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86612/image",
-      "eventName": "Colorado State Rams vs Florida Atlantic Owls",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 23:00:00 +0000",
-      "endTime": "2026/12/21 01:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50054,
-    "title": "Nebraska vs Fairleigh Dickinson",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Nebraska",
-      "teamB": "Fairleigh Dickinson",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86762/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/215537/image",
-      "eventName": "Nebraska Cornhuskers vs Fairleigh Dickinson Knights",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 21:00:00 +0000",
-      "endTime": "2026/12/20 23:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50055,
-    "title": "Hawks vs Thunder",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Hawks",
-      "teamB": "Thunder",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-      "eventName": "Atlanta Hawks vs Oklahoma City Thunder",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 00:00:00 +0000",
-      "endTime": "2026/12/21 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "THUNDER (IN ARENA - FHD)",
-      "HAWKS (IN ARENA - FHD)",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "THUNDER (IN ARENA - FHD)",
-        "logo": ""
-      },
-      {
-        "title": "HAWKS (IN ARENA - FHD)",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50056,
-    "title": "Pelicans vs Spurs",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Pelicans",
-      "teamB": "Spurs",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-      "eventName": "New Orleans Pelicans vs San Antonio Spurs",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 00:00:00 +0000",
-      "endTime": "2026/12/21 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SPURS (IN ARENA - FHD)",
-      "PELICANS (IN ARENA - FHD)",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SPURS (IN ARENA - FHD)",
-        "logo": ""
-      },
-      {
-        "title": "PELICANS (IN ARENA - FHD)",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50058,
-    "title": "Celtics vs Pistons",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Celtics",
-      "teamB": "Pistons",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-      "eventName": "Boston Celtics vs Detroit Pistons",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 01:00:00 +0000",
-      "endTime": "2026/12/21 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PISTON (IN ARENA - FHD)",
-      "CELTICS (IN ARENA - FHD)",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PISTON (IN ARENA - FHD)",
-        "logo": ""
-      },
-      {
-        "title": "CELTICS (IN ARENA - FHD)",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50059,
-    "title": "Bucks vs Warriors",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Bucks",
-      "teamB": "Warriors",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-      "eventName": "Milwaukee Bucks vs Golden State Warriors",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 01:00:00 +0000",
-      "endTime": "2026/12/21 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "WARRIORS (IN ARENA - FHD)",
-      "BUCKS (IN ARENA - FHD)",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "WARRIORS (IN ARENA - FHD)",
-        "logo": ""
-      },
-      {
-        "title": "BUCKS (IN ARENA - FHD)",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50060,
     "title": "Clippers vs Pacers",
     "image": "o",
@@ -902,11 +537,31 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "CLIPPERS (IN-ARENA)",
+      "PACERS (IN-ARENA)",
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "CLIPPERS (IN-ARENA)",
+        "logo": ""
+      },
+      {
+        "title": "PACERS (IN-ARENA)",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -975,140 +630,6 @@
     ]
   },
   {
-    "id": 50064,
-    "title": "Tennessee vs Marist",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Tennessee",
-      "teamB": "Marist",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34633/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/87186/image",
-      "eventName": "Tennessee Volunteers vs Marist Red Foxes",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 21:00:00 +0000",
-      "endTime": "2026/12/20 23:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50068,
-    "title": "Commanders vs Falcons",
-    "image": "o",
-    "cat": "NFL",
-    "eventInfo": {
-      "teamA": "Commanders",
-      "teamB": "Falcons",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-      "eventName": "Washington Commanders vs Atlanta Falcons",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 18:00:00 +0000",
-      "endTime": "2026/12/20 21:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "FOX NFL (Multi-Audio)",
-      "NFL GAMEPASS FHD",
-      "DUDE Tv NFL HD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "FOX NFL (Multi-Audio)",
-        "logo": ""
-      },
-      {
-        "title": "NFL GAMEPASS FHD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv NFL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50069,
-    "title": "Titans vs Colts",
-    "image": "o",
-    "cat": "NFL",
-    "eventInfo": {
-      "teamA": "Titans",
-      "teamB": "Colts",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4421/image",
-      "eventName": "Tennessee Titans vs Indianapolis Colts",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 18:00:00 +0000",
-      "endTime": "2026/12/20 21:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "FOX NFL (Multi-Audio)",
-      "NFL GAMEPASS FHD",
-      "DUDE Tv NFL HD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "FOX NFL (Multi-Audio)",
-        "logo": ""
-      },
-      {
-        "title": "NFL GAMEPASS FHD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv NFL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50070,
     "title": "South Africa W vs India W",
     "image": "o",
@@ -1142,166 +663,6 @@
       },
       {
         "title": "HOTSTAR (IND)",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50077,
-    "title": "Sabres vs Kings",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Sabres",
-      "teamB": "Kings",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3678/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3688/image",
-      "eventName": "Buffalo Sabres vs Los Angeles Kings",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 23:00:00 +0000",
-      "endTime": "2026/12/21 02:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50078,
-    "title": "Oilers vs Ducks",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Oilers",
-      "teamB": "Ducks",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3686/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3675/image",
-      "eventName": "Edmonton Oilers vs Anaheim Ducks",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 00:00:00 +0000",
-      "endTime": "2026/12/21 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50081,
-    "title": "Devils vs Predators",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Devils",
-      "teamB": "Predators",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3704/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3705/image",
-      "eventName": "New Jersey Devils vs Nashville Predators",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 00:00:00 +0000",
-      "endTime": "2026/12/21 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50082,
-    "title": "Islanders vs Rangers",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Islanders",
-      "teamB": "Rangers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3703/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3701/image",
-      "eventName": "New York Islanders vs New York Rangers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 00:00:00 +0000",
-      "endTime": "2026/12/21 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50083,
-    "title": "Avalanche vs Kraken",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Avalanche",
-      "teamB": "Kraken",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3682/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/381707/image",
-      "eventName": "Colorado Avalanche vs Seattle Kraken",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/21 01:00:00 +0000",
-      "endTime": "2026/12/21 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1404,118 +765,6 @@
       {
         "title": "LOW QUALITY",
         "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50087,
-    "title": "UConn vs Virginia",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "UConn",
-      "teamB": "Virginia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34598/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/66378/image",
-      "eventName": "Connecticut Huskies vs Virginia Cavaliers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 20:00:00 +0000",
-      "endTime": "2026/12/20 22:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50088,
-    "title": "Minnesota vs Alcorn St.",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Minnesota",
-      "teamB": "Alcorn St.",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34617/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86864/image",
-      "eventName": "Minnesota Golden Gophers vs Alcorn State Braves",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 19:00:00 +0000",
-      "endTime": "2026/12/20 21:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50089,
-    "title": "Georgia Bulldogs vs Gardner-Webb",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Georgia Bulldogs",
-      "teamB": "Gardner-Webb",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/49869/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/89136/image",
-      "eventName": "Georgia Bulldogs vs Gardner-Webb Runnin' Bulldogs",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 19:00:00 +0000",
-      "endTime": "2026/12/20 21:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50093,
-    "title": "New Zealand W vs Bangladesh W",
-    "image": "o",
-    "cat": "Cricket",
-    "eventInfo": {
-      "teamA": "NZ-W",
-      "teamB": "BAN-W",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-      "eventName": "New Zealand Women vs Bangladesh Women",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/20 22:00:00 +0000",
-      "endTime": "2026/12/21 05:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TNT SPORTS FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "TNT SPORTS FHD",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
       }
     ]
   },
@@ -1769,6 +1018,67 @@
     "formatsNew": [
       {
         "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50128,
+    "title": "Nepal vs Kuwait",
+    "image": "o",
+    "cat": "Cricket",
+    "eventInfo": {
+      "teamA": "Nepal",
+      "teamB": "Kuwait",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187772/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187773/image",
+      "eventName": "Nepal vs Kuwait",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/21 03:15:00 +0000",
+      "endTime": "2026/12/21 10:45:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "ICC TV ENG - FHD",
+      "ICC TV NEP - FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "ICC TV ENG - FHD",
+        "logo": ""
+      },
+      {
+        "title": "ICC TV NEP - FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50129,
+    "title": "Canada vs Uganda",
+    "image": "o",
+    "cat": "Cricket",
+    "eventInfo": {
+      "teamA": "Canada",
+      "teamB": "Uganda",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/189195/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/402381/image",
+      "eventName": "Canada vs Uganda",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/21 03:15:00 +0000",
+      "endTime": "2026/12/21 10:45:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "ICC TV - FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "ICC TV - FHD",
         "logo": ""
       }
     ]
