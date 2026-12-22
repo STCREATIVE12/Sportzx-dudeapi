@@ -1,9 +1,48 @@
 [
   {
-    "api": "",
-    "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+    "api": "ed92d5b252dbc0f11710e03a14395d45:f5fbb599dcad946b7169b9899ef69eed",
+    "link": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nuom/out/v1/bb06f6bc738d47a3a441cf72f77bfac2/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
     "logo": "",
-    "title": "Default",
-    "type": "0"
+    "title": "SonyLiv - FHD",
+    "type": "1",
+    "name": "SONYLIV PPV - AQ",
+    "scheme": 0,
+    "tokenApi": "",
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "customUa": false
+  },
+  {
+    "id": 1,
+    "title": "SonyLiv (ENG)",
+    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/footlive2212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=1e6107045a3023e065e649fae5f65545-1797945248847",
+    "api": "",
+    "type": "0",
+    "webLink": "",
+    "defaultLanguage": "",
+    "geo": "ALL",
+    "quality": ""
+  },
+  {
+    "id": 1,
+    "title": "SonyLiv (HIN)",
+    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/footlive2212/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=1e6107045a3023e065e649fae5f65545-1797945248847",
+    "api": "",
+    "type": "0",
+    "webLink": "",
+    "defaultLanguage": "",
+    "geo": "ALL",
+    "quality": ""
+  },
+  {
+    "id": 1,
+    "title": "SonyLiv (BEN)",
+    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/footlive2212/BEN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=1e6107045a3023e065e649fae5f65545-1797945248847",
+    "api": "",
+    "type": "0",
+    "webLink": "",
+    "defaultLanguage": "",
+    "geo": "ALL",
+    "quality": ""
   }
 ]
