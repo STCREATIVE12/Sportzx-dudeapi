@@ -1265,11 +1265,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ],
@@ -1280,6 +1285,13 @@
         "logo": "",
         "title": "TSN SPORTS FHD",
         "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63350/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -2349,6 +2361,120 @@
     "channel_status": "live"
   },
   {
+    "id": 50087,
+    "title": "Dayton vs SE Louisiana",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Dayton",
+      "teamB": "SE Louisiana",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34643/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/101885/image",
+      "eventName": "Dayton Flyers vs Southeastern Louisiana Lions",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/24 00:00:00 +0000",
+      "endTime": "2026/12/24 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63283/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50088,
+    "title": "Arizona State vs Idaho",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Arizona State",
+      "teamB": "Idaho",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34654/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/86844/image",
+      "eventName": "Arizona State Sun Devils vs Idaho Vandals",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/24 01:00:00 +0000",
+      "endTime": "2026/12/24 04:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50089,
+    "title": "Marshall vs WVU Tech",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Marshall",
+      "teamB": "WVU Tech",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/87340/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/304948/image",
+      "eventName": "Marshall Thundering Herd vs West Virginia Tech",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/24 00:00:00 +0000",
+      "endTime": "2026/12/24 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
     "id": 50118,
     "title": "Newcastle vs Man City",
     "image": "o",
@@ -2438,7 +2564,7 @@
       "eventName": "Al-Ahli vs Al-Nassr",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "1",
+      "isHot": "0",
       "startTime": "2026/12/23 16:00:00 +0000",
       "endTime": "2026/12/23 18:05:00 +0000"
     },
@@ -2449,7 +2575,9 @@
       "DAZN SPORTS DE",
       "FOX DEPORTES",
       "SportDigital Fussball",
+      "FOX SPORTS HD",
       "DUDE Tv Live",
+      "TAHMANYAH HD",
       "HD QUALITY",
       "LOW QUALITY"
     ],
@@ -2471,7 +2599,15 @@
         "logo": ""
       },
       {
+        "title": "FOX SPORTS HD",
+        "logo": ""
+      },
+      {
         "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "TAHMANYAH HD",
         "logo": ""
       },
       {
@@ -2511,6 +2647,17 @@
         "logo": "",
         "title": "SportDigital Fussball",
         "type": "1"
+      },
+      {
+        "id": 1,
+        "title": "FOX SPORTS HD",
+        "link": "https://chatgpt.hereisman.net/playlist/63337/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+        "api": "",
+        "type": "0",
+        "webLink": "",
+        "defaultLanguage": "",
+        "geo": "ALL",
+        "quality": ""
       },
       {
         "api": "",
@@ -2875,15 +3022,50 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "SportDigital Fussball",
+      "DUDE Tv Live",
+      "HD QUALITY",
       "LOW QUALITY"
     ],
     "formatsNew": [
+      {
+        "title": "SportDigital Fussball",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
       {
         "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
+      {
+        "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "title": "SportDigital Fussball",
+        "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://live.vivo155.com/live/sd-1-4676849.m3u8?txSecret=80c2a12dd092323cee023c39d40433f8&txTime=6B2C1339|Referer=https://player.on7z.com/",
+        "logo": "",
+        "title": "DUDE Tv Live",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://live.hw.mkirjg.cn/sport/202_6148543_2.m3u8?txSecret=d8b03eab2fc400b5c2325b4706a35450&txTime=6B2C4E71",
+        "logo": "",
+        "title": "HD QUALITY",
+        "type": "0"
+      },
       {
         "api": "",
         "link": "http://193.47.62.55/hls/sjjj.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -3101,13 +3283,14 @@
       "eventName": "DARTS - PDC WORLD CHAMPIONSHIP",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/23 12:45:00 +0000",
-      "endTime": "2026/12/23 17:00:00 +0000"
+      "startTime": "2026/12/23 19:15:00 +0000",
+      "endTime": "2026/12/23 23:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
       "DAZN SPORTS FHD",
+      "DAZN SPORTS DE",
       "SPORT 1 FHD",
       "NOVA SPORT FHD",
       "LOW QUALITY",
@@ -3116,6 +3299,10 @@
     "formatsNew": [
       {
         "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS DE",
         "logo": ""
       },
       {
@@ -3137,10 +3324,17 @@
     ],
     "decoded_channels": [
       {
-        "api": "239e8d7248d79eaecb78af5ce7b563a5:f93f2058ba7ed8a76cbdf07e57fadc59",
-        "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrqn6ckdu5/out/v1/1af5d9096c754fa389489aa2d3e21efa/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "api": "11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868",
+        "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "logo": "",
         "title": "DAZN SPORTS FHD",
+        "type": "1"
+      },
+      {
+        "api": "68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f",
+        "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "DAZN SPORTS DE",
         "type": "1"
       },
       {
@@ -3193,11 +3387,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
@@ -3208,6 +3412,20 @@
         "logo": "",
         "title": "TSN SPORTS FHD",
         "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63344/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.50/hls/LFFF.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -3231,20 +3449,20 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "link": "https://chatgpt.hereisman.net/playlist/63347/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "type": "0"
       }
     ],
@@ -3269,11 +3487,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "YAHOO SPORTS FHD"
+      "YAHOO SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "YAHOO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
@@ -3307,24 +3530,36 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv Live",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63239/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://live.vivo155.com/live/sd-2-3926691.m3u8?txSecret=1713654ff82568e0c5b87ee5c17e206a&txTime=6B2C2CC1|Referer=https://player.on7z.com/",
         "logo": "",
-        "title": "SERVER 1 HD",
+        "title": "DUDE Tv Live",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.50/hls/LFFFAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
         "type": "0"
       }
     ],
-    "channel_status": "cached"
+    "channel_status": "live"
   },
   {
     "id": 50139,
@@ -3345,24 +3580,36 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv Live",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63238/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://live.vivo155.com/live/sd-2-3926786.m3u8?txSecret=be588e134d0d3099e915430ccb02d6fe&txTime=6B2C2C83|Referer=https://player.on7z.com/",
         "logo": "",
-        "title": "SERVER 1 HD",
+        "title": "DUDE Tv Live",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.50/hls/LFFFA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
         "type": "0"
       }
     ],
-    "channel_status": "cached"
+    "channel_status": "live"
   },
   {
     "id": 50140,
@@ -3383,55 +3630,62 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv Live",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "link": "https://live.vivo155.com/live/sd-2-3926554.m3u8?txSecret=aa8c0f764b77697b0280a38685ca022b&txTime=6B2C1CBF|Referer=https://player.on7z.com/",
         "logo": "",
-        "title": "Default",
+        "title": "DUDE Tv Live",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/F555AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
         "type": "0"
       }
     ],
     "channel_status": "live"
   },
   {
-    "id": 50141,
-    "title": "Dubai vs Panathinaikos",
+    "id": 50142,
+    "title": "UConn vs Georgetown",
     "image": "o",
-    "cat": "Euroleague",
+    "cat": "NCAA",
     "eventInfo": {
-      "teamA": "Dubai",
-      "teamB": "Panathinaikos",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/526165/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3508/image",
-      "eventName": "BC Dubai vs Panathinaikos BC",
+      "teamA": "UConn",
+      "teamB": "Georgetown",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34598/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/41211/image",
+      "eventName": "Connecticut Huskies vs Georgetown Hoyas",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/23 16:00:00 +0000",
-      "endTime": "2026/12/23 19:00:00 +0000"
+      "startTime": "2026/12/23 20:00:00 +0000",
+      "endTime": "2026/12/23 23:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "YAHOO SPORTS FHD",
-      "DUDE Tv Live",
+      "SERVER 1 HD",
       "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "YAHOO SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv Live",
+        "title": "SERVER 1 HD",
         "logo": ""
       },
       {
@@ -3441,24 +3695,55 @@
     ],
     "decoded_channels": [
       {
-        "api": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-        "logo": "",
-        "title": "YAHOO SPORTS FHD",
-        "type": "1"
-      },
-      {
         "api": "",
-        "link": "https://live.vivo155.com/live/sd-2-3926705.m3u8?txSecret=6941860181efe7f01c22192077f92d84&txTime=6B2C038F|Referer=https://player.on7z.com/",
+        "link": "https://chatgpt.hereisman.net/playlist/63346/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
-        "title": "DUDE Tv Live",
+        "title": "SERVER 1 HD",
         "type": "0"
       },
       {
         "api": "",
-        "link": "http://193.47.62.50/hls/kzzz.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "http://193.47.62.50/hls/qaaa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50143,
+    "title": "Colonials vs Ohio",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Colonials",
+      "teamB": "Ohio",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34657/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/41212/image",
+      "eventName": "Robert Morris Colonials vs Ohio Bobcats",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 19:00:00 +0000",
+      "endTime": "2026/12/23 22:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "SERVER 1 HD"
+    ],
+    "formatsNew": [
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63345/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
         "type": "0"
       }
     ],

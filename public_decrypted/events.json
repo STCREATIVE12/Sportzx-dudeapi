@@ -707,11 +707,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1316,6 +1321,90 @@
     ]
   },
   {
+    "id": 50087,
+    "title": "Dayton vs SE Louisiana",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Dayton",
+      "teamB": "SE Louisiana",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34643/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/101885/image",
+      "eventName": "Dayton Flyers vs Southeastern Louisiana Lions",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/24 00:00:00 +0000",
+      "endTime": "2026/12/24 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50088,
+    "title": "Arizona State vs Idaho",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Arizona State",
+      "teamB": "Idaho",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34654/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/86844/image",
+      "eventName": "Arizona State Sun Devils vs Idaho Vandals",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/24 01:00:00 +0000",
+      "endTime": "2026/12/24 04:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50089,
+    "title": "Marshall vs WVU Tech",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Marshall",
+      "teamB": "WVU Tech",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/87340/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/304948/image",
+      "eventName": "Marshall Thundering Herd vs West Virginia Tech",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/24 00:00:00 +0000",
+      "endTime": "2026/12/24 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
     "id": 50118,
     "title": "Newcastle vs Man City",
     "image": "o",
@@ -1385,7 +1474,7 @@
       "eventName": "Al-Ahli vs Al-Nassr",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "1",
+      "isHot": "0",
       "startTime": "2026/12/23 16:00:00 +0000",
       "endTime": "2026/12/23 18:05:00 +0000"
     },
@@ -1396,7 +1485,9 @@
       "DAZN SPORTS DE",
       "FOX DEPORTES",
       "SportDigital Fussball",
+      "FOX SPORTS HD",
       "DUDE Tv Live",
+      "TAHMANYAH HD",
       "HD QUALITY",
       "LOW QUALITY"
     ],
@@ -1418,7 +1509,15 @@
         "logo": ""
       },
       {
+        "title": "FOX SPORTS HD",
+        "logo": ""
+      },
+      {
         "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "TAHMANYAH HD",
         "logo": ""
       },
       {
@@ -1646,9 +1745,24 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "SportDigital Fussball",
+      "DUDE Tv Live",
+      "HD QUALITY",
       "LOW QUALITY"
     ],
     "formatsNew": [
+      {
+        "title": "SportDigital Fussball",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
       {
         "title": "LOW QUALITY",
         "logo": ""
@@ -1795,13 +1909,14 @@
       "eventName": "DARTS - PDC WORLD CHAMPIONSHIP",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/23 12:45:00 +0000",
-      "endTime": "2026/12/23 17:00:00 +0000"
+      "startTime": "2026/12/23 19:15:00 +0000",
+      "endTime": "2026/12/23 23:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
       "DAZN SPORTS FHD",
+      "DAZN SPORTS DE",
       "SPORT 1 FHD",
       "NOVA SPORT FHD",
       "LOW QUALITY",
@@ -1810,6 +1925,10 @@
     "formatsNew": [
       {
         "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS DE",
         "logo": ""
       },
       {
@@ -1849,11 +1968,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1877,11 +2006,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1905,11 +2034,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "YAHOO SPORTS FHD"
+      "YAHOO SPORTS FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "YAHOO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1933,11 +2067,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv Live",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1961,11 +2100,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv Live",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1989,49 +2133,77 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50141,
-    "title": "Dubai vs Panathinaikos",
-    "image": "o",
-    "cat": "Euroleague",
-    "eventInfo": {
-      "teamA": "Dubai",
-      "teamB": "Panathinaikos",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/526165/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3508/image",
-      "eventName": "BC Dubai vs Panathinaikos BC",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 16:00:00 +0000",
-      "endTime": "2026/12/23 19:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "YAHOO SPORTS FHD",
       "DUDE Tv Live",
       "LOW QUALITY"
     ],
     "formatsNew": [
-      {
-        "title": "YAHOO SPORTS FHD",
-        "logo": ""
-      },
       {
         "title": "DUDE Tv Live",
         "logo": ""
       },
       {
         "title": "LOW QUALITY",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50142,
+    "title": "UConn vs Georgetown",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "UConn",
+      "teamB": "Georgetown",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34598/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/41211/image",
+      "eventName": "Connecticut Huskies vs Georgetown Hoyas",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 20:00:00 +0000",
+      "endTime": "2026/12/23 23:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "SERVER 1 HD",
+      "LOW QUALITY"
+    ],
+    "formatsNew": [
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50143,
+    "title": "Colonials vs Ohio",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "Colonials",
+      "teamB": "Ohio",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34657/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/41212/image",
+      "eventName": "Robert Morris Colonials vs Ohio Bobcats",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 19:00:00 +0000",
+      "endTime": "2026/12/23 22:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "SERVER 1 HD"
+    ],
+    "formatsNew": [
+      {
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
