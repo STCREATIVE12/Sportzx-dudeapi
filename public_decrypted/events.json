@@ -89,8 +89,8 @@
       "eventName": "🥊 WWE NXT",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/23 01:00:00 +0000",
-      "endTime": "2026/12/23 03:00:00 +0000"
+      "startTime": "2026/12/30 01:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -171,11 +171,41 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "WILLOW FHD",
+      "WILLOW ALT",
+      "SKY CRICKET FHD",
+      "TEN SPORTS HD",
+      "PTV SPORTS HD",
+      "TAPMAD FHD",
+      "SandBrix HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "WILLOW FHD",
+        "logo": ""
+      },
+      {
+        "title": "WILLOW ALT",
+        "logo": ""
+      },
+      {
+        "title": "SKY CRICKET FHD",
+        "logo": ""
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "TAPMAD FHD",
+        "logo": ""
+      },
+      {
+        "title": "SandBrix HD",
         "logo": ""
       }
     ]
@@ -444,303 +474,19 @@
     ]
   },
   {
-    "id": 50034,
-    "title": "Miami Ohio vs Delaware",
+    "id": 50033,
+    "title": "D3 T20",
     "image": "o",
-    "cat": "NCAA",
+    "cat": "Cricket",
     "eventInfo": {
-      "teamA": "Miami Ohio",
-      "teamB": "Delaware",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4311/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/46643/image",
-      "eventName": "Miami (Oh) Red Hawks vs Delaware Blue Hens",
+      "teamA": "D3 T20",
+      "teamB": "D3 T20",
+      "teamAFlag": "https://tikolu.net/i/atduv",
+      "teamBFlag": "https://tikolu.net/i/atduv",
+      "eventName": "D3 T20 Trophy",
       "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 18:30:00 +0000",
-      "endTime": "2026/12/22 21:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TSN SPORTS FHD",
-      "SERVER 1 HD",
-      "HD SERVER"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD SERVER",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50042,
-    "title": "Georgia Southern vs Toledo",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Georgia Southern",
-      "teamB": "Toledo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/46394/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4362/image",
-      "eventName": "Georgia Southern Eagles vs Toledo Rockets",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 22:00:00 +0000",
-      "endTime": "2026/12/23 01:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TSN SPORTS FHD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50043,
-    "title": "Wizards vs Raptors",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Wizards",
-      "teamB": "Raptors",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-      "eventName": "Washington Wizards vs Toronto Raptors",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/23 00:00:00 +0000",
-      "endTime": "2026/12/23 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "WIZARDS (IN-ARENA FHD)",
-      "RAPTORS (IN-ARENA FHD)",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "WIZARDS (IN-ARENA FHD)",
-        "logo": ""
-      },
-      {
-        "title": "RAPTORS (IN-ARENA FHD)",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50044,
-    "title": "Thunder vs Pistons",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Thunder",
-      "teamB": "Pistons",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-      "eventName": "Oklahoma City Thunder vs Detroit Pistons",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/23 01:00:00 +0000",
-      "endTime": "2026/12/23 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TSN SPORTS FHD",
-      "NBC SPORTS FHD",
-      "SKY TOP EVENT",
-      "PISTONS (IN-ARENA FHD)",
-      "THUNDER (IN-ARENA FHD)",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "NBC SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      },
-      {
-        "title": "PISTONS (IN-ARENA FHD)",
-        "logo": ""
-      },
-      {
-        "title": "THUNDER (IN-ARENA FHD)",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50048,
-    "title": "Warriors vs Mavericks",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Warriors",
-      "teamB": "Mavericks",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-      "eventName": "Golden State Warriors vs Dallas Mavericks",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 03:30:00 +0000",
-      "endTime": "2026/12/23 06:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TSN SPORTS FHD",
-      "NBC SPORTS FHD",
-      "SKY SPORTS MIX",
-      "SKY TOP EVENT"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "NBC SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS MIX",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50052,
-    "title": "Washington vs Arizona St.",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Washington",
-      "teamB": "Arizona St.",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4370/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4380/image",
-      "eventName": "Washington Huskies vs Arizona State Sun Devils",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 01:30:00 +0000",
-      "endTime": "2026/12/23 04:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TSN SPORTS FHD",
-      "TSN 5 SPORTS FHD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "TSN 5 SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50053,
-    "title": "USC vs Western Michigan",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "USC",
-      "teamB": "Western Michigan",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34647/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86784/image",
-      "eventName": "USC Trojans vs Western Michigan Broncos",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 03:00:00 +0000",
-      "endTime": "2026/12/23 05:50:00 +0000"
+      "startTime": "2026/12/23 12:30:00 +0000",
+      "endTime": "2026/12/23 16:15:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -750,72 +496,6 @@
     "formatsNew": [
       {
         "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50054,
-    "title": "Xavier vs Creighton",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Xavier",
-      "teamB": "Creighton",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34648/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/66364/image",
-      "eventName": "Xavier Musketeers vs Creighton Bluejays",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 01:30:00 +0000",
-      "endTime": "2026/12/23 04:20:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50060,
-    "title": "Blue Jackets vs Canadiens",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Blue Jackets",
-      "teamB": "Canadiens",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3683/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3690/image",
-      "eventName": "Columbus Blue Jackets vs Montréal Canadiens",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 00:00:00 +0000",
-      "endTime": "2026/12/23 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv NHL HD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv NHL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -884,39 +564,6 @@
     ]
   },
   {
-    "id": 50064,
-    "title": "Wisconsin vs IPFW",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Wisconsin",
-      "teamB": "IPFW",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34659/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86700/image",
-      "eventName": "Wisconsin Badgers vs Purdue Fort Wayne Mastodons",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 01:00:00 +0000",
-      "endTime": "2026/12/23 03:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DAZN SPORTS FHD",
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "DAZN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50070,
     "title": "South Africa W vs India W",
     "image": "o",
@@ -955,363 +602,6 @@
       },
       {
         "title": "HOTSTAR (IND)",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50071,
-    "title": "Red Wings vs Maple Leafs",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Red Wings",
-      "teamB": "Maple Leafs",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3685/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
-      "eventName": "Detroit Red Wings vs Toronto Maple Leafs",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 00:00:00 +0000",
-      "endTime": "2026/12/23 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD",
-      "SKY SPORTS MIX",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS MIX",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50072,
-    "title": "Islanders vs Bruins",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Islanders",
-      "teamB": "Bruins",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3703/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3677/image",
-      "eventName": "New York Islanders vs Boston Bruins",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 00:00:00 +0000",
-      "endTime": "2026/12/23 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv NHL HD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv NHL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50075,
-    "title": "Rangers vs Devils",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Rangers",
-      "teamB": "Devils",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3701/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
-      "eventName": "New York Rangers vs New Jersey Devils",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 00:00:00 +0000",
-      "endTime": "2026/12/23 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv NHL HD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv NHL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50076,
-    "title": "Penguins vs Sabres",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Penguins",
-      "teamB": "Sabres",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3678/image",
-      "eventName": "Pittsburgh Penguins vs Buffalo Sabres",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 00:00:00 +0000",
-      "endTime": "2026/12/23 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv NHL HD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv NHL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50077,
-    "title": "Lightning vs Blues",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Lightning",
-      "teamB": "Blues",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3694/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3695/image",
-      "eventName": "Tampa Bay Lightning vs St. Louis Blues",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 00:00:00 +0000",
-      "endTime": "2026/12/23 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv NHL HD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv NHL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50078,
-    "title": "Stars vs Flames",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Stars",
-      "teamB": "Flames",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3684/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3679/image",
-      "eventName": "Dallas Stars vs Calgary Flames",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 01:00:00 +0000",
-      "endTime": "2026/12/23 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv NHL HD",
-      "DUDE Tv Live",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv NHL HD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50081,
-    "title": "Wild vs Kings",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Wild",
-      "teamB": "Kings",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3689/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3688/image",
-      "eventName": "Minnesota Wild vs Los Angeles Kings",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 01:00:00 +0000",
-      "endTime": "2026/12/23 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv NHL HD",
-      "DUDE Tv Live",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv NHL HD",
-        "logo": ""
-      },
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50082,
-    "title": "Predators vs Jets",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Predators",
-      "teamB": "Jets",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3705/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3676/image",
-      "eventName": "Nashville Predators vs Winnipeg Jets",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 01:00:00 +0000",
-      "endTime": "2026/12/23 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv NHL HD",
-      "SERVER 1 HD",
-      "FHD QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv NHL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "FHD QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50083,
-    "title": "Ducks vs Golden Knights",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Ducks",
-      "teamB": "Golden Knights",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/257523/image",
-      "eventName": "Anaheim Ducks vs Vegas Golden Knights",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 02:30:00 +0000",
-      "endTime": "2026/12/23 05:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD",
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1397,145 +687,18 @@
       "eventName": "Indian Super League",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/22 11:30:00 +0000",
-      "endTime": "2026/12/22 16:05:00 +0000"
+      "startTime": "2027/01/03 11:30:00 +0000",
+      "endTime": "2027/01/03 16:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SonyLiv - FHD",
-      "SonyLiv (ENG)",
-      "SonyLiv (HIN)",
-      "SonyLiv (BEN)"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SonyLiv - FHD",
+        "title": "Default",
         "logo": ""
-      },
-      {
-        "title": "SonyLiv (ENG)",
-        "logo": ""
-      },
-      {
-        "title": "SonyLiv (HIN)",
-        "logo": ""
-      },
-      {
-        "title": "SonyLiv (BEN)",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50087,
-    "title": "Villanova vs Providence",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Villanova",
-      "teamB": "Providence",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34618/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/87350/image",
-      "eventName": "Villanova Wildcats vs Providence Friars",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 23:30:00 +0000",
-      "endTime": "2026/12/23 02:20:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50088,
-    "title": "Michigan State vs Oakland",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Michigan State",
-      "teamB": "Oakland",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34656/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/41217/image",
-      "eventName": "Michigan State Spartans vs Oakland Golden Grizzlies",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 23:00:00 +0000",
-      "endTime": "2026/12/23 01:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50089,
-    "title": "Ohio State vs Mississippi Valley",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Ohio State",
-      "teamB": "Mississippi Valley",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34650/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/66336/image",
-      "eventName": "Ohio State Buckeyes vs Mississippi Valley State Delta Devils",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 21:00:00 +0000",
-      "endTime": "2026/12/22 23:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50093,
-    "title": "New Zealand W vs Bangladesh W",
-    "image": "o",
-    "cat": "Cricket",
-    "eventInfo": {
-      "teamA": "NZ-W",
-      "teamB": "BAN-W",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-      "eventName": "New Zealand Women vs Bangladesh Women",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 22:00:00 +0000",
-      "endTime": "2026/12/23 05:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TNT SPORTS FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "TNT SPORTS FHD",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
       }
     ]
   },
@@ -1621,35 +784,6 @@
     "formatsNew": [
       {
         "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50121,
-    "title": "Kraken vs Sharks",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Kraken",
-      "teamB": "Sharks",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3696/image",
-      "eventName": "Seattle Kraken vs San Jose Sharks",
-      "eventType": "null",
-      "eventBanner": "null",
-      "isHot": "0",
-      "startTime": "2026/12/23 02:40:00 +0000",
-      "endTime": "2026/12/23 05:40:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1846,6 +980,174 @@
     "formatsNew": [
       {
         "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50129,
+    "title": "Galatasaray vs Muşspor",
+    "image": "o",
+    "cat": "Türkiye Kupası",
+    "eventInfo": {
+      "teamA": "Galatasaray",
+      "teamB": "Muşspor",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3061/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/422063/image",
+      "eventName": "Galatasaray vs Muş Spor Kulübü",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 17:30:00 +0000",
+      "endTime": "2026/12/23 19:35:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50130,
+    "title": "Alanyaspor vs 1461 Trabzon",
+    "image": "o",
+    "cat": "Türkiye Kupası",
+    "eventInfo": {
+      "teamA": "Alanyaspor",
+      "teamB": "1461 Trabzon",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/6362/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/297098/image",
+      "eventName": "Alanyaspor vs 1461 Trabzon",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 16:00:00 +0000",
+      "endTime": "2026/12/23 18:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50131,
+    "title": "Karagümrük vs Rizespor",
+    "image": "o",
+    "cat": "Türkiye Kupası",
+    "eventInfo": {
+      "teamA": "Karagümrük",
+      "teamB": "Rizespor",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4954/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
+      "eventName": "Fatih Karagümrük vs Çaykur Rizespor",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 14:00:00 +0000",
+      "endTime": "2026/12/23 16:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50132,
+    "title": "Erzurumspor vs Antalyaspor",
+    "image": "o",
+    "cat": "Türkiye Kupası",
+    "eventInfo": {
+      "teamA": "Erzurumspor",
+      "teamB": "Antalyaspor",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/55603/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3056/image",
+      "eventName": "Erzurumspor FK vs Antalyaspor",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 13:00:00 +0000",
+      "endTime": "2026/12/23 15:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50133,
+    "title": "Sivasspor vs Samsunspor",
+    "image": "o",
+    "cat": "Türkiye Kupası",
+    "eventInfo": {
+      "teamA": "Sivasspor",
+      "teamB": "Samsunspor",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
+      "eventName": "Sivasspor vs Samsunspor",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 12:00:00 +0000",
+      "endTime": "2026/12/23 14:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50134,
+    "title": "Melbourne vs Cairns",
+    "image": "o",
+    "cat": "NBL",
+    "eventInfo": {
+      "teamA": "Melbourne",
+      "teamB": "Cairns",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3608/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3604/image",
+      "eventName": "Melbourne United vs Cairns Taipans",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/23 09:00:00 +0000",
+      "endTime": "2026/12/23 11:45:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "FHD LIVE"
+    ],
+    "formatsNew": [
+      {
+        "title": "FHD LIVE",
         "logo": ""
       }
     ]
