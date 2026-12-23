@@ -96,8 +96,7 @@
     "publish": "1",
     "formats": [
       "DUDE Tv NXT Live",
-      "DUDE Tv Live",
-      "NXT LIVE [FHD]"
+      "DUDE Tv Live"
     ],
     "formatsNew": [
       {
@@ -106,10 +105,6 @@
       },
       {
         "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "NXT LIVE [FHD]",
         "logo": ""
       }
     ]
@@ -536,18 +531,43 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
       "eventName": "Washington Wizards vs Toronto Raptors",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/23 00:00:00 +0000",
       "endTime": "2026/12/23 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "WIZARDS (IN-ARENA FHD)",
+      "RAPTORS (IN-ARENA FHD)",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "WIZARDS (IN-ARENA FHD)",
+        "logo": ""
+      },
+      {
+        "title": "RAPTORS (IN-ARENA FHD)",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -564,7 +584,7 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
       "eventName": "Oklahoma City Thunder vs Detroit Pistons",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/23 01:00:00 +0000",
       "endTime": "2026/12/23 04:00:00 +0000"
     },
@@ -573,7 +593,13 @@
     "formats": [
       "TSN SPORTS FHD",
       "NBC SPORTS FHD",
-      "SKY TOP EVENT"
+      "SKY TOP EVENT",
+      "PISTONS (IN-ARENA FHD)",
+      "THUNDER (IN-ARENA FHD)",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -586,6 +612,30 @@
       },
       {
         "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "PISTONS (IN-ARENA FHD)",
+        "logo": ""
+      },
+      {
+        "title": "THUNDER (IN-ARENA FHD)",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -653,7 +703,9 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "TSN 5 SPORTS FHD"
+      "TSN 5 SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -662,6 +714,14 @@
       },
       {
         "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -713,11 +773,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -741,11 +801,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv NHL HD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv NHL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -832,11 +902,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN SPORTS FHD",
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -904,7 +979,9 @@
     "publish": "1",
     "formats": [
       "PREMIER SPORTS FHD",
-      "SKY SPORTS MIX"
+      "SKY SPORTS MIX",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -913,6 +990,14 @@
       },
       {
         "title": "SKY SPORTS MIX",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -936,11 +1021,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv NHL HD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv NHL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -964,11 +1064,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv NHL HD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv NHL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -992,11 +1102,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv NHL HD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv NHL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1020,11 +1140,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv NHL HD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv NHL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1048,11 +1178,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv NHL HD",
+      "DUDE Tv Live",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv NHL HD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1076,11 +1221,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv NHL HD",
+      "DUDE Tv Live",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv NHL HD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1104,11 +1264,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DUDE Tv NHL HD",
+      "SERVER 1 HD",
+      "FHD QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DUDE Tv NHL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "FHD QUALITY",
         "logo": ""
       }
     ]
@@ -1132,11 +1302,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "PREMIER SPORTS FHD"
+      "PREMIER SPORTS FHD",
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
         "title": "PREMIER SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1271,11 +1446,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1299,11 +1474,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1365,74 +1540,58 @@
     ]
   },
   {
-    "id": 50119,
-    "title": "Inter vs Lazio",
+    "id": 50118,
+    "title": "Newcastle vs Man City",
     "image": "o",
-    "cat": "Supercoppa Italiana",
+    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "eventInfo": {
-      "teamA": "Inter",
-      "teamB": "Lazio",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
-      "eventName": "Inter vs Lazio",
+      "teamA": "Newcastle",
+      "teamB": "Man City",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/39/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
+      "eventName": "Newcastle United vs Manchester City",
       "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/22 20:00:00 +0000",
-      "endTime": "2026/12/22 22:05:00 +0000"
+      "eventBanner": "null",
+      "isHot": "0",
+      "startTime": "2026/12/26 20:00:00 +0000",
+      "endTime": "2026/12/26 22:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "PARAMOUNT+ FHD",
-      "FUBO SPORTS FHD",
-      "PREMIER SPORTS FHD",
-      "DAZN SPORTS FHD",
-      "FUBO SPORTS ALT",
-      "D SPORTS FHD",
-      "ITALIA1 SPORTS FHD",
-      "SPORT1 CZ FHD",
-      "HD QUALITY",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "PARAMOUNT+ FHD",
-        "logo": "https://play-lh.googleusercontent.com/uGA0LQgKgpxcG8Dz8haVYKs1KZTUnPu5hGhcGmXyaVXFLS-yn1LLnECUG6lb4aZVMw"
-      },
-      {
-        "title": "FUBO SPORTS FHD",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50119,
+    "title": "Hull vs Liverpool",
+    "image": "o",
+    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Hull",
+      "teamB": "Liverpool",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
+      "eventName": "Hull City vs Liverpool FC",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/26 17:30:00 +0000",
+      "endTime": "2026/12/26 19:35:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "PREMIER SPORTS FHD",
-        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
-      },
-      {
-        "title": "DAZN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "FUBO SPORTS ALT",
-        "logo": ""
-      },
-      {
-        "title": "D SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "ITALIA1 SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SPORT1 CZ FHD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
@@ -1486,6 +1645,34 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "SERVER 1 HD"
+    ],
+    "formatsNew": [
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50122,
+    "title": "Everton vs Sunderland",
+    "image": "o",
+    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Everton",
+      "teamB": "Sunderland",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/48/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
+      "eventName": "Everton vs Sunderland",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/26 15:00:00 +0000",
+      "endTime": "2026/12/26 17:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
       "Default"
     ],
     "formatsNew": [
@@ -1496,801 +1683,169 @@
     ]
   },
   {
-    "id": 50122,
-    "title": "Sporting vs Estoril",
-    "image": "o",
-    "cat": "Liga Portugal",
-    "eventInfo": {
-      "teamA": "Sporting",
-      "teamB": "Estoril",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4500/image",
-      "eventName": "Sporting CP vs Estoril Praia",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 20:45:00 +0000",
-      "endTime": "2026/12/22 22:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "beIN SPORTS FHD",
-      "SportDigital Fussball",
-      "beIN SPORTS 3 FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "beIN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SportDigital Fussball",
-        "logo": ""
-      },
-      {
-        "title": "beIN SPORTS 3 FHD",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50123,
-    "title": "Braga vs Académico Viseu",
+    "title": "Fulham vs Brighton",
     "image": "o",
-    "cat": "Liga Portugal",
+    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "eventInfo": {
-      "teamA": "Braga",
-      "teamB": "Académico Viseu",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3022/image",
-      "eventName": "Sporting Braga vs Académico Viseu FC",
+      "teamA": "Fulham",
+      "teamB": "Brighton",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/43/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
+      "eventName": "Fulham vs Brighton & Hove Albion",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/22 18:45:00 +0000",
-      "endTime": "2026/12/22 20:50:00 +0000"
+      "startTime": "2026/12/26 15:00:00 +0000",
+      "endTime": "2026/12/26 17:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live",
-      "HD  QUALITY",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "HD  QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
   },
   {
     "id": 50124,
-    "title": "Mansfield vs Leyton Orient",
+    "title": "Ipswich vs Brentford",
     "image": "o",
-    "cat": "League One 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "eventInfo": {
-      "teamA": "Mansfield",
-      "teamB": "Leyton Orient",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/70/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/83/image",
-      "eventName": "Mansfield Town vs Leyton Orient",
+      "teamA": "Ipswich",
+      "teamB": "Brentford",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/50/image",
+      "eventName": "Ipswich Town vs Brentford",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/22 19:45:00 +0000",
-      "endTime": "2026/12/22 21:50:00 +0000"
+      "startTime": "2026/12/26 15:00:00 +0000",
+      "endTime": "2026/12/26 17:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
   },
   {
     "id": 50125,
-    "title": "Barnet vs Leicester",
+    "title": "Tottenham vs Bournemouth",
     "image": "o",
-    "cat": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "eventInfo": {
-      "teamA": "Barnet",
-      "teamB": "Leicester",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/77/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/31/image",
-      "eventName": "Barnet vs Leicester City",
+      "teamA": "Tottenham",
+      "teamB": "Bournemouth",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/33/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
+      "eventName": "Tottenham Hotspur vs Bournemouth",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 21:05:00 +0000"
+      "startTime": "2026/12/26 15:00:00 +0000",
+      "endTime": "2026/12/26 17:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
   },
   {
     "id": 50126,
-    "title": "Luton vs Crystal Palace U21",
+    "title": "Aston Villa vs Leeds",
     "image": "o",
-    "cat": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "eventInfo": {
-      "teamA": "Luton",
-      "teamB": "Crystal Palace U21",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/72/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/77869/image",
-      "eventName": "Luton Town vs Crystal Palace U21",
+      "teamA": "Aston Villa",
+      "teamB": "Leeds",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
+      "eventName": "Aston Villa vs Leeds United",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 21:05:00 +0000"
+      "startTime": "2026/12/26 12:30:00 +0000",
+      "endTime": "2026/12/26 14:35:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "HD QUALITY",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
   },
   {
     "id": 50127,
-    "title": "Notts County vs Blackpool",
+    "title": "Kilmarnock vs Rangers",
     "image": "o",
-    "cat": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "cat": "Scottish Premiership",
     "eventInfo": {
-      "teamA": "Notts County",
-      "teamB": "Blackpool",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/56/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/67/image",
-      "eventName": "Notts County vs Blackpool",
+      "teamA": "Kilmarnock",
+      "teamB": "Rangers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2347/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2351/image",
+      "eventName": "Kilmarnock vs Rangers",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 21:05:00 +0000"
+      "startTime": "2026/12/26 17:45:00 +0000",
+      "endTime": "2026/12/26 19:50:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
   },
   {
     "id": 50128,
-    "title": "Wycombe vs Arsenal U21",
+    "title": "Celtic vs Motherwell",
     "image": "o",
-    "cat": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "cat": "Scottish Premiership",
     "eventInfo": {
-      "teamA": "Wycombe",
-      "teamB": "Arsenal U21",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/62/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/36554/image",
-      "eventName": "Wycombe Wanderers vs Arsenal U21",
+      "teamA": "Celtic",
+      "teamB": "Motherwell",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2352/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2346/image",
+      "eventName": "Celtic vs Motherwell",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 21:05:00 +0000"
+      "startTime": "2026/12/26 15:00:00 +0000",
+      "endTime": "2026/12/26 17:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "HD QUALITY",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50129,
-    "title": "Fenerbahçe vs 24 Erzincanspor",
-    "image": "o",
-    "cat": "Türkiye Kupası",
-    "eventInfo": {
-      "teamA": "Fenerbahçe",
-      "teamB": "24 Erzincanspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3052/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/297101/image",
-      "eventName": "Fenerbahçe vs Erzincan Spor Kulübü",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 17:30:00 +0000",
-      "endTime": "2026/12/22 19:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SportDigital Fussball",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SportDigital Fussball",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50130,
-    "title": "DARTS",
-    "image": "o",
-    "cat": "Darts",
-    "eventInfo": {
-      "teamA": "Darts",
-      "teamB": "Darts",
-      "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-      "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-      "eventName": "DARTS - PDC WORLD CHAMPION",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 19:15:00 +0000",
-      "endTime": "2026/12/22 23:15:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DAZN SPORTS DE",
-      "SPORT 1 DE",
-      "NOVA SPORT FHD",
-      "SKY MAIN EVENT",
-      "SKY SPORTS DARTS",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DAZN SPORTS DE",
-        "logo": ""
-      },
-      {
-        "title": "SPORT 1 DE",
-        "logo": ""
-      },
-      {
-        "title": "NOVA SPORT FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY MAIN EVENT",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS DARTS",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50131,
-    "title": "Adana vs Amedspor",
-    "image": "o",
-    "cat": "Türkiye Kupası",
-    "eventInfo": {
-      "teamA": "Adana 01",
-      "teamB": "Amedspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/485451/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/207011/image",
-      "eventName": "Adana 01 FK vs Amedspor",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 15:00:00 +0000",
-      "endTime": "2026/12/22 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SportDigital Fussball",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SportDigital Fussball",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50132,
-    "title": "Colorado vs North Dakota",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Colorado",
-      "teamB": "North Dakota",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/66360/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86714/image",
-      "eventName": "Colorado Buffaloes vs North Dakota Fighting Sioux",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 20:00:00 +0000",
-      "endTime": "2026/12/22 22:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50133,
-    "title": "James Madison vs Coppin St.",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "James Madison",
-      "teamB": "Coppin St.",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86668/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/101897/image",
-      "eventName": "James Madison Dukes vs Coppin State Eagles",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 20:00:00 +0000",
-      "endTime": "2026/12/22 22:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50134,
-    "title": "Louisiana Tech vs Jackson State",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Louisiana Tech",
-      "teamB": "Jackson State",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86702/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/88336/image",
-      "eventName": "Louisiana Tech Bulldogs vs Jackson State Tigers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 20:00:00 +0000",
-      "endTime": "2026/12/22 22:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50135,
-    "title": "Clemson vs Colgate",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Clemson",
-      "teamB": "Colgate",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34614/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/89116/image",
-      "eventName": "Clemson Tigers vs Colgate Raiders",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 21:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50136,
-    "title": "Davidson vs Tennessee-Martin",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Davidson",
-      "teamB": "Tennessee-Martin",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/66374/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86634/image",
-      "eventName": "Davidson Wildcats vs Tennessee Martin Skyhawks",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 21:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50137,
-    "title": "Rice vs TX Southern",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Rice",
-      "teamB": "TX Southern",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/87344/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/101891/image",
-      "eventName": "Rice Owls vs Texas Southern Tigers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 21:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50138,
-    "title": "New Hampshire vs Fairfield",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "New Hampshire",
-      "teamB": "Fairfield",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/101911/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86680/image",
-      "eventName": "New Hampshire Wildcats vs Fairfield Stags",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 18:00:00 +0000",
-      "endTime": "2026/12/22 20:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50139,
-    "title": "Kentucky vs Sacred Heart",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Kentucky",
-      "teamB": "Sacred Heart",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/41210/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/212443/image",
-      "eventName": "Kentucky Wildcats vs Sacred Heart Pioneers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 18:00:00 +0000",
-      "endTime": "2026/12/22 20:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50140,
-    "title": "UCF vs Towson",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "UCF",
-      "teamB": "Towson",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86750/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86618/image",
-      "eventName": "UCF Knights vs Towson State Tigers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 18:00:00 +0000",
-      "endTime": "2026/12/22 20:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50141,
-    "title": "IUPUI vs Charleston Southern",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "IUPUI",
-      "teamB": "Charleston Southern",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86614/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/89134/image",
-      "eventName": "IUPUI Jaguars vs Charleston Southern Buccaneers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 17:00:00 +0000",
-      "endTime": "2026/12/22 19:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50142,
-    "title": "Wolfpack vs Alabama A&M Bulldogs",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "NC State",
-      "teamB": "Alabama A&M",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/66370/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/88920/image",
-      "eventName": "North Carolina State Wolfpack vs Alabama A&M Bulldogs",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 18:00:00 +0000",
-      "endTime": "2026/12/22 20:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50143,
-    "title": "V. Bologna vs Real Madrid",
-    "image": "o",
-    "cat": "Euroleague",
-    "eventInfo": {
-      "teamA": "V. Bologna",
-      "teamB": "Real Madrid",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3540/image",
-      "eventName": "Virtus Bologna vs Real Madrid",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 19:30:00 +0000",
-      "endTime": "2026/12/22 22:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Yahho SPORTS FHD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "Yahho SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50144,
-    "title": "Bayern vs Olympiacos",
-    "image": "o",
-    "cat": "Euroleague",
-    "eventInfo": {
-      "teamA": "Bayern",
-      "teamB": "Olympiacos",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/26071/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3501/image",
-      "eventName": "Bayern München vs Olympiacos BC",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 22:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50145,
-    "title": "ASVEL vs Barça",
-    "image": "o",
-    "cat": "Euroleague",
-    "eventInfo": {
-      "teamA": "ASVEL",
-      "teamB": "Barça",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3536/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3543/image",
-      "eventName": "LDLC ASVEL Lyon-Villeurbanne vs Barça Basket",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 19:00:00 +0000",
-      "endTime": "2026/12/22 22:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50146,
-    "title": "Hapoel TA vs Partizan Mozzart",
-    "image": "o",
-    "cat": "Euroleague",
-    "eventInfo": {
-      "teamA": "Hapoel TA",
-      "teamB": "Partizan Mozzart",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/82179/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6637/image",
-      "eventName": "Hapoel Tel-Aviv vs KK Partizan Mozzart Bet",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/22 18:45:00 +0000",
-      "endTime": "2026/12/22 21:45:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DUDE Tv Live",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
