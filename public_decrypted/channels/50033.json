@@ -1,9 +1,50 @@
 [
   {
+    "name": "T SPORTS - AQ",
+    "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+    "scheme": 0,
     "api": "",
-    "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
-    "logo": "",
-    "title": "Default",
+    "tokenApi": "",
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "customUa": false,
+    "title": "T SPORTS - AQ",
+    "type": "0"
+  },
+  {
+    "name": "T SPORTS HD",
+    "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+    "scheme": 0,
+    "api": "",
+    "tokenApi": "",
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "customUa": false,
+    "title": "T SPORTS HD",
+    "type": "0"
+  },
+  {
+    "name": "T SPORTS FHD",
+    "link": "http://103.209.196.22:84/feed1001/index.m3u8",
+    "scheme": 0,
+    "api": "",
+    "tokenApi": "",
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "customUa": false,
+    "title": "T SPORTS FHD",
+    "type": "0"
+  },
+  {
+    "name": "FANCODE [IND]",
+    "link": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+    "scheme": 0,
+    "api": "",
+    "tokenApi": "",
+    "hasHeader": false,
+    "hasVpnDetection": false,
+    "customUa": false,
+    "title": "FANCODE [IND]",
     "type": "0"
   }
 ]
