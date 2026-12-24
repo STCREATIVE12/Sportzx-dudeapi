@@ -369,6 +369,7 @@
       "TSN 3 SPORTS FHD",
       "TSN 4 SPORTS FHD",
       "TSN 5 SPORTS FHD",
+      "SporTV BR FHD",
       "SKY TOP EVENT"
     ],
     "formatsNew": [
@@ -386,6 +387,10 @@
       },
       {
         "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SporTV BR FHD",
         "logo": ""
       },
       {
@@ -562,11 +567,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -654,17 +669,12 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DAZN SPORTS [PRELIMS]",
       "DAZN PPV HD",
       "SERVER 1 HD",
       "SERVER 2 HD",
       "LOW QUALITY"
     ],
     "formatsNew": [
-      {
-        "title": "DAZN SPORTS [PRELIMS]",
-        "logo": ""
-      },
       {
         "title": "DAZN PPV HD",
         "logo": ""
@@ -738,9 +748,9 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
       "eventName": "India vs Sri Lanka",
       "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/24 13:30:00 +0000",
-      "endTime": "2026/12/24 17:30:00 +0000"
+      "isHot": "0",
+      "startTime": "2026/12/27 13:30:00 +0000",
+      "endTime": "2026/12/27 17:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1094,11 +1104,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]

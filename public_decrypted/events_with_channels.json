@@ -673,6 +673,7 @@
       "TSN 3 SPORTS FHD",
       "TSN 4 SPORTS FHD",
       "TSN 5 SPORTS FHD",
+      "SporTV BR FHD",
       "SKY TOP EVENT"
     ],
     "formatsNew": [
@@ -690,6 +691,10 @@
       },
       {
         "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SporTV BR FHD",
         "logo": ""
       },
       {
@@ -724,6 +729,13 @@
         "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "logo": "",
         "title": "TSN 5 SPORTS FHD",
+        "type": "1"
+      },
+      {
+        "api": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "SporTV BR FHD",
         "type": "1"
       },
       {
@@ -1050,11 +1062,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
@@ -1065,6 +1087,20 @@
         "logo": "",
         "title": "TSN SPORTS FHD",
         "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63384/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/MMMMAAAa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -1211,17 +1247,12 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DAZN SPORTS [PRELIMS]",
       "DAZN PPV HD",
       "SERVER 1 HD",
       "SERVER 2 HD",
       "LOW QUALITY"
     ],
     "formatsNew": [
-      {
-        "title": "DAZN SPORTS [PRELIMS]",
-        "logo": ""
-      },
       {
         "title": "DAZN PPV HD",
         "logo": ""
@@ -1240,13 +1271,6 @@
       }
     ],
     "decoded_channels": [
-      {
-        "api": "134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7",
-        "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "DAZN SPORTS [PRELIMS]",
-        "type": "1"
-      },
       {
         "api": "",
         "link": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
@@ -1382,9 +1406,9 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
       "eventName": "India vs Sri Lanka",
       "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/24 13:30:00 +0000",
-      "endTime": "2026/12/24 17:30:00 +0000"
+      "isHot": "0",
+      "startTime": "2026/12/27 13:30:00 +0000",
+      "endTime": "2026/12/27 17:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1945,20 +1969,38 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "link": "https://live1080.nyxelledgepipeline.com/live/channel24.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
         "logo": "",
-        "title": "Default",
+        "title": "HD QUALITY",
+        "type": "0",
+        "name": "HD SERVER",
+        "scheme": 0,
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/MMMM.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
         "type": "0"
       }
     ],
