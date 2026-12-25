@@ -535,7 +535,13 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "TSN 3 SPORTS FHD"
+      "TSN 3 SPORTS FHD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "SERVER 4 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -544,6 +550,30 @@
       },
       {
         "title": "TSN 3 SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 4 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -624,7 +654,11 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "TSN 5 SPORTS FHD"
+      "TSN 5 SPORTS FHD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "SERVER 4 HD"
     ],
     "formatsNew": [
       {
@@ -633,6 +667,22 @@
       },
       {
         "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 4 HD",
         "logo": ""
       }
     ]
@@ -657,7 +707,12 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "TSN 5 SPORTS FHD"
+      "TSN 5 SPORTS FHD",
+      "NBA ABC SPORTS",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -666,6 +721,26 @@
       },
       {
         "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "NBA ABC SPORTS",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1144,16 +1219,51 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "NETFLIX (Multi-Audio)",
+      "NETFLIX (SPANISH)",
       "TSN SPORTS FHD",
-      "TSN 3 SPORTS FHD"
+      "TSN 3 SPORTS FHD",
+      "DUDE Tv NFL HD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "TSN SPORTS FHD",
+        "title": "NETFLIX (Multi-Audio)",
         "logo": ""
       },
       {
+        "title": "NETFLIX (SPANISH)",
+        "logo": ""
+      },
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
         "title": "TSN 3 SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "DUDE Tv NFL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1178,15 +1288,55 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "TSN 5 SPORTS FHD"
+      "TSN 5 SPORTS FHD",
+      "SKY SPORTS MIX",
+      "SKY TOP EVENT",
+      "NBA ABC SPORTS",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "FHD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
-        "logo": ""
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
       },
       {
         "title": "TSN 5 SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "SKY SPORTS MIX",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVqp1Plsy44x_6pIyvUttdbXc5LMugRMGfldjYKQbI9X_X7txzS2d7WPph"
+      },
+      {
+        "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "NBA ABC SPORTS",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "FHD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
