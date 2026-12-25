@@ -358,24 +358,43 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
       "eventName": "Philadelphia Eagles vs Houston Texans",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/25 01:15:00 +0000",
       "endTime": "2026/12/25 04:45:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "PRIME VIDEO FHD",
       "TSN SPORTS FHD",
+      "PRIME NFL ESPANOL",
       "TSN 3 SPORTS FHD",
       "TSN 4 SPORTS FHD",
       "TSN 5 SPORTS FHD",
       "SporTV BR FHD",
-      "SKY TOP EVENT"
+      "SKY TOP EVENT",
+      "MAIN EVENT FHD",
+      "PRIME NFL FHD",
+      "PRIME NFL HD",
+      "NOW SPORTS FHD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
+        "title": "PRIME VIDEO FHD",
+        "logo": ""
+      },
+      {
         "title": "TSN SPORTS FHD",
         "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "PRIME NFL ESPANOL",
+        "logo": ""
       },
       {
         "title": "TSN 3 SPORTS FHD",
@@ -395,6 +414,42 @@
       },
       {
         "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "MAIN EVENT FHD",
+        "logo": ""
+      },
+      {
+        "title": "PRIME NFL FHD",
+        "logo": ""
+      },
+      {
+        "title": "PRIME NFL HD",
+        "logo": ""
+      },
+      {
+        "title": "NOW SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -539,34 +594,6 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50042,
-    "title": "Tulane vs Wyoming",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Tulane",
-      "teamB": "Wyoming",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4285/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4347/image",
-      "eventName": "Tulane Green Wave vs Wyoming Cowboys",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/24 19:30:00 +0000",
-      "endTime": "2026/12/24 22:40:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
       "TSN SPORTS FHD",
       "SERVER 1 HD",
       "LOW QUALITY"
@@ -641,50 +668,6 @@
       },
       {
         "title": "PTV SPORTS HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50063,
-    "title": "[OLD] Zuffa Boxing 11",
-    "image": "o",
-    "cat": "Boxing",
-    "eventInfo": {
-      "teamA": "J. Paul",
-      "teamB": "C. Doumbe",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/938742/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/491914/image",
-      "eventName": "Jake Paul vs Cédric Doumbe",
-      "eventType": "null",
-      "eventBanner": "https://wsrv.nl/?url=https://tikolu.net/i/vdrsr",
-      "isHot": "1",
-      "startTime": "2026/12/24 13:00:00 +0000",
-      "endTime": "2026/12/25 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DAZN PPV HD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DAZN PPV HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
         "logo": ""
       },
       {
@@ -1081,105 +1064,6 @@
     "formatsNew": [
       {
         "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50129,
-    "title": "Beşiktaş vs Eskişehirspor",
-    "image": "o",
-    "cat": "Türkiye Kupası",
-    "eventInfo": {
-      "teamA": "Beşiktaş",
-      "teamB": "Eskişehirspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6364/image",
-      "eventName": "Beşiktaş JK vs Eskişehirspor",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/24 17:30:00 +0000",
-      "endTime": "2026/12/24 19:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50130,
-    "title": "Trabzonspor vs Sebat Gençlik",
-    "image": "o",
-    "cat": "Türkiye Kupası",
-    "eventInfo": {
-      "teamA": "Trabzonspor",
-      "teamB": "Sebat Gençlik",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/485453/image",
-      "eventName": "Trabzonspor vs Sebat Spor Kulübü",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/24 16:00:00 +0000",
-      "endTime": "2026/12/24 18:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SportDigital Fussball",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SportDigital Fussball",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50131,
-    "title": "Göztepe vs Çorum",
-    "image": "o",
-    "cat": "Türkiye Kupası",
-    "eventInfo": {
-      "teamA": "Göztepe",
-      "teamB": "Çorum",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
-      "eventName": "Göztepe vs Çorum FK",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/24 14:00:00 +0000",
-      "endTime": "2026/12/24 16:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
