@@ -158,15 +158,15 @@
     "image": "o",
     "cat": "BBL",
     "eventInfo": {
-      "teamA": "REN",
-      "teamB": "HUR",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-      "eventName": "Melbourne Renegades vs Hobart Hurricanes",
+      "teamA": "SIX",
+      "teamB": "HEA",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+      "eventName": "Sydney Sixers vs Brisbane Heat",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/24 08:15:00 +0000",
-      "endTime": "2026/12/24 12:00:00 +0000"
+      "startTime": "2026/12/26 07:05:00 +0000",
+      "endTime": "2026/12/26 14:45:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -348,52 +348,32 @@
   },
   {
     "id": 50013,
-    "title": "Philadelphia Eagles",
+    "title": "Seahawks vs Rams",
     "image": "o",
     "cat": "NFL",
     "eventInfo": {
-      "teamA": "Eagles",
-      "teamB": "Texans",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-      "eventName": "Philadelphia Eagles vs Houston Texans",
+      "teamA": "Seahawks",
+      "teamB": "Rams",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4387/image",
+      "eventName": "Seattle Seahawks vs Los Angeles Rams",
       "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/25 01:15:00 +0000",
-      "endTime": "2026/12/25 04:45:00 +0000"
+      "isHot": "0",
+      "startTime": "2026/12/26 01:15:00 +0000",
+      "endTime": "2026/12/26 04:45:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "PRIME VIDEO FHD",
       "TSN SPORTS FHD",
-      "PRIME NFL ESPANOL",
       "TSN 3 SPORTS FHD",
       "TSN 4 SPORTS FHD",
-      "TSN 5 SPORTS FHD",
-      "SporTV BR FHD",
-      "SKY TOP EVENT",
-      "MAIN EVENT FHD",
-      "PRIME NFL FHD",
-      "PRIME NFL HD",
-      "NOW SPORTS FHD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "SERVER 3 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
+      "FOX DEPORTES",
+      "SporTV BR FHD"
     ],
     "formatsNew": [
       {
-        "title": "PRIME VIDEO FHD",
-        "logo": ""
-      },
-      {
         "title": "TSN SPORTS FHD",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
-      },
-      {
-        "title": "PRIME NFL ESPANOL",
         "logo": ""
       },
       {
@@ -405,51 +385,11 @@
         "logo": ""
       },
       {
-        "title": "TSN 5 SPORTS FHD",
+        "title": "FOX DEPORTES",
         "logo": ""
       },
       {
         "title": "SporTV BR FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      },
-      {
-        "title": "MAIN EVENT FHD",
-        "logo": ""
-      },
-      {
-        "title": "PRIME NFL FHD",
-        "logo": ""
-      },
-      {
-        "title": "PRIME NFL HD",
-        "logo": ""
-      },
-      {
-        "title": "NOW SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 3 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -540,19 +480,23 @@
       "teamBFlag": "https://tikolu.net/i/atduv",
       "eventName": "D3 T20 Trophy",
       "eventType": "null",
-      "startTime": "2026/12/24 12:00:00 +0000",
-      "endTime": "2026/12/24 16:00:00 +0000"
+      "startTime": "2026/12/25 12:00:00 +0000",
+      "endTime": "2026/12/25 16:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "DUDE Tv Live",
       "T SPORTS HD",
       "T SPORTS - AQ",
       "T SPORTS FHD",
-      "FANCODE [IND]",
       "T SPORTS BDIX"
     ],
     "formatsNew": [
+      {
+        "title": "DUDE Tv Live",
+        "logo": ""
+      },
       {
         "title": "T SPORTS HD",
         "logo": ""
@@ -566,37 +510,32 @@
         "logo": ""
       },
       {
-        "title": "FANCODE [IND]",
-        "logo": ""
-      },
-      {
         "title": "T SPORTS BDIX",
         "logo": ""
       }
     ]
   },
   {
-    "id": 50034,
-    "title": "UNLV vs San Diego St.",
+    "id": 50042,
+    "title": "Broncos vs Bills",
     "image": "o",
-    "cat": "NCAA",
+    "cat": "NFL",
     "eventInfo": {
-      "teamA": "UNLV",
-      "teamB": "San Diego St.",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4378/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4363/image",
-      "eventName": "UNLV Rebels vs San Diego State Aztecs",
+      "teamA": "Broncos",
+      "teamB": "Bills",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4418/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+      "eventName": "Denver Broncos vs Buffalo Bills",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/25 00:00:00 +0000",
-      "endTime": "2026/12/25 03:10:00 +0000"
+      "startTime": "2026/12/25 21:30:00 +0000",
+      "endTime": "2026/12/26 01:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "TSN 3 SPORTS FHD"
     ],
     "formatsNew": [
       {
@@ -604,11 +543,129 @@
         "logo": ""
       },
       {
-        "title": "SERVER 1 HD",
+        "title": "TSN 3 SPORTS FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50043,
+    "title": "Warriors vs Nuggets",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Warriors",
+      "teamB": "Nuggets",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+      "eventName": "Golden State Warriors vs Denver Nuggets",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/26 03:30:00 +0000",
+      "endTime": "2026/12/26 06:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50044,
+    "title": "Timberwolves vs Thunder",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Timberwolves",
+      "teamB": "Thunder",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+      "eventName": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/26 01:00:00 +0000",
+      "endTime": "2026/12/26 04:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50048,
+    "title": "Lakers vs 76ers",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Lakers",
+      "teamB": "76ers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+      "eventName": "Los Angeles Lakers vs Philadelphia 76ers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/25 22:00:00 +0000",
+      "endTime": "2026/12/26 01:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD",
+      "TSN 5 SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
         "logo": ""
       },
       {
-        "title": "LOW QUALITY",
+        "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50051,
+    "title": "Celtics vs Heat",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Celtics",
+      "teamB": "Heat",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+      "eventName": "Boston Celtics vs Miami Heat",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/25 19:30:00 +0000",
+      "endTime": "2026/12/25 22:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD",
+      "TSN 5 SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 5 SPORTS FHD",
         "logo": ""
       }
     ]
@@ -1064,6 +1121,72 @@
     "formatsNew": [
       {
         "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50129,
+    "title": "Bears vs Packers",
+    "image": "o",
+    "cat": "NFL",
+    "eventInfo": {
+      "teamA": "Bears",
+      "teamB": "Packers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4420/image",
+      "eventName": "Chicago Bears vs Green Bay Packers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/25 18:00:00 +0000",
+      "endTime": "2026/12/25 21:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD",
+      "TSN 3 SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 3 SPORTS FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50130,
+    "title": "Knicks vs Spurs",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Knicks",
+      "teamB": "Spurs",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+      "eventName": "New York Knicks vs San Antonio Spurs",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/25 17:00:00 +0000",
+      "endTime": "2026/12/25 20:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD",
+      "TSN 5 SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 5 SPORTS FHD",
         "logo": ""
       }
     ]
