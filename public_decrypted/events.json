@@ -366,6 +366,7 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
+      "FOX STATION FHD",
       "TSN 3 SPORTS FHD",
       "TSN 4 SPORTS FHD",
       "FOX DEPORTES",
@@ -374,6 +375,10 @@
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "FOX STATION FHD",
         "logo": ""
       },
       {
@@ -486,17 +491,12 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DUDE Tv Live",
       "T SPORTS HD",
       "T SPORTS - AQ",
       "T SPORTS FHD",
       "T SPORTS BDIX"
     ],
     "formatsNew": [
-      {
-        "title": "DUDE Tv Live",
-        "logo": ""
-      },
       {
         "title": "T SPORTS HD",
         "logo": ""
@@ -1187,6 +1187,44 @@
       },
       {
         "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50131,
+    "title": "Al-Jazira vs Al-Dhafra",
+    "image": "o",
+    "cat": "UAE Pro League",
+    "eventInfo": {
+      "teamA": "Al-Jazira",
+      "teamB": "Al-Dhafra",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/8090/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/81305/image",
+      "eventName": "Al-Jazira vs Al-Dhafra",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/25 12:50:00 +0000",
+      "endTime": "2026/12/25 14:55:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "HD SERVER",
+      "SD STREAM",
+      "FHD STREAM"
+    ],
+    "formatsNew": [
+      {
+        "title": "HD SERVER",
+        "logo": ""
+      },
+      {
+        "title": "SD STREAM",
+        "logo": ""
+      },
+      {
+        "title": "FHD STREAM",
         "logo": ""
       }
     ]
