@@ -312,18 +312,12 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "USA TV FHD",
       "DUDE Tv WWE",
       "WWE LIVE FHD",
       "LOW QUALITY",
-      "SPX LIVE [FHD]",
       "USA TV"
     ],
     "formatsNew": [
-      {
-        "title": "USA TV FHD",
-        "logo": ""
-      },
       {
         "title": "DUDE Tv WWE",
         "logo": ""
@@ -334,10 +328,6 @@
       },
       {
         "title": "LOW QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "SPX LIVE [FHD]",
         "logo": ""
       },
       {
@@ -370,7 +360,13 @@
       "TSN 3 SPORTS FHD",
       "TSN 4 SPORTS FHD",
       "FOX DEPORTES",
-      "SporTV BR FHD"
+      "SporTV BR FHD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "SERVER 4 HD",
+      "FHD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -395,6 +391,30 @@
       },
       {
         "title": "SporTV BR FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 4 HD",
+        "logo": ""
+      },
+      {
+        "title": "FHD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -625,11 +645,31 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "NBA ABC SPORTS",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "FHD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "NBA ABC SPORTS",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "FHD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -658,7 +698,9 @@
       "SERVER 1 HD",
       "SERVER 2 HD",
       "SERVER 3 HD",
-      "SERVER 4 HD"
+      "SERVER 4 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -683,6 +725,14 @@
       },
       {
         "title": "SERVER 4 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -764,9 +814,9 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "WILLOW FHD",
       "TNT SPORTS FHD",
       "FANCODE FHD",
+      "WILLOW FHD",
       "WILLOW ALT",
       "TAPMAD FHD",
       "TEN SPORTS HD",
@@ -775,20 +825,20 @@
     ],
     "formatsNew": [
       {
-        "title": "WILLOW FHD",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
-      },
-      {
         "title": "TNT SPORTS FHD",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
+        "logo": ""
       },
       {
         "title": "FANCODE FHD",
-        "logo": "https://m.media-amazon.com/images/I/21K+HipHr6L.png"
+        "logo": ""
+      },
+      {
+        "title": "WILLOW FHD",
+        "logo": ""
       },
       {
         "title": "WILLOW ALT",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
+        "logo": ""
       },
       {
         "title": "TAPMAD FHD",
