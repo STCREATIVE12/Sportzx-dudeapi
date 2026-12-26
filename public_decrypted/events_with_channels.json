@@ -1077,38 +1077,36 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
-        "api": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "TSN SPORTS FHD",
-        "type": "1"
-      },
-      {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63389/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://chatgpt.hereisman.net/playlist/63440/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
         "title": "SERVER 1 HD",
         "type": "0"
       },
       {
         "api": "",
-        "link": "http://193.47.62.41/hls/MMMMAAAa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "http://193.47.62.41/hls/CZZZAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
         "type": "0"
       }
     ],
-    "channel_status": "cached"
+    "channel_status": "live"
   },
   {
     "id": 50042,
@@ -1130,7 +1128,12 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "SporTV BR FHD"
+      "SporTV BR FHD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "SERVER 4 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -1139,6 +1142,26 @@
       },
       {
         "title": "SporTV BR FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 4 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
@@ -1156,6 +1179,41 @@
         "logo": "",
         "title": "SporTV BR FHD",
         "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63432/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63430/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 2 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63431/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 3 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63439/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 4 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.50/hls/KKKK.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -1179,20 +1237,44 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "link": "https://chatgpt.hereisman.net/playlist/63437/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4c929429-a3ba-4b52-9b5d-5c6184e64973/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "HD QUALITY",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/CZZZAAQQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
         "type": "0"
       }
     ],
@@ -1217,52 +1299,48 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://digitalstream.nba.com/s/q/iq__4TVz9U71hQkX8DgzThNo2mffQ58n/rep/playout/default/hls-clear/playlist.m3u8?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "NBA ABC SPORTS",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63414/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://chatgpt.hereisman.net/playlist/63442/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
         "title": "SERVER 1 HD",
         "type": "0"
       },
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63413/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3e834011-871c-43fd-a566-53005d529781/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
-        "title": "SERVER 2 HD",
+        "title": "HD QUALITY",
         "type": "0"
       },
       {
         "api": "",
-        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c7bce054-2b0c-4137-8c8a-a4400907a508/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "FHD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.55/hls/CCCC.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "http://193.47.62.44/hls/VRVRVR.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
         "type": "0"
       }
     ],
-    "channel_status": "cached"
+    "channel_status": "live"
   },
   {
     "id": 50048,
@@ -1294,9 +1372,9 @@
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "link": "https://chatgpt.hereisman.net/playlist/63448/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "type": "0"
       }
     ],
@@ -1517,7 +1595,9 @@
     "formats": [
       "PREMIER SPORTS FHD",
       "SKY SPORTS MIX",
-      "SKY TOP EVENT"
+      "SKY TOP EVENT",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -1530,6 +1610,14 @@
       },
       {
         "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
@@ -1552,6 +1640,20 @@
         "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "title": "SKY TOP EVENT",
         "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63441/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/33fba811-faa7-47ce-b909-d2c1b3568d38/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -1798,9 +1900,16 @@
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "link": "https://chatgpt.hereisman.net/playlist/63445/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63444/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 2 HD",
         "type": "0"
       }
     ],
@@ -1836,9 +1945,9 @@
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "link": "https://chatgpt.hereisman.net/playlist/63447/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "type": "0"
       }
     ],
@@ -1874,41 +1983,13 @@
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://digitalstream.nba.com/s/q/iq__MBR419ooYzNF5qKoYfyCuevyDu6/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "SUNS (IN-ARENA FHD)",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://digitalstream.nba.com/s/q/iq__3NRMEUUQfXTyUz819tnrWg33HDqb/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "PACERS (IN-ARENA FHD)",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63374/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://chatgpt.hereisman.net/playlist/63449/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
         "title": "SERVER 1 HD",
         "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/274a85cc-097c-4afa-8e8b-fa69f00877fd/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "FHD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.44/hls/KIKIKIAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
       }
     ],
-    "channel_status": "cached"
+    "channel_status": "live"
   },
   {
     "id": 50076,
@@ -1940,13 +2021,13 @@
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63376/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://chatgpt.hereisman.net/playlist/63446/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
         "title": "SERVER 1 HD",
         "type": "0"
       }
     ],
-    "channel_status": "cached"
+    "channel_status": "live"
   },
   {
     "id": 50077,
@@ -2344,69 +2425,9 @@
       "eventName": "Newcastle United vs Manchester City",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/26 20:00:00 +0000",
       "endTime": "2026/12/26 22:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "NBC SPORTS FHD",
-      "SKY SPORTS EPL",
-      "SKY TOP EVENT"
-    ],
-    "formatsNew": [
-      {
-        "title": "NBC SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS EPL",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "NBC SPORTS FHD",
-        "type": "1"
-      },
-      {
-        "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "title": "SKY SPORTS EPL",
-        "type": "1"
-      },
-      {
-        "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "title": "SKY TOP EVENT",
-        "type": "1"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50119,
-    "title": "Hull vs Liverpool",
-    "image": "o",
-    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Hull",
-      "teamB": "Liverpool",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
-      "eventName": "Hull City vs Liverpool FC",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/26 17:30:00 +0000",
-      "endTime": "2026/12/26 19:35:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -2414,13 +2435,13 @@
       "PEACOCK TV FHD",
       "FUBO SPORTS FHD",
       "NBC SPORTS FHD",
-      "SKY SPORT PL FHD",
-      "SKY TOP EVENT",
       "SKY SPORTS EPL",
-      "PEACOCK TV HD",
-      "SKY SPORTS HD",
-      "BeIN Arabic HD",
-      "Arabia HD",
+      "SKY TOP EVENT",
+      "FUBO SPORTS ALT",
+      "MyCO TV - FHD",
+      "NBC SPORTS HD",
+      "beIN ARABIC HD",
+      "beIN ARABIC SD",
       "HD QUALITY",
       "LOW QUALITY"
     ],
@@ -2438,7 +2459,7 @@
         "logo": ""
       },
       {
-        "title": "SKY SPORT PL FHD",
+        "title": "SKY SPORTS EPL",
         "logo": ""
       },
       {
@@ -2446,23 +2467,23 @@
         "logo": ""
       },
       {
-        "title": "SKY SPORTS EPL",
+        "title": "FUBO SPORTS ALT",
         "logo": ""
       },
       {
-        "title": "PEACOCK TV HD",
+        "title": "MyCO TV - FHD",
         "logo": ""
       },
       {
-        "title": "SKY SPORTS HD",
+        "title": "NBC SPORTS HD",
         "logo": ""
       },
       {
-        "title": "BeIN Arabic HD",
+        "title": "beIN ARABIC HD",
         "logo": ""
       },
       {
-        "title": "Arabia HD",
+        "title": "beIN ARABIC SD",
         "logo": ""
       },
       {
@@ -2476,15 +2497,15 @@
     ],
     "decoded_channels": [
       {
-        "api": "74e5cb24fb96d98fb6b4fc5e1de72625:a5002fa8b21e919af088e5dd7ef46673",
-        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ifehrc2frr/out/v1/eef733db54a04501bfb1553242bb4fb1/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "api": "3e8b3a1fcca4aea8c6c48af1491554d7:f6a36b2dbbee45ace655f21eee8bfbc1",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w04adoohf9/out/v1/bdcc6da7ce764c04aa8e00b8b87c88bd/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "logo": "",
         "title": "PEACOCK TV FHD",
         "type": "1"
       },
       {
-        "api": "73329c109c07e0c01a93a957d481b901:4afe000e122fa45a4ef8656401cf379b",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "logo": "",
         "title": "FUBO SPORTS FHD",
         "type": "1"
@@ -2498,9 +2519,9 @@
       },
       {
         "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "logo": "",
-        "title": "SKY SPORT PL FHD",
+        "title": "SKY SPORTS EPL",
         "type": "1"
       },
       {
@@ -2511,60 +2532,68 @@
         "type": "1"
       },
       {
-        "api": "",
-        "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=9XuDjNEEpi2OVPjOvanGsg&e=2098306195&scheme=https|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+        "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+        "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "logo": "",
-        "title": "SKY SPORTS EPL",
+        "title": "FUBO SPORTS ALT",
+        "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8|referer=https://myco.io/",
+        "logo": "",
+        "title": "MyCO TV - FHD",
+        "type": "0",
+        "name": "MYCO - AQ",
+        "scheme": 0,
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63433/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "NBC SPORTS HD",
         "type": "0"
       },
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63424/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "PEACOCK TV HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63427/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SKY SPORTS HD",
-        "type": "0"
-      },
-      {
-        "name": "BeIN Arabic HD",
         "link": "https://cdn.ylpkooralive.online/live1/master.m3u8",
+        "logo": "",
+        "title": "beIN ARABIC HD",
+        "type": "0",
+        "name": "BeIN Arabic HD",
         "scheme": 0,
-        "api": "",
         "tokenApi": "",
         "hasHeader": false,
         "hasVpnDetection": false,
-        "customUa": false,
-        "title": "BeIN Arabic HD",
-        "type": "0"
+        "customUa": false
       },
       {
-        "name": "Arabia HD",
+        "api": "",
         "link": "https://ez.romera.site/wwwer1/index.m3u8",
+        "logo": "",
+        "title": "beIN ARABIC SD",
+        "type": "0",
+        "name": "Arabia HD",
         "scheme": 0,
-        "api": "",
         "tokenApi": "",
         "hasHeader": false,
         "hasVpnDetection": false,
-        "customUa": false,
-        "title": "Arabia HD",
-        "type": "0"
+        "customUa": false
       },
       {
         "api": "",
-        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558710_gqzm.m3u8?auth_key=1798309123-0-0-b53b51403578182637655e2b34d3081c&token=d289d5e2c19f2d53&device=4&platform=rrty",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558720_gqzm.m3u8?auth_key=1798318145-0-0-931d16152dcf16726e246a881768b308&token=6b9a2ddabd87bb7b&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "HD QUALITY",
         "type": "0"
       },
       {
         "api": "",
-        "link": "http://193.47.62.55/hls/HJJJ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "http://193.47.62.50/hls/HJJJA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
         "type": "0"
@@ -2710,196 +2739,6 @@
     "channel_status": "live"
   },
   {
-    "id": 50128,
-    "title": "Celtic vs Motherwell",
-    "image": "o",
-    "cat": "Scottish Premiership",
-    "eventInfo": {
-      "teamA": "Celtic",
-      "teamB": "Motherwell",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2352/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2346/image",
-      "eventName": "Celtic vs Motherwell",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/26 15:00:00 +0000",
-      "endTime": "2026/12/26 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4557668_gqzm.m3u8?auth_key=1798299879-0-0-ade15c0e4947665b30f4c4938cf945e2&token=8e4f5db32349ce83&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "HD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.50/hls/OVVVAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50139,
-    "title": "Bolton vs Burnley",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Bolton",
-      "teamB": "Burnley",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6/image",
-      "eventName": "Bolton Wanderers vs Burnley",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/26 12:30:00 +0000",
-      "endTime": "2026/12/26 14:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PARAMOUNT+ FHD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PARAMOUNT+ FHD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "id": 1,
-        "title": "PARAMOUNT+ FHD",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzagxy80be/out/v1/eb6c7ad097144b529152576ff7077457/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "api": "957c5dc5a71853cefbebc36c066c4acb:37ba19f7329c1f8a870b62f582eb1148",
-        "type": "1",
-        "webLink": "",
-        "defaultLanguage": "",
-        "geo": "ALL",
-        "quality": ""
-      },
-      {
-        "api": "",
-        "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798290575-0-0-df5dabc02faa6ebf7f9e1c6eae793b4c&token=b75c81dc6a6dfd4b&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "HD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.41/hls/F111AAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50140,
-    "title": "Sheffield Utd vs Middlesbrough",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Sheffield Utd",
-      "teamB": "Middlesbrough",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/15/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/36/image",
-      "eventName": "Sheffield United vs Middlesbrough",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/26 12:30:00 +0000",
-      "endTime": "2026/12/26 14:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PARAMOUNT+ FHD",
-      "HD QUALITY",
-      "LOW QUALITY",
-      "TESTING FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "PARAMOUNT+ FHD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "TESTING FHD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "7f6d4db792993d25518c8ef82acf786d:a1a94c12f958edad94fe7025e707ccc9",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j3q9ojemm5/out/v1/f9e4e9a5bdb0421a92c4b6d0fa179ceb/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "PARAMOUNT+ FHD",
-        "type": "1"
-      },
-      {
-        "api": "",
-        "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798290575-0-0-6f4e55f69d98ea5e3c159cd6a023d011&token=cd07524bfdaff938&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "HD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.41/hls/F111AAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "4375af6e8baa8705eb4eeb879137377e:d1e632b327b04d6099683d95afd3740e",
-        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/80dbs13ax5/out/v1/ea4adba0a8c542339070baad4b3dab88/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "TESTING FHD",
-        "type": "1"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
     "id": 50141,
     "title": "Hawks vs Hornets",
     "image": "o",
@@ -2918,11 +2757,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SKY SPORTS MIX"
+      "SKY SPORTS MIX",
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "SKY SPORTS MIX",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
@@ -2932,6 +2786,27 @@
         "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "title": "SKY SPORTS MIX",
         "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63435/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/512caa87-1adb-4ddd-a68d-b0f9326e900e/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "HD QUALITY",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/CZZZAAQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -3269,11 +3144,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
@@ -3284,6 +3169,20 @@
         "logo": "",
         "title": "TSN SPORTS FHD",
         "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63434/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/C666A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -3358,44 +3257,6 @@
         "logo": "",
         "title": "LOW QUALITY",
         "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50151,
-    "title": "Avellino vs Juve Stabia",
-    "image": "o",
-    "cat": "Serie B",
-    "eventInfo": {
-      "teamA": "Avellino",
-      "teamB": "Juve Stabia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2730/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5324/image",
-      "eventName": "US Avellino 1912 vs Juve Stabia",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/26 16:15:00 +0000",
-      "endTime": "2026/12/26 18:20:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Serie BKT FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "Serie BKT FHD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "4af9c6b49ce3cc217218aafddb9a4896:29cbd2babc75a900afa04c1dd8881412",
-        "link": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/dmdxvjxtfd/out/v1/af91ac1c9f22485e9f6acd4873d802db/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "Serie BKT FHD",
-        "type": "1"
       }
     ],
     "channel_status": "live"

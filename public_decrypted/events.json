@@ -548,11 +548,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -577,7 +582,12 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "SporTV BR FHD"
+      "SporTV BR FHD",
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD",
+      "SERVER 4 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -586,6 +596,26 @@
       },
       {
         "title": "SporTV BR FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 4 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -609,11 +639,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -637,11 +677,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -807,7 +857,9 @@
     "formats": [
       "PREMIER SPORTS FHD",
       "SKY SPORTS MIX",
-      "SKY TOP EVENT"
+      "SKY TOP EVENT",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -820,6 +872,14 @@
       },
       {
         "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1291,47 +1351,9 @@
       "eventName": "Newcastle United vs Manchester City",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/26 20:00:00 +0000",
       "endTime": "2026/12/26 22:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "NBC SPORTS FHD",
-      "SKY SPORTS EPL",
-      "SKY TOP EVENT"
-    ],
-    "formatsNew": [
-      {
-        "title": "NBC SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS EPL",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50119,
-    "title": "Hull vs Liverpool",
-    "image": "o",
-    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Hull",
-      "teamB": "Liverpool",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
-      "eventName": "Hull City vs Liverpool FC",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/26 17:30:00 +0000",
-      "endTime": "2026/12/26 19:35:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1339,13 +1361,13 @@
       "PEACOCK TV FHD",
       "FUBO SPORTS FHD",
       "NBC SPORTS FHD",
-      "SKY SPORT PL FHD",
-      "SKY TOP EVENT",
       "SKY SPORTS EPL",
-      "PEACOCK TV HD",
-      "SKY SPORTS HD",
-      "BeIN Arabic HD",
-      "Arabia HD",
+      "SKY TOP EVENT",
+      "FUBO SPORTS ALT",
+      "MyCO TV - FHD",
+      "NBC SPORTS HD",
+      "beIN ARABIC HD",
+      "beIN ARABIC SD",
       "HD QUALITY",
       "LOW QUALITY"
     ],
@@ -1363,7 +1385,7 @@
         "logo": ""
       },
       {
-        "title": "SKY SPORT PL FHD",
+        "title": "SKY SPORTS EPL",
         "logo": ""
       },
       {
@@ -1371,23 +1393,23 @@
         "logo": ""
       },
       {
-        "title": "SKY SPORTS EPL",
+        "title": "FUBO SPORTS ALT",
         "logo": ""
       },
       {
-        "title": "PEACOCK TV HD",
+        "title": "MyCO TV - FHD",
         "logo": ""
       },
       {
-        "title": "SKY SPORTS HD",
+        "title": "NBC SPORTS HD",
         "logo": ""
       },
       {
-        "title": "BeIN Arabic HD",
+        "title": "beIN ARABIC HD",
         "logo": ""
       },
       {
-        "title": "Arabia HD",
+        "title": "beIN ARABIC SD",
         "logo": ""
       },
       {
@@ -1478,120 +1500,6 @@
     ]
   },
   {
-    "id": 50128,
-    "title": "Celtic vs Motherwell",
-    "image": "o",
-    "cat": "Scottish Premiership",
-    "eventInfo": {
-      "teamA": "Celtic",
-      "teamB": "Motherwell",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2352/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2346/image",
-      "eventName": "Celtic vs Motherwell",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/26 15:00:00 +0000",
-      "endTime": "2026/12/26 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50139,
-    "title": "Bolton vs Burnley",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Bolton",
-      "teamB": "Burnley",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6/image",
-      "eventName": "Bolton Wanderers vs Burnley",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/26 12:30:00 +0000",
-      "endTime": "2026/12/26 14:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PARAMOUNT+ FHD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PARAMOUNT+ FHD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50140,
-    "title": "Sheffield Utd vs Middlesbrough",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Sheffield Utd",
-      "teamB": "Middlesbrough",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/15/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/36/image",
-      "eventName": "Sheffield United vs Middlesbrough",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/26 12:30:00 +0000",
-      "endTime": "2026/12/26 14:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PARAMOUNT+ FHD",
-      "HD QUALITY",
-      "LOW QUALITY",
-      "TESTING FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "PARAMOUNT+ FHD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "TESTING FHD",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50141,
     "title": "Hawks vs Hornets",
     "image": "o",
@@ -1610,11 +1518,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SKY SPORTS MIX"
+      "SKY SPORTS MIX",
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "SKY SPORTS MIX",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1805,11 +1728,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1853,34 +1786,6 @@
       },
       {
         "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50151,
-    "title": "Avellino vs Juve Stabia",
-    "image": "o",
-    "cat": "Serie B",
-    "eventInfo": {
-      "teamA": "Avellino",
-      "teamB": "Juve Stabia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2730/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5324/image",
-      "eventName": "US Avellino 1912 vs Juve Stabia",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/26 16:15:00 +0000",
-      "endTime": "2026/12/26 18:20:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Serie BKT FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "Serie BKT FHD",
         "logo": ""
       }
     ]
