@@ -158,15 +158,15 @@
     "image": "o",
     "cat": "BBL",
     "eventInfo": {
-      "teamA": "THU",
-      "teamB": "REN",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-      "eventName": "Sydney Thunder vs Melbourne Renegades",
+      "teamA": "HEA",
+      "teamB": "STR",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+      "eventName": "Brisbane Heat vs Adelaide Strikers",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/27 08:15:00 +0000",
-      "endTime": "2026/12/27 12:15:00 +0000"
+      "startTime": "2026/12/28 08:15:00 +0000",
+      "endTime": "2026/12/28 12:15:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -317,12 +317,17 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "USA TV FHD",
       "DUDE Tv WWE",
       "WWE LIVE FHD",
       "LOW QUALITY",
       "USA TV"
     ],
     "formatsNew": [
+      {
+        "title": "USA TV FHD",
+        "logo": ""
+      },
       {
         "title": "DUDE Tv WWE",
         "logo": ""
@@ -355,8 +360,8 @@
       "eventType": "null",
       "eventBanner": "null",
       "isHot": "0",
-      "startTime": "2026/12/27 08:00:00 +0000",
-      "endTime": "2026/12/27 16:00:00 +0000"
+      "startTime": "2026/12/28 08:00:00 +0000",
+      "endTime": "2026/12/28 16:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1201,12 +1206,12 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PREMIER SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
-        "logo": ""
+        "title": "PREMIER SPORTS FHD",
+        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
       }
     ]
   },
@@ -1323,74 +1328,6 @@
     ]
   },
   {
-    "id": 50085,
-    "title": "India vs Sri Lanka",
-    "image": "o",
-    "cat": "Cricket",
-    "eventInfo": {
-      "teamA": "IND",
-      "teamB": "SL",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-      "eventName": "India vs Sri Lanka",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/27 13:30:00 +0000",
-      "endTime": "2026/12/27 17:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "WILLOW FHD",
-      "WILLOW ALT",
-      "TNT SPORTS FHD",
-      "TAPMAD FHD",
-      "HOTSTAR HIN (IND)",
-      "HOTSTAR ENG (IND)",
-      "HOTSTAR TEL (IND)",
-      "HOTSTAR TAM (IND)",
-      "HOTSTAR KAN (IND)"
-    ],
-    "formatsNew": [
-      {
-        "title": "WILLOW FHD",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
-      },
-      {
-        "title": "WILLOW ALT",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
-      },
-      {
-        "title": "TNT SPORTS FHD",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
-      },
-      {
-        "title": "TAPMAD FHD",
-        "logo": ""
-      },
-      {
-        "title": "HOTSTAR HIN (IND)",
-        "logo": ""
-      },
-      {
-        "title": "HOTSTAR ENG (IND)",
-        "logo": ""
-      },
-      {
-        "title": "HOTSTAR TEL (IND)",
-        "logo": ""
-      },
-      {
-        "title": "HOTSTAR TAM (IND)",
-        "logo": ""
-      },
-      {
-        "title": "HOTSTAR KAN (IND)",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50086,
     "title": "Indian Super League",
     "image": "o",
@@ -1414,6 +1351,67 @@
     "formatsNew": [
       {
         "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50092,
+    "title": "Germany U20 vs Finland U20",
+    "image": "o",
+    "cat": "Hockey",
+    "eventInfo": {
+      "teamA": "Germany U20",
+      "teamB": "Finland U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/43405/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/6391/image",
+      "eventName": "Germany U20 vs Finland U20",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/28 01:30:00 +0000",
+      "endTime": "2026/12/28 04:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD",
+      "TSN 4 SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 4 SPORTS FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50093,
+    "title": "Switzerland U20 vs Norway U20",
+    "image": "o",
+    "cat": "Hockey",
+    "eventInfo": {
+      "teamA": "Switzerland U20",
+      "teamB": "Norway U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/7689/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/43406/image",
+      "eventName": "Switzerland U20 vs Norway U20",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 23:00:00 +0000",
+      "endTime": "2026/12/28 02:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
         "logo": ""
       }
     ]
@@ -1466,11 +1464,56 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "FUBO SPORTS FHD",
+      "SKY SPORTS EPL",
+      "USA TV FHD",
+      "SKY TOP EVENT",
+      "USA NETWORK HD",
+      "MYCO BD - FHD",
+      "beIN ARABIC HD",
+      "beIN ARABIC SD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS EPL",
+        "logo": ""
+      },
+      {
+        "title": "USA TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "USA NETWORK HD",
+        "logo": ""
+      },
+      {
+        "title": "MYCO BD - FHD",
+        "logo": ""
+      },
+      {
+        "title": "beIN ARABIC HD",
+        "logo": ""
+      },
+      {
+        "title": "beIN ARABIC SD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1488,18 +1531,38 @@
       "eventName": "Al-Nassr vs Al Wasl",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/27 16:00:00 +0000",
       "endTime": "2026/12/27 18:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "AFC TV FHD",
+      "SPORTDIGITAL+ 1 HD",
+      "CANAL11 SPORTS HD",
+      "TAPMAD - FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "AFC TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "SPORTDIGITAL+ 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "CANAL11 SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "TAPMAD - FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1520,34 +1583,6 @@
       "isHot": "0",
       "startTime": "2026/12/27 20:30:00 +0000",
       "endTime": "2026/12/27 23:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50122,
-    "title": "Coventry vs Chelsea",
-    "image": "o",
-    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Coventry",
-      "teamB": "Chelsea",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/11/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "eventName": "Coventry City vs Chelsea",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/27 14:00:00 +0000",
-      "endTime": "2026/12/27 16:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1608,11 +1643,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "SERVER 3 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 3 HD",
         "logo": ""
       }
     ]
@@ -1664,11 +1709,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SportDigital Fussball",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SportDigital Fussball",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1720,100 +1770,82 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERIE BKT FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERIE BKT FHD",
         "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50129,
-    "title": "Catanzaro vs Empoli",
-    "image": "o",
-    "cat": "Serie B",
-    "eventInfo": {
-      "teamA": "Catanzaro",
-      "teamB": "Empoli",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2796/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2705/image",
-      "eventName": "Catanzaro vs Empoli",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/27 14:00:00 +0000",
-      "endTime": "2026/12/27 16:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
+      },
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
   },
   {
     "id": 50130,
-    "title": "Modena vs Palermo",
+    "title": "Slovakia U20 vs Sweden U20",
     "image": "o",
-    "cat": "Serie B",
+    "cat": "Hockey",
     "eventInfo": {
-      "teamA": "Modena",
-      "teamB": "Palermo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2706/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
-      "eventName": "Modena vs Palermo",
+      "teamA": "Slovakia U20",
+      "teamB": "Sweden U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/7961/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/39512/image",
+      "eventName": "Slovakia U20 vs Sweden U20",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/27 11:30:00 +0000",
-      "endTime": "2026/12/27 13:35:00 +0000"
+      "startTime": "2026/12/27 20:30:00 +0000",
+      "endTime": "2026/12/27 23:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "TSN SPORTS FHD",
+      "TSN 5 SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 5 SPORTS FHD",
         "logo": ""
       }
     ]
   },
   {
     "id": 50131,
-    "title": "Hearts vs Hibernian",
+    "title": "Latvia U20 vs Czechia U20",
     "image": "o",
-    "cat": "Scottish Premiership",
+    "cat": "Hockey",
     "eventInfo": {
-      "teamA": "Hearts",
-      "teamB": "Hibernian",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2353/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2354/image",
-      "eventName": "Heart of Midlothian vs Hibernian",
+      "teamA": "Latvia U20",
+      "teamB": "Czechia U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/39516/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/39514/image",
+      "eventName": "Latvia U20 vs Czechia U20",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/27 12:00:00 +0000",
-      "endTime": "2026/12/27 14:05:00 +0000"
+      "startTime": "2026/12/27 18:00:00 +0000",
+      "endTime": "2026/12/27 21:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "beIN ENGLISH FHD",
-      "SportDigital Fussball"
+      "TSN SPORTS FHD",
+      "TSN 4 SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "beIN ENGLISH FHD",
+        "title": "TSN SPORTS FHD",
         "logo": ""
       },
       {
-        "title": "SportDigital Fussball",
+        "title": "TSN 4 SPORTS FHD",
         "logo": ""
       }
     ]
@@ -1830,14 +1862,16 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/616/image",
       "eventName": "DARTS PDC World Championship",
       "eventType": "null",
-      "startTime": "2026/12/27 12:45:00 +0000",
-      "endTime": "2026/12/27 17:00:00 +0000"
+      "startTime": "2026/12/27 19:15:00 +0000",
+      "endTime": "2026/12/27 23:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
       "SPORTS 1 - FHD",
       "NOVA SPORTS2 FHD",
+      "DAZN SPORTS (EN)",
+      "DAZN SPORTS (DE)",
       "NOVA SPORTS FHD"
     ],
     "formatsNew": [
@@ -1847,6 +1881,14 @@
       },
       {
         "title": "NOVA SPORTS2 FHD",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (EN)",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (DE)",
         "logo": ""
       },
       {
@@ -1881,6 +1923,230 @@
         "title": "TNT SPORTS 3 FHD",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
       },
+      {
+        "title": "TNT SPORTS FHD",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
+      }
+    ]
+  },
+  {
+    "id": 50134,
+    "title": "Toulouse vs Toulon",
+    "image": "o",
+    "cat": "Rugby",
+    "eventInfo": {
+      "teamA": "Toulouse",
+      "teamB": "Toulon",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4217/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/5760/image",
+      "eventName": "Stade Toulousain vs RC Toulon",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 20:05:00 +0000",
+      "endTime": "2026/12/27 23:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "PREMIER SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "PREMIER SPORTS FHD",
+        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
+      }
+    ]
+  },
+  {
+    "id": 50135,
+    "title": "Munster vs Leinster",
+    "image": "o",
+    "cat": "Rugby",
+    "eventInfo": {
+      "teamA": "Munster",
+      "teamB": "Leinster",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4203/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4210/image",
+      "eventName": "Munster vs Leinster Rugby",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 19:45:00 +0000",
+      "endTime": "2026/12/27 22:45:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "PREMIER SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "PREMIER SPORTS FHD",
+        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
+      }
+    ]
+  },
+  {
+    "id": 50136,
+    "title": "Ulster vs Connacht",
+    "image": "o",
+    "cat": "Rugby",
+    "eventInfo": {
+      "teamA": "Ulster",
+      "teamB": "Connacht",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4211/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/8083/image",
+      "eventName": "Ulster Rugby vs Connacht Rugby",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 17:30:00 +0000",
+      "endTime": "2026/12/27 20:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "PREMIER SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "PREMIER SPORTS FHD",
+        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
+      }
+    ]
+  },
+  {
+    "id": 50137,
+    "title": "Bath vs Leicester",
+    "image": "o",
+    "cat": "Rugby",
+    "eventInfo": {
+      "teamA": "Bath",
+      "teamB": "Leicester",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4196/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4193/image",
+      "eventName": "Bath Rugby vs Leicester Tigers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 17:30:00 +0000",
+      "endTime": "2026/12/27 20:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TNT SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TNT SPORTS FHD",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
+      }
+    ]
+  },
+  {
+    "id": 50138,
+    "title": "Racing 92 vs Paris",
+    "image": "o",
+    "cat": "Rugby",
+    "eventInfo": {
+      "teamA": "Racing 92",
+      "teamB": "Paris",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/36538/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/5758/image",
+      "eventName": "Racing 92 vs Stade Français Paris",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 17:05:00 +0000",
+      "endTime": "2026/12/27 20:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "PREMIER SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "PREMIER SPORTS FHD",
+        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
+      }
+    ]
+  },
+  {
+    "id": 50139,
+    "title": "Vannes vs Stade Rochelais",
+    "image": "o",
+    "cat": "Rugby",
+    "eventInfo": {
+      "teamA": "Vannes",
+      "teamB": "Stade Rochelais",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/228613/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/43847/image",
+      "eventName": "RC Vannes vs Stade Rochelais",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 15:00:00 +0000",
+      "endTime": "2026/12/27 18:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "PREMIER SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "PREMIER SPORTS FHD",
+        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
+      }
+    ]
+  },
+  {
+    "id": 50140,
+    "title": "Edinburgh vs Glasgow",
+    "image": "o",
+    "cat": "Rugby",
+    "eventInfo": {
+      "teamA": "Edinburgh",
+      "teamB": "Glasgow",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4206/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4214/image",
+      "eventName": "Edinburgh Rugby vs Glasgow Warriors",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 15:00:00 +0000",
+      "endTime": "2026/12/27 18:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "PREMIER SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "PREMIER SPORTS FHD",
+        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
+      }
+    ]
+  },
+  {
+    "id": 50141,
+    "title": "Exeter vs Saracens",
+    "image": "o",
+    "cat": "Rugby",
+    "eventInfo": {
+      "teamA": "Exeter",
+      "teamB": "Saracens",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/43335/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4197/image",
+      "eventName": "Exeter Chiefs vs Saracens",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/27 15:05:00 +0000",
+      "endTime": "2026/12/27 18:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TNT SPORTS FHD"
+    ],
+    "formatsNew": [
       {
         "title": "TNT SPORTS FHD",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
