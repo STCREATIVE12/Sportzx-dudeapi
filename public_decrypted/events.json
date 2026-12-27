@@ -419,19 +419,14 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "NFL GAMEPASS FHD",
+      "NBC SPORTS FHD",
       "TSN SPORTS FHD",
-      "ESPN DEPORTES FHD",
-      "DUDE Tv NFL HD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "SERVER 3 HD",
-      "FHD QUALITY",
-      "LOW QUALITY"
+      "SKY TOP EVENT",
+      "SporTV BR FHD"
     ],
     "formatsNew": [
       {
-        "title": "NFL GAMEPASS FHD",
+        "title": "NBC SPORTS FHD",
         "logo": ""
       },
       {
@@ -439,31 +434,11 @@
         "logo": ""
       },
       {
-        "title": "ESPN DEPORTES FHD",
+        "title": "SKY TOP EVENT",
         "logo": ""
       },
       {
-        "title": "DUDE Tv NFL HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 3 HD",
-        "logo": ""
-      },
-      {
-        "title": "FHD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "SporTV BR FHD",
         "logo": ""
       }
     ]
@@ -481,31 +456,34 @@
       "eventName": "NFL REDZONE",
       "eventType": "null",
       "eventBanner": "https://wsrv.nl/?url=https://tikolu.net/i/pmead",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/27 17:55:00 +0000",
       "endTime": "2026/12/28 00:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "RedZone - Week 15",
-      "REDZONE FHD",
+      "RedZone - Week 16",
+      "REDZONE TSN FHD",
+      "NFL GAMEPASS FHD",
       "NFL Konferenz - Week 15",
       "DUDE Tv NFL REDZONE",
       "SERVER 1 HD [USA]",
       "SERVER 2 HD [USA]",
       "SERVER 3 HD [USA]",
-      "NFL NETWORK HD",
-      "LOW SERVER",
-      "REDZONE [FHD]"
+      "NFL NETWORK HD"
     ],
     "formatsNew": [
       {
-        "title": "RedZone - Week 15",
+        "title": "RedZone - Week 16",
         "logo": ""
       },
       {
-        "title": "REDZONE FHD",
+        "title": "REDZONE TSN FHD",
+        "logo": ""
+      },
+      {
+        "title": "NFL GAMEPASS FHD",
         "logo": ""
       },
       {
@@ -530,14 +508,6 @@
       },
       {
         "title": "NFL NETWORK HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW SERVER",
-        "logo": ""
-      },
-      {
-        "title": "REDZONE [FHD]",
         "logo": ""
       }
     ]
@@ -603,21 +573,15 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD",
-      "SporTV BR FHD",
+      "CBS STATION FHD",
       "SERVER 1 HD",
       "SERVER 2 HD",
       "SERVER 3 HD",
-      "SERVER 4 HD",
       "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SporTV BR FHD",
+        "title": "CBS STATION FHD",
         "logo": ""
       },
       {
@@ -630,10 +594,6 @@
       },
       {
         "title": "SERVER 3 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 4 HD",
         "logo": ""
       },
       {
@@ -981,11 +941,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "TSN SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1010,11 +980,41 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "FOX NFL (Multi-Audio)",
+      "NFL GAMEPASS FHD",
+      "FOX STATION FHD",
+      "DUDE Tv NFL HD",
+      "SERVER 1 HD [USA]",
+      "SERVER 2 HD [USA]",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "FOX NFL (Multi-Audio)",
+        "logo": ""
+      },
+      {
+        "title": "NFL GAMEPASS FHD",
+        "logo": ""
+      },
+      {
+        "title": "FOX STATION FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv NFL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1038,11 +1038,41 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "NFL GAMEPASS (Multi-Audio)",
+      "NFL GAMEPASS FHD",
+      "CBS STATION FHD",
+      "DUDE Tv NFL HD",
+      "SERVER 1 HD [USA]",
+      "SERVER 2 HD [USA]",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "NFL GAMEPASS (Multi-Audio)",
+        "logo": ""
+      },
+      {
+        "title": "NFL GAMEPASS FHD",
+        "logo": ""
+      },
+      {
+        "title": "CBS STATION FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv NFL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1066,11 +1096,36 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "FOX NFL (Multi-Audio)",
+      "NFL GAMEPASS FHD",
+      "DUDE Tv NFL HD",
+      "SERVER 1 HD [USA]",
+      "SERVER 2 HD [USA]",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "FOX NFL (Multi-Audio)",
+        "logo": ""
+      },
+      {
+        "title": "NFL GAMEPASS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv NFL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1150,11 +1205,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1178,11 +1243,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1262,11 +1327,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PREMIER SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PREMIER SPORTS FHD",
         "logo": ""
       }
     ]
@@ -1290,11 +1355,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "TSN SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "TSN SPORTS FHD",
         "logo": ""
       }
     ]
@@ -1429,18 +1494,68 @@
       "eventName": "Crystal Palace vs Arsenal",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/27 19:00:00 +0000",
       "endTime": "2026/12/27 21:05:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PEACOCK TV FHD",
+      "NBC SPORTS FHD",
+      "FUBO SPORTS HD",
+      "SKY SPORTS EPL",
+      "SKY TOP EVENT",
+      "SKY SPORTS EPL",
+      "FUBO SPORTS ALT",
+      "FUBO SPORTS HD",
+      "beIN ARABIC HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PEACOCK TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "NBC SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS EPL",
+        "logo": ""
+      },
+      {
+        "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS EPL",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS ALT",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "beIN ARABIC HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1519,55 +1634,6 @@
     ]
   },
   {
-    "id": 50120,
-    "title": "Al-Nassr vs Al-Wasl",
-    "image": "o",
-    "cat": "AFC Champions Elite",
-    "eventInfo": {
-      "teamA": "Al-Nassr",
-      "teamB": "Al-Wasl",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/47674/image",
-      "eventName": "Al-Nassr vs Al Wasl",
-      "eventType": "null",
-      "eventBanner": "null",
-      "isHot": "1",
-      "startTime": "2026/12/27 16:00:00 +0000",
-      "endTime": "2026/12/27 18:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "AFC TV FHD",
-      "SPORTDIGITAL+ 1 HD",
-      "CANAL11 SPORTS HD",
-      "TAPMAD - FHD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "AFC TV FHD",
-        "logo": ""
-      },
-      {
-        "title": "SPORTDIGITAL+ 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "CANAL11 SPORTS HD",
-        "logo": ""
-      },
-      {
-        "title": "TAPMAD - FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50121,
     "title": "Rockets vs Thunder",
     "image": "o",
@@ -1587,11 +1653,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1615,11 +1686,36 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "NFL GAMEPASS (Multi-Audio)",
+      "NFL GAMEPASS FHD",
+      "DUDE Tv NFL HD",
+      "SERVER 1 HD [USA]",
+      "SERVER 2 HD [USA]",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "NFL GAMEPASS (Multi-Audio)",
+        "logo": ""
+      },
+      {
+        "title": "NFL GAMEPASS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv NFL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1643,21 +1739,41 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "SERVER 3 HD"
+      "NFL GAMEPASS (Multi-Audio)",
+      "NFL GAMEPASS FHD",
+      "TSN SPORTS FHD",
+      "DUDE Tv NFL HD",
+      "SERVER 1 HD [USA]",
+      "SERVER 2 HD [USA]",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
+        "title": "NFL GAMEPASS (Multi-Audio)",
         "logo": ""
       },
       {
-        "title": "SERVER 2 HD",
+        "title": "NFL GAMEPASS FHD",
         "logo": ""
       },
       {
-        "title": "SERVER 3 HD",
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv NFL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1681,40 +1797,32 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50126,
-    "title": "Santa Clara vs Estrela Amadora",
-    "image": "o",
-    "cat": "Liga Portugal",
-    "eventInfo": {
-      "teamA": "Santa Clara",
-      "teamB": "Estrela Amadora",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-      "eventName": "Santa Clara vs CF Estrela Amadora",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/27 15:30:00 +0000",
-      "endTime": "2026/12/27 17:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SportDigital Fussball",
+      "NFL GAMEPASS (Multi-Audio)",
+      "NFL GAMEPASS FHD",
+      "DUDE Tv NFL HD",
+      "SERVER 1 HD [USA]",
+      "SERVER 2 HD [USA]",
       "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "SportDigital Fussball",
+        "title": "NFL GAMEPASS (Multi-Audio)",
+        "logo": ""
+      },
+      {
+        "title": "NFL GAMEPASS FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv NFL HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD [USA]",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD [USA]",
         "logo": ""
       },
       {
@@ -1742,40 +1850,17 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50128,
-    "title": "Cesena vs Pisa",
-    "image": "o",
-    "cat": "Serie B",
-    "eventInfo": {
-      "teamA": "Cesena",
-      "teamB": "Pisa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2742/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2737/image",
-      "eventName": "Cesena vs Pisa",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/27 16:15:00 +0000",
-      "endTime": "2026/12/27 18:20:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
       "SERIE BKT FHD",
+      "FOX SOCCER+ HD",
       "LOW QUALITY"
     ],
     "formatsNew": [
       {
         "title": "SERIE BKT FHD",
+        "logo": ""
+      },
+      {
+        "title": "FOX SOCCER+ HD",
         "logo": ""
       },
       {
@@ -1868,27 +1953,27 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SPORTS 1 - FHD",
-      "NOVA SPORTS2 FHD",
       "DAZN SPORTS (EN)",
       "DAZN SPORTS (DE)",
+      "SPORTS 1 - FHD",
+      "NOVA SPORTS2 FHD",
       "NOVA SPORTS FHD"
     ],
     "formatsNew": [
-      {
-        "title": "SPORTS 1 - FHD",
-        "logo": ""
-      },
-      {
-        "title": "NOVA SPORTS2 FHD",
-        "logo": ""
-      },
       {
         "title": "DAZN SPORTS (EN)",
         "logo": ""
       },
       {
         "title": "DAZN SPORTS (DE)",
+        "logo": ""
+      },
+      {
+        "title": "SPORTS 1 - FHD",
+        "logo": ""
+      },
+      {
+        "title": "NOVA SPORTS2 FHD",
         "logo": ""
       },
       {
@@ -2066,90 +2151,6 @@
       {
         "title": "PREMIER SPORTS FHD",
         "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
-      }
-    ]
-  },
-  {
-    "id": 50139,
-    "title": "Vannes vs Stade Rochelais",
-    "image": "o",
-    "cat": "Rugby",
-    "eventInfo": {
-      "teamA": "Vannes",
-      "teamB": "Stade Rochelais",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/228613/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/43847/image",
-      "eventName": "RC Vannes vs Stade Rochelais",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/27 15:00:00 +0000",
-      "endTime": "2026/12/27 18:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
-      }
-    ]
-  },
-  {
-    "id": 50140,
-    "title": "Edinburgh vs Glasgow",
-    "image": "o",
-    "cat": "Rugby",
-    "eventInfo": {
-      "teamA": "Edinburgh",
-      "teamB": "Glasgow",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4206/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4214/image",
-      "eventName": "Edinburgh Rugby vs Glasgow Warriors",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/27 15:00:00 +0000",
-      "endTime": "2026/12/27 18:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": "https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI"
-      }
-    ]
-  },
-  {
-    "id": 50141,
-    "title": "Exeter vs Saracens",
-    "image": "o",
-    "cat": "Rugby",
-    "eventInfo": {
-      "teamA": "Exeter",
-      "teamB": "Saracens",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/43335/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4197/image",
-      "eventName": "Exeter Chiefs vs Saracens",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/27 15:05:00 +0000",
-      "endTime": "2026/12/27 18:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TNT SPORTS FHD"
-    ],
-    "formatsNew": [
-      {
-        "title": "TNT SPORTS FHD",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
       }
     ]
   }
