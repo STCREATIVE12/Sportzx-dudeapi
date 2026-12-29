@@ -304,17 +304,16 @@
       "TEN SPORTS HD",
       "PTV SPORTS HD",
       "EUROSPORT HD",
-      "TAPMAD FHD",
-      "LOW QUALITY"
+      "TAPMAD FHD"
     ],
     "formatsNew": [
       {
         "title": "WILLOW FHD",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
+        "logo": ""
       },
       {
         "title": "WILLOW ALT",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
+        "logo": ""
       },
       {
         "title": "TEN SPORTS HD",
@@ -330,62 +329,75 @@
       },
       {
         "title": "TAPMAD FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
-        "api": "a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png",
+        "id": 1,
         "title": "WILLOW FHD",
-        "type": "1"
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "api": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342",
+        "type": "1",
+        "webLink": "",
+        "defaultLanguage": "",
+        "geo": "ALL",
+        "quality": ""
       },
       {
-        "api": "a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b",
-        "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png",
+        "id": 1,
         "title": "WILLOW ALT",
-        "type": "1"
+        "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "api": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342",
+        "type": "1",
+        "webLink": "",
+        "defaultLanguage": "",
+        "geo": "ALL",
+        "quality": ""
       },
       {
-        "api": "",
-        "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "logo": "",
+        "id": 1,
         "title": "TEN SPORTS HD",
-        "type": "0"
+        "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "api": "",
+        "type": "0",
+        "webLink": "",
+        "defaultLanguage": "",
+        "geo": "ALL",
+        "quality": ""
       },
       {
-        "api": "",
-        "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "logo": "",
+        "id": 1,
         "title": "PTV SPORTS HD",
-        "type": "0"
+        "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "api": "",
+        "type": "0",
+        "webLink": "",
+        "defaultLanguage": "",
+        "geo": "ALL",
+        "quality": ""
       },
       {
-        "api": "",
-        "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-        "logo": "",
+        "id": 1,
         "title": "EUROSPORT HD",
-        "type": "0"
+        "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+        "api": "",
+        "type": "0",
+        "webLink": "",
+        "defaultLanguage": "",
+        "geo": "ALL",
+        "quality": ""
       },
       {
-        "api": "",
-        "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|Referer=https://tapmad.com/",
-        "logo": "",
+        "id": 1,
         "title": "TAPMAD FHD",
-        "type": "0"
-      },
-      {
+        "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|Referer=https://tapmad.com/",
         "api": "",
-        "link": "http://193.47.62.55/hls/IBBB.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
+        "type": "0",
+        "webLink": "",
+        "defaultLanguage": "",
+        "geo": "ALL",
+        "quality": ""
       }
     ],
     "channel_status": "live"
@@ -478,8 +490,8 @@
       "eventName": "🥊 WWE Monday Night RAW",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 01:00:00 +0000",
-      "endTime": "2026/12/29 03:30:00 +0000"
+      "startTime": "2027/01/05 00:30:00 +0000",
+      "endTime": "2027/01/05 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -531,13 +543,13 @@
       },
       {
         "api": "",
-        "link": "http://193.47.62.41/hls/LMLMLM.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "http://193.47.62.41/hls/KKKKf.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
         "type": "0"
       }
     ],
-    "channel_status": "cached"
+    "channel_status": "live"
   },
   {
     "id": 50011,
@@ -683,8 +695,8 @@
       {
         "id": 1,
         "title": "WILLOW FHD",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "api": "2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "api": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e",
         "type": "1",
         "webLink": "",
         "defaultLanguage": "",
@@ -694,8 +706,8 @@
       {
         "id": 1,
         "title": "WILLOW ALT",
-        "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "api": "2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c",
+        "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "api": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e",
         "type": "1",
         "webLink": "",
         "defaultLanguage": "",
@@ -745,188 +757,6 @@
         "defaultLanguage": "",
         "geo": "ALL",
         "quality": ""
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50013,
-    "title": "New York Giants",
-    "image": "o",
-    "cat": "NFL",
-    "eventInfo": {
-      "teamA": "Lions",
-      "teamB": "Giants",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-      "eventName": "Detroit Lions vs New York Giants",
-      "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/29 01:15:00 +0000",
-      "endTime": "2026/12/29 04:45:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "ESPN MNF (Multi-Audio)",
-      "TSN SPORTS FHD",
-      "SKY TOP EVENT",
-      "TSN 4 SPORTS FHD",
-      "ESPN DEPORTES FHD",
-      "ESPNMNF HD",
-      "PatMcAfee Live HD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "SERVER 3 HD",
-      "FHD QUALITY",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "ESPN MNF (Multi-Audio)",
-        "logo": ""
-      },
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      },
-      {
-        "title": "TSN 4 SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "ESPN DEPORTES FHD",
-        "logo": ""
-      },
-      {
-        "title": "ESPNMNF HD",
-        "logo": ""
-      },
-      {
-        "title": "PatMcAfee Live HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 3 HD",
-        "logo": ""
-      },
-      {
-        "title": "FHD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "d563deb8534f042cf3e61e91ac13d199:e4f0979bd5c59bca453ae95d86cc8be8",
-        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/4mq3futqw3/out/v1/4a998517421e43f583fb22991d68a5d1/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "ESPN MNF (Multi-Audio)",
-        "type": "1"
-      },
-      {
-        "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "TSN SPORTS FHD",
-        "type": "1"
-      },
-      {
-        "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "SKY TOP EVENT",
-        "type": "1"
-      },
-      {
-        "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "TSN 4 SPORTS FHD",
-        "type": "1"
-      },
-      {
-        "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-        "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-        "logo": "",
-        "title": "ESPN DEPORTES FHD",
-        "type": "1"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63583/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "ESPNMNF HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63584/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "PatMcAfee Live HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63555/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63553/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 2 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63554/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 3 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "FHD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.55/hls/LLLLX.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "HD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.55/hls/LLLL.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -1080,14 +910,14 @@
       "eventType": "null",
       "isHot": "0",
       "startTime": "2026/12/29 12:00:00 +0000",
-      "endTime": "2026/12/29 16:30:00 +0000"
+      "endTime": "2026/12/29 16:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
       "T SPORTS HD",
-      "T SPORTS - AQ",
       "T SPORTS FHD",
+      "T SPORTS - AQ",
       "T SPORTS BDIX"
     ],
     "formatsNew": [
@@ -1096,11 +926,11 @@
         "logo": ""
       },
       {
-        "title": "T SPORTS - AQ",
+        "title": "T SPORTS FHD",
         "logo": ""
       },
       {
-        "title": "T SPORTS FHD",
+        "title": "T SPORTS - AQ",
         "logo": ""
       },
       {
@@ -1118,16 +948,16 @@
       },
       {
         "api": "",
-        "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+        "link": "http://103.209.196.22:84/feed1001/index.m3u8",
         "logo": "",
-        "title": "T SPORTS - AQ",
+        "title": "T SPORTS FHD",
         "type": "0"
       },
       {
         "api": "",
-        "link": "http://103.209.196.22:84/feed1001/index.m3u8",
+        "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
         "logo": "",
-        "title": "T SPORTS FHD",
+        "title": "T SPORTS - AQ",
         "type": "0"
       },
       {
@@ -1138,82 +968,108 @@
         "type": "0"
       }
     ],
-    "channel_status": "cached"
+    "channel_status": "live"
   },
   {
     "id": 50034,
-    "title": "Arizona vs Duke",
+    "title": "Oregon vs Houston",
     "image": "o",
     "cat": "NCAA",
     "eventInfo": {
-      "teamA": "Arizona",
-      "teamB": "Duke",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4343/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4296/image",
-      "eventName": "Arizona Wildcats vs Duke Blue Devils",
+      "teamA": "Oregon",
+      "teamB": "Houston",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/47372/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/61358/image",
+      "eventName": "Oregon Ducks vs Houston Cougars",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/28 22:00:00 +0000",
-      "endTime": "2026/12/29 01:20:00 +0000"
+      "startTime": "2026/12/30 02:00:00 +0000",
+      "endTime": "2026/12/30 05:20:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "ESPN DEPORTES FHD"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "ESPN DEPORTES FHD",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63548/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
         "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.50/hls/DNNNAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
+        "title": "ESPN DEPORTES FHD",
+        "type": "1"
       }
     ],
     "channel_status": "live"
   },
   {
     "id": 50042,
-    "title": "Washington vs Cornell",
+    "title": "Clemson vs Oklahoma St.",
     "image": "o",
     "cat": "NCAA",
     "eventInfo": {
-      "teamA": "Washington",
-      "teamB": "Cornell",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34612/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34641/image",
-      "eventName": "Washington Huskies vs Cornell Big Red",
+      "teamA": "Clemson",
+      "teamB": "Oklahoma St.",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4308/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4281/image",
+      "eventName": "Clemson Tigers vs Oklahoma State Cowboys",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 03:00:00 +0000",
-      "endTime": "2026/12/29 06:00:00 +0000"
+      "startTime": "2026/12/29 22:30:00 +0000",
+      "endTime": "2026/12/30 01:50:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD"
+      "ESPN DEPORTES FHD"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
+        "title": "ESPN DEPORTES FHD",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+        "logo": "",
+        "title": "ESPN DEPORTES FHD",
+        "type": "1"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50043,
+    "title": "Hawks vs Bulls",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Hawks",
+      "teamB": "Bulls",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+      "eventName": "Atlanta Hawks vs Chicago Bulls",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/30 00:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
         "logo": ""
       }
     ],
@@ -1226,136 +1082,32 @@
         "type": "0"
       }
     ],
-    "channel_status": "cached"
-  },
-  {
-    "id": 50043,
-    "title": "Raptors vs Pelicans",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Raptors",
-      "teamB": "Pelicans",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-      "eventName": "Toronto Raptors vs New Orleans Pelicans",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 00:30:00 +0000",
-      "endTime": "2026/12/29 03:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63571/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63575/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 2 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://live-ng.kinescopecdn.net/826be25c-fe99-4e72-be34-466e280f7116/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "HD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.44/hls/KKKKfA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
-      }
-    ],
     "channel_status": "live"
   },
   {
     "id": 50044,
-    "title": "Celtics vs Cavaliers",
+    "title": "Hornets vs Magic",
     "image": "o",
     "cat": "NBA",
     "eventInfo": {
-      "teamA": "Celtics",
-      "teamB": "Cavaliers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-      "eventName": "Boston Celtics vs Cleveland Cavaliers",
+      "teamA": "Hornets",
+      "teamB": "Magic",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+      "eventName": "Charlotte Hornets vs Orlando Magic",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 01:00:00 +0000",
-      "endTime": "2026/12/29 04:00:00 +0000"
+      "startTime": "2026/12/30 00:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD",
-      "NBC SPORTS FHD",
-      "SKY SPORTS MIX",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "NBC SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS MIX",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ],
@@ -1409,89 +1161,41 @@
         "type": "0"
       }
     ],
-    "channel_status": "live"
+    "channel_status": "cached"
   },
   {
     "id": 50048,
-    "title": "Suns vs Warriors",
+    "title": "Pacers vs Clippers",
     "image": "o",
     "cat": "NBA",
     "eventInfo": {
-      "teamA": "Suns",
-      "teamB": "Warriors",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-      "eventName": "Phoenix Suns vs Golden State Warriors",
+      "teamA": "Pacers",
+      "teamB": "Clippers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+      "eventName": "Indiana Pacers vs Los Angeles Clippers",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 02:00:00 +0000",
-      "endTime": "2026/12/29 05:00:00 +0000"
+      "startTime": "2026/12/30 00:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SUNS CAM. FHD",
-      "WARRIORS CAM. FHD",
-      "SERVER 1 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SUNS CAM. FHD",
-        "logo": ""
-      },
-      {
-        "title": "WARRIORS CAM. FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://digitalstream.nba.com/s/q/iq__hvRw8y4ipBEHUCkEnRWX2fgoqyT/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
         "logo": "",
-        "title": "SUNS CAM. FHD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://digitalstream.nba.com/s/q/iq__MS2XawvqTDwcXLXLTuJrrR8WfHG/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "WARRIORS CAM. FHD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63588/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "HD QUALITY",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.44/hls/KKKKfAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
+        "title": "Default",
         "type": "0"
       }
     ],
@@ -1499,53 +1203,28 @@
   },
   {
     "id": 50051,
-    "title": "Nuggets vs Timberwolves",
+    "title": "Mavericks vs Heat",
     "image": "o",
     "cat": "NBA",
     "eventInfo": {
-      "teamA": "Nuggets",
-      "teamB": "Timberwolves",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-      "eventName": "Denver Nuggets vs Minnesota Timberwolves",
+      "teamA": "Mavericks",
+      "teamB": "Heat",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+      "eventName": "Dallas Mavericks vs Miami Heat",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 03:30:00 +0000",
-      "endTime": "2026/12/29 06:30:00 +0000"
+      "startTime": "2026/12/30 01:00:00 +0000",
+      "endTime": "2026/12/30 04:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "NBC SPORTS FHD",
-      "SKY SPORTS MIX",
-      "SKY TOP EVENT",
-      "SERVER 1 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
+      "NBC SPORTS FHD"
     ],
     "formatsNew": [
       {
         "title": "NBC SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS MIX",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
         "logo": ""
       }
     ],
@@ -1556,115 +1235,280 @@
         "logo": "",
         "title": "NBC SPORTS FHD",
         "type": "1"
-      },
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50055,
+    "title": "Grizzlies vs Spurs",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Grizzlies",
+      "teamB": "Spurs",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+      "eventName": "Memphis Grizzlies vs San Antonio Spurs",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/30 01:00:00 +0000",
+      "endTime": "2026/12/30 04:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "title": "SKY SPORTS MIX",
-        "type": "1"
-      },
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
       {
-        "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "title": "SKY TOP EVENT",
-        "type": "1"
+        "api": "",
+        "link": "https://digitalstream.nba.com/s/q/iq__w4p1jZBr9r8RsWoUf5zLmcPZq6Z/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "JAZZ CAM. FHD",
+        "type": "0"
       },
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63593/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://digitalstream.nba.com/s/q/iq__3cdemt5P1GVhZcRFTZs9eyK6ri9J/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "KINGS CAM. FHD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63509/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "logo": "",
         "title": "SERVER 1 HD",
         "type": "0"
       },
       {
         "api": "",
-        "link": "https://live-ng.kinescopecdn.net/22758e82-5130-4496-b95f-d1a8dcc717c3/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8c509fc5-e9ad-4a75-ad5f-9e9bfbed7bd6/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "FHD QUALITY",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.44/hls/IIIIA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50056,
+    "title": "Thunder vs Bucks",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Thunder",
+      "teamB": "Bucks",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+      "eventName": "Oklahoma City Thunder vs Milwaukee Bucks",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/30 01:00:00 +0000",
+      "endTime": "2026/12/30 04:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63514/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f63729c-d114-46b3-b09a-98e05a9ac40f/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "HD QUALITY",
         "type": "0"
       },
       {
         "api": "",
-        "link": "http://193.47.62.59/hls/KKKKfAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "http://193.47.62.59/hls/SSSSA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://digitalstream.nba.com/s/q/iq__2L73hVaJJFEQSwFrXi7PfUDddALM/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "TRAIL BLAZERS CAM. FHD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://digitalstream.nba.com/s/q/iq__2fHZ2hFTf84tZfJEyoTccjm4VrfB/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "PISTONS CAM. FHD",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50058,
+    "title": "Trail Blazers vs Nets",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Trail Blazers",
+      "teamB": "Nets",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+      "eventName": "Portland Trail Blazers vs Brooklyn Nets",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/30 03:00:00 +0000",
+      "endTime": "2026/12/30 06:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://digitalstream.nba.com/s/q/iq__WMn8LJB8CfXnXuksJxuKkJwyh22/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "HAWKS CAM. FHD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://digitalstream.nba.com/s/q/iq__Yqp5PkRxzY7moowz1urnNBFE2yV/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "SPURS CAM. FHD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63515/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/82050c0f-ef4d-4f67-8f4b-113f34cd52c0/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "FHD QUALITY",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/ZZZZAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
         "type": "0"
       }
     ],
-    "channel_status": "live"
+    "channel_status": "cached"
   },
   {
-    "id": 50053,
-    "title": "Arizona vs Incarnate Word",
+    "id": 50059,
+    "title": "Kings vs 76ers",
     "image": "o",
-    "cat": "NCAA",
+    "cat": "NBA",
     "eventInfo": {
-      "teamA": "Arizona",
-      "teamB": "Incarnate Word",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34645/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/236896/image",
-      "eventName": "Arizona Wildcats vs Incarnate Word Cardinals",
+      "teamA": "Kings",
+      "teamB": "76ers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+      "eventName": "Sacramento Kings vs Philadelphia 76ers",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 02:00:00 +0000",
-      "endTime": "2026/12/29 05:00:00 +0000"
+      "startTime": "2026/12/30 03:00:00 +0000",
+      "endTime": "2026/12/30 06:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
+        "title": "Default",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63587/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
         "logo": "",
-        "title": "SERVER 1 HD",
+        "title": "Default",
         "type": "0"
       }
     ],
     "channel_status": "live"
   },
   {
-    "id": 50054,
-    "title": "Tarleton St. vs West Florida Argonauts",
+    "id": 50060,
+    "title": "Lakers vs Rockets",
     "image": "o",
-    "cat": "NCAA",
+    "cat": "NBA",
     "eventInfo": {
-      "teamA": "Tarleton St.",
-      "teamB": "West Florida Argonauts",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/303253/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/303173/image",
-      "eventName": "Tarleton State Texans vs West Florida Argonauts",
+      "teamA": "Lakers",
+      "teamB": "Rockets",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+      "eventName": "Los Angeles Lakers vs Houston Rockets",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 01:00:00 +0000",
-      "endTime": "2026/12/29 04:00:00 +0000"
+      "startTime": "2026/12/30 03:30:00 +0000",
+      "endTime": "2026/12/30 06:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD"
+      "NBC SPORTS FHD"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
+        "title": "NBC SPORTS FHD",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63578/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "api": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
+        "title": "NBC SPORTS FHD",
+        "type": "1"
       }
     ],
     "channel_status": "live"
@@ -1681,16 +1525,16 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
       "eventName": "Australia vs New Zealand",
       "eventType": "null",
-      "isHot": "1",
-      "startTime": "2026/12/28 23:30:00 +0000",
-      "endTime": "2026/12/29 07:30:00 +0000"
+      "isHot": "0",
+      "startTime": "2026/12/29 23:30:00 +0000",
+      "endTime": "2026/12/30 07:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "WILLOW FHD",
       "TNT SPORTS FHD",
       "FANCODE FHD",
+      "WILLOW FHD",
       "WILLOW ALT",
       "TEN SPORTS HD",
       "PTV SPORTS HD",
@@ -1699,16 +1543,16 @@
     ],
     "formatsNew": [
       {
-        "title": "WILLOW FHD",
-        "logo": ""
-      },
-      {
         "title": "TNT SPORTS FHD",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10"
       },
       {
         "title": "FANCODE FHD",
         "logo": "https://m.media-amazon.com/images/I/21K+HipHr6L.png"
+      },
+      {
+        "title": "WILLOW FHD",
+        "logo": ""
       },
       {
         "title": "WILLOW ALT",
@@ -1733,17 +1577,6 @@
     ],
     "decoded_channels": [
       {
-        "id": 1,
-        "title": "WILLOW FHD",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qbt7fdfzu/out/v1/d57e990b9ac146b1a45960514f7c5b87/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "api": "03924ce20f5f349c7744f18ebf042faf:ff127f11989b46eff87bf68fa2ff54c0",
-        "type": "1",
-        "webLink": "",
-        "defaultLanguage": "",
-        "geo": "ALL",
-        "quality": ""
-      },
-      {
         "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
         "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10",
@@ -1756,6 +1589,17 @@
         "logo": "https://m.media-amazon.com/images/I/21K+HipHr6L.png",
         "title": "FANCODE FHD",
         "type": "1"
+      },
+      {
+        "id": 1,
+        "title": "WILLOW FHD",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qbt7fdfzu/out/v1/d57e990b9ac146b1a45960514f7c5b87/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "api": "03924ce20f5f349c7744f18ebf042faf:ff127f11989b46eff87bf68fa2ff54c0",
+        "type": "1",
+        "webLink": "",
+        "defaultLanguage": "",
+        "geo": "ALL",
+        "quality": ""
       },
       {
         "id": 1,
@@ -1787,284 +1631,6 @@
         "link": "http://193.47.62.44/hls/55666.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50063,
-    "title": "[OLD] Zuffa Boxing 11",
-    "image": "o",
-    "cat": "DUDE Tv Special",
-    "eventInfo": {
-      "teamA": "Globe Soccer Awards",
-      "teamB": "Globe Soccer Awards",
-      "teamAFlag": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
-      "teamBFlag": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
-      "eventName": "Globe Soccer Awards",
-      "eventType": "null",
-      "eventBanner": "https://wsrv.nl/?url=https://tikolu.net/i/mignu",
-      "isHot": "0",
-      "startTime": "2026/12/28 15:00:00 +0000",
-      "endTime": "2026/12/28 17:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "DAZN SPORTS FHD",
-      "beIN ENGLISH FHD",
-      "beIN SPORTS FHD",
-      "beIN ESPNAOL FHD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "DAZN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "beIN ENGLISH FHD",
-        "logo": ""
-      },
-      {
-        "title": "beIN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "beIN ESPNAOL FHD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "cb3277e076c0eea770b5a2e7d01ccbda:61e509dc1b1f99dcb9256190446bf488",
-        "link": "https://DUDE TvisyourBAP@otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/na4flcvkn8/out/v1/175c1b42a95a45768fe03b3fef75d992/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "DAZN SPORTS FHD",
-        "type": "1"
-      },
-      {
-        "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "beIN ENGLISH FHD",
-        "type": "1"
-      },
-      {
-        "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-        "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "beIN SPORTS FHD",
-        "type": "1"
-      },
-      {
-        "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-        "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "beIN ESPNAOL FHD",
-        "type": "1"
-      },
-      {
-        "api": "",
-        "link": "http://193.47.62.59/hls/ORRR.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50064,
-    "title": "Oklahoma vs ULM",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Oklahoma",
-      "teamB": "ULM",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34624/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86696/image",
-      "eventName": "Oklahoma Sooners vs Louisiana-Monroe Warhawks",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 01:00:00 +0000",
-      "endTime": "2026/12/29 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63586/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50065,
-    "title": "LSU vs Washington St.",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "LSU",
-      "teamB": "Washington St.",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34600/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/86860/image",
-      "eventName": "LSU Tigers vs Washington St Cougars",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 01:00:00 +0000",
-      "endTime": "2026/12/29 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
-        "logo": "",
-        "title": "Default",
-        "type": "0"
-      }
-    ],
-    "channel_status": "cached"
-  },
-  {
-    "id": 50067,
-    "title": "Texas Tech vs Mississippi Valley",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Texas Tech",
-      "teamB": "Mississippi Valley",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86812/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/66336/image",
-      "eventName": "Texas Tech Red Raiders vs Mississippi Valley State Delta Devils",
-      "eventType": "null",
-      "eventBanner": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 00:30:00 +0000",
-      "endTime": "2026/12/29 03:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63574/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50068,
-    "title": "Mississippi State vs Campbell",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Mississippi State",
-      "teamB": "Campbell",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34613/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/89114/image",
-      "eventName": "Mississippi State Bulldogs vs Campbell Fighting Camels",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 00:30:00 +0000",
-      "endTime": "2026/12/29 03:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63572/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50069,
-    "title": "Central Arkansas vs Stetson",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Central Arkansas",
-      "teamB": "Stetson",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/211633/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/101887/image",
-      "eventName": "Central Arkansas Bears vs Stetson Hatters",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 00:30:00 +0000",
-      "endTime": "2026/12/29 03:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63573/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
         "type": "0"
       }
     ],
@@ -2162,28 +1728,28 @@
   },
   {
     "id": 50071,
-    "title": "Ole Miss vs Jackson State",
+    "title": "Canadiens vs Blue Jackets",
     "image": "o",
-    "cat": "NCAA",
+    "cat": "NHL",
     "eventInfo": {
-      "teamA": "Ole Miss",
-      "teamB": "Jackson State",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86824/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/88336/image",
-      "eventName": "Mississippi Rebels vs Jackson State Tigers",
+      "teamA": "Canadiens",
+      "teamB": "Blue Jackets",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3683/image",
+      "eventName": "Montréal Canadiens vs Columbus Blue Jackets",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
+      "startTime": "2026/12/30 00:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
+        "title": "Default",
         "logo": ""
       }
     ],
@@ -2196,96 +1762,143 @@
         "type": "0"
       }
     ],
-    "channel_status": "live"
+    "channel_status": "cached"
   },
   {
     "id": 50072,
-    "title": "Kentucky vs Gardner-Webb",
+    "title": "Rangers vs Red Wings",
     "image": "o",
-    "cat": "NCAA",
+    "cat": "NHL",
     "eventInfo": {
-      "teamA": "Kentucky",
-      "teamB": "Gardner-Webb",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/41210/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/89136/image",
-      "eventName": "Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs",
+      "teamA": "Rangers",
+      "teamB": "Red Wings",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3701/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3685/image",
+      "eventName": "New York Rangers vs Detroit Red Wings",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
+      "startTime": "2026/12/30 00:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
+        "title": "Default",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63566/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
         "logo": "",
-        "title": "SERVER 1 HD",
+        "title": "Default",
         "type": "0"
       }
     ],
     "channel_status": "live"
   },
   {
-    "id": 50075,
-    "title": "Sabres vs Red Wings",
+    "id": 50073,
+    "title": "Senators vs Stars",
     "image": "o",
     "cat": "NHL",
     "eventInfo": {
-      "teamA": "Sabres",
-      "teamB": "Red Wings",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3678/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3685/image",
-      "eventName": "Buffalo Sabres vs Detroit Red Wings",
+      "teamA": "Senators",
+      "teamB": "Stars",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3700/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3684/image",
+      "eventName": "Ottawa Senators vs Dallas Stars",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
+      "startTime": "2026/12/30 00:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63496/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
         "logo": "",
-        "title": "SERVER 1 HD",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50074,
+    "title": "Penguins vs Hurricanes",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Penguins",
+      "teamB": "Hurricanes",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+      "eventName": "Pittsburgh Penguins vs Carolina Hurricanes",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/30 00:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "TUDN MEXICO",
+        "type": "1"
+      },
+      {
+        "api": "d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "CANAL5 FHD",
+        "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://live.vivo155.com/live/sd-1-4676727.m3u8?txSecret=914099a9077727f63d5acec9523069da&txTime=6B1B6ADC|Referer=https://player.on8on8.com/",
+        "logo": "",
+        "title": "Azteca 7 HD",
         "type": "0"
       },
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63495/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://live.hw.mkirjg.cn/sport/202_6145681_1.m3u8?txSecret=b1a5f5717895c177ea6e4def51d97751&txTime=6B1BA553",
         "logo": "",
-        "title": "SERVER 2 HD",
+        "title": "HD QUALITY",
         "type": "0"
       },
       {
         "api": "",
-        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3be918b5-aee9-4975-85e0-43155c4f828f/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "http://193.47.62.59/hls/DRRRA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
         "type": "0"
@@ -2294,34 +1907,67 @@
     "channel_status": "cached"
   },
   {
-    "id": 50076,
-    "title": "Hurricanes vs Lightning",
+    "id": 50075,
+    "title": "Lightning vs Predators",
     "image": "o",
     "cat": "NHL",
     "eventInfo": {
-      "teamA": "Hurricanes",
-      "teamB": "Lightning",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3680/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
-      "eventName": "Carolina Hurricanes vs Tampa Bay Lightning",
+      "teamA": "Lightning",
+      "teamB": "Predators",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3694/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3705/image",
+      "eventName": "Tampa Bay Lightning vs Nashville Predators",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
+      "startTime": "2026/12/30 00:00:00 +0000",
+      "endTime": "2026/12/30 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ],
+    "decoded_channels": [
       {
-        "title": "LOW QUALITY",
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50076,
+    "title": "Flames vs Sharks",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Flames",
+      "teamB": "Sharks",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3679/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3696/image",
+      "eventName": "Calgary Flames vs San Jose Sharks",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/30 01:00:00 +0000",
+      "endTime": "2026/12/30 04:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
         "logo": ""
       }
     ],
@@ -2341,53 +1987,41 @@
         "type": "0"
       }
     ],
-    "channel_status": "live"
+    "channel_status": "cached"
   },
   {
     "id": 50077,
-    "title": "Panthers vs Predators",
+    "title": "Blackhawks vs Golden Knights",
     "image": "o",
     "cat": "NHL",
     "eventInfo": {
-      "teamA": "Panthers",
-      "teamB": "Predators",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3687/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3705/image",
-      "eventName": "Florida Panthers vs Nashville Predators",
+      "teamA": "Blackhawks",
+      "teamB": "Golden Knights",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3681/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/257523/image",
+      "eventName": "Chicago Blackhawks vs Vegas Golden Knights",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
+      "startTime": "2026/12/30 01:00:00 +0000",
+      "endTime": "2026/12/30 04:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63563/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
         "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
+        "title": "Default",
         "type": "0"
       }
     ],
@@ -2395,43 +2029,28 @@
   },
   {
     "id": 50078,
-    "title": "Capitals vs Oilers",
+    "title": "Avalanche vs Blues",
     "image": "o",
     "cat": "NHL",
     "eventInfo": {
-      "teamA": "Capitals",
-      "teamB": "Oilers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3691/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
-      "eventName": "Washington Capitals vs Edmonton Oilers",
+      "teamA": "Avalanche",
+      "teamB": "Blues",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3682/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3695/image",
+      "eventName": "Colorado Avalanche vs St. Louis Blues",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
+      "startTime": "2026/12/30 02:00:00 +0000",
+      "endTime": "2026/12/30 05:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "PREMIER SPORTS FHD",
-      "SKY TOP EVENT",
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ],
@@ -2464,53 +2083,41 @@
         "type": "0"
       }
     ],
-    "channel_status": "live"
+    "channel_status": "cached"
   },
   {
     "id": 50081,
-    "title": "Jets vs Sharks",
+    "title": "Mammoth vs Devils",
     "image": "o",
     "cat": "NHL",
     "eventInfo": {
-      "teamA": "Jets",
-      "teamB": "Sharks",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3676/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3696/image",
-      "eventName": "Winnipeg Jets vs San Jose Sharks",
+      "teamA": "Mammoth",
+      "teamB": "Devils",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/530472/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
+      "eventName": "Utah Mammoth vs New Jersey Devils",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
+      "startTime": "2026/12/30 02:00:00 +0000",
+      "endTime": "2026/12/30 05:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63582/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
         "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      },
-      {
-        "api": "",
-        "link": "https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-        "logo": "",
-        "title": "LOW QUALITY",
+        "title": "Default",
         "type": "0"
       }
     ],
@@ -2518,61 +2125,75 @@
   },
   {
     "id": 50082,
-    "title": "Canucks vs Kings",
+    "title": "Kraken vs Flyers",
     "image": "o",
     "cat": "NHL",
     "eventInfo": {
-      "teamA": "Canucks",
-      "teamB": "Kings",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3688/image",
-      "eventName": "Vancouver Canucks vs Los Angeles Kings",
+      "teamA": "Kraken",
+      "teamB": "Flyers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
+      "eventName": "Seattle Kraken vs Philadelphia Flyers",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/29 02:30:00 +0000",
-      "endTime": "2026/12/29 05:30:00 +0000"
+      "startTime": "2026/12/30 02:40:00 +0000",
+      "endTime": "2026/12/30 05:40:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "PREMIER SPORTS FHD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ],
     "decoded_channels": [
       {
-        "api": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "",
-        "title": "PREMIER SPORTS FHD",
-        "type": "1"
-      },
-      {
         "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63589/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
         "logo": "",
-        "title": "SERVER 1 HD",
+        "title": "Default",
         "type": "0"
-      },
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50083,
+    "title": "Ducks vs Maple Leafs",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Ducks",
+      "teamB": "Maple Leafs",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
+      "eventName": "Anaheim Ducks vs Toronto Maple Leafs",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/30 03:00:00 +0000",
+      "endTime": "2026/12/30 06:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
       {
         "api": "",
-        "link": "https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
         "logo": "",
-        "title": "LOW QUALITY",
+        "title": "Default",
         "type": "0"
       }
     ],
@@ -2617,172 +2238,20 @@
     "channel_status": "live"
   },
   {
-    "id": 50087,
-    "title": "Longwood vs Lynchburg College Hornets",
+    "id": 50092,
+    "title": "Norway U20 vs Canada U20",
     "image": "o",
-    "cat": "NCAA",
+    "cat": "IIHF World",
     "eventInfo": {
-      "teamA": "Longwood",
-      "teamB": "Lynchburg College Hornets",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/101905/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/270869/image",
-      "eventName": "Longwood Lancers vs Lynchburg College Hornets",
+      "teamA": "Norway U20",
+      "teamB": "Canada U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/39511/image",
+      "eventName": "Norway U20 vs Canada U20",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/28 22:00:00 +0000",
-      "endTime": "2026/12/29 01:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63545/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50088,
-    "title": "Portland Pilots vs Evergreen State Geoducks",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Portland Pilots",
-      "teamB": "Evergreen State Geoducks",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/87196/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/304371/image",
-      "eventName": "Portland Pilots vs Evergreen State Geoducks",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/28 22:00:00 +0000",
-      "endTime": "2026/12/29 01:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63549/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50089,
-    "title": "South Alabama vs Mobile Rams",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "South Alabama",
-      "teamB": "Mobile Rams",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/87190/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/270874/image",
-      "eventName": "South Alabama Jaguars vs Mobile Rams",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63353/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      }
-    ],
-    "channel_status": "cached"
-  },
-  {
-    "id": 50090,
-    "title": "High Point vs Pfeiffer",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "High Point",
-      "teamB": "Pfeiffer",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/89120/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/239272/image",
-      "eventName": "High Point Panthers vs Pfeiffer Falcons",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 00:00:00 +0000",
-      "endTime": "2026/12/29 03:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://chatgpt.hereisman.net/playlist/63562/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "logo": "",
-        "title": "SERVER 1 HD",
-        "type": "0"
-      }
-    ],
-    "channel_status": "live"
-  },
-  {
-    "id": 50091,
-    "title": "Idaho State vs Northwest Indian Eagles",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Idaho State",
-      "teamB": "Northwest Indian Eagles",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86836/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/330954/image",
-      "eventName": "Idaho State Bengals vs Northwest Indian Eagles",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/29 02:00:00 +0000",
-      "endTime": "2026/12/29 05:00:00 +0000"
+      "startTime": "2026/12/29 23:00:00 +0000",
+      "endTime": "2026/12/30 02:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -2808,50 +2277,38 @@
   },
   {
     "id": 50093,
-    "title": "Canada U20 vs Latvia U20",
+    "title": "Sweden U20 vs Germany U20",
     "image": "o",
     "cat": "IIHF World",
     "eventInfo": {
-      "teamA": "Canada U20",
-      "teamB": "Latvia U20",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/39511/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/39516/image",
-      "eventName": "Canada U20 vs Latvia U20",
+      "teamA": "Sweden U20",
+      "teamB": "Germany U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/43405/image",
+      "eventName": "Sweden U20 vs Germany U20",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/28 23:00:00 +0000",
-      "endTime": "2026/12/29 02:00:00 +0000"
+      "startTime": "2026/12/30 01:30:00 +0000",
+      "endTime": "2026/12/30 04:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "TSN SPORTS FHD",
-      "TSN 4 SPORTS FHD"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "TSN SPORTS FHD",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
-      },
-      {
-        "title": "TSN 4 SPORTS FHD",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+        "title": "Default",
+        "logo": ""
       }
     ],
     "decoded_channels": [
       {
-        "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg",
-        "title": "TSN SPORTS FHD",
-        "type": "1"
-      },
-      {
-        "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg",
-        "title": "TSN 4 SPORTS FHD",
-        "type": "1"
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
       }
     ],
     "channel_status": "live"
@@ -3009,45 +2466,6 @@
         "link": "http://193.47.62.50/hls/PPPPC.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
         "logo": "",
         "title": "LOW QUALITY",
-        "type": "0"
-      }
-    ],
-    "channel_status": "cached"
-  },
-  {
-    "id": 50121,
-    "title": "Old Dominion vs Charleston Southern",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Old Dominion",
-      "teamB": "Charleston Southern",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/41199/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/89134/image",
-      "eventName": "Old Dominion Monarchs vs Charleston Southern Buccaneers",
-      "eventType": "null",
-      "eventBanner": "null",
-      "isHot": "0",
-      "startTime": "2026/12/28 22:00:00 +0000",
-      "endTime": "2026/12/29 01:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      }
-    ],
-    "decoded_channels": [
-      {
-        "api": "",
-        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
-        "logo": "",
-        "title": "Default",
         "type": "0"
       }
     ],
@@ -3383,6 +2801,44 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "FUBO SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "FUBO SPORTS FHD",
+        "type": "1"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50130,
+    "title": "Benfica vs Sporting",
+    "image": "o",
+    "cat": "Liga Portugal",
+    "eventInfo": {
+      "teamA": "Benfica",
+      "teamB": "Sporting",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3006/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+      "eventName": "Benfica vs Sporting CP",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 20:45:00 +0000",
+      "endTime": "2026/12/29 22:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
       "Default"
     ],
     "formatsNew": [
@@ -3398,6 +2854,961 @@
         "logo": "",
         "title": "Default",
         "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50131,
+    "title": "Casa Pia vs Famalicão",
+    "image": "o",
+    "cat": "Liga Portugal",
+    "eventInfo": {
+      "teamA": "Casa Pia",
+      "teamB": "Famalicão",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/49531/image",
+      "eventName": "Casa Pia vs Famalicão",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 18:45:00 +0000",
+      "endTime": "2026/12/29 20:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "http://193.47.62.59/hls/DNNN.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50132,
+    "title": "Southampton vs West Ham",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Southampton",
+      "teamB": "West Ham",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
+      "eventName": "Southampton vs West Ham United",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 20:15:00 +0000",
+      "endTime": "2026/12/29 22:20:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50133,
+    "title": "Birmingham vs Cardiff",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Birmingham",
+      "teamB": "Cardiff",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
+      "eventName": "Birmingham City vs Cardiff City",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 20:00:00 +0000",
+      "endTime": "2026/12/29 22:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "PREMIER SPORTS FHD",
+        "type": "1"
+      },
+      {
+        "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "SKY TOP EVENT",
+        "type": "1"
+      },
+      {
+        "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "SKY SPORTS MIX",
+        "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63537/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://live-ng.kinescopecdn.net/a4a26e48-dd35-4021-a572-1e8dd5c68669/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "FHD QUALITY",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50134,
+    "title": "Bristol City vs Stoke",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Bristol City",
+      "teamB": "Stoke",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
+      "eventName": "Bristol City vs Stoke City",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50135,
+    "title": "Burnley vs Lincoln",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Burnley",
+      "teamB": "Lincoln",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
+      "eventName": "Burnley vs Lincoln City",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50136,
+    "title": "Derby vs Sheffield Utd",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Derby",
+      "teamB": "Sheffield Utd",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+      "eventName": "Derby County vs Sheffield United",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50137,
+    "title": "Middlesbrough vs Bolton",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Middlesbrough",
+      "teamB": "Bolton",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
+      "eventName": "Middlesbrough vs Bolton Wanderers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63534/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50138,
+    "title": "Millwall vs Portsmouth",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Millwall",
+      "teamB": "Portsmouth",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
+      "eventName": "Millwall vs Portsmouth",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50139,
+    "title": "Norwich vs Charlton",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Norwich",
+      "teamB": "Charlton",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
+      "eventName": "Norwich City vs Charlton Athletic",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50140,
+    "title": "Swansea vs QPR",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Swansea",
+      "teamB": "QPR",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
+      "eventName": "Swansea City vs Queens Park Rangers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50141,
+    "title": "Watford vs Wolves",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Watford",
+      "teamB": "Wolves",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+      "eventName": "Watford vs Wolverhampton",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "title": "SKY SPORTS MIX",
+        "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63435/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/512caa87-1adb-4ddd-a68d-b0f9326e900e/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "HD QUALITY",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/CZZZAAQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50142,
+    "title": "West Brom vs Preston",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "West Brom",
+      "teamB": "Preston",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
+      "eventName": "West Bromwich Albion vs Preston North End",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 21:50:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50143,
+    "title": "Wrexham vs Blackburn",
+    "image": "o",
+    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Wrexham",
+      "teamB": "Blackburn",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
+      "eventName": "Wrexham vs Blackburn Rovers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 18:00:00 +0000",
+      "endTime": "2026/12/29 20:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "d62059c22da83134e4c16765c013eba1:d737a3bcf4dfbe9613614ff66f05e3d9",
+        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ivfusvldj5/out/v1/6c07ca20e07c4916bb1e8bbb0fda74bd/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "PARAMOUNT+ FHD",
+        "type": "1"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50144,
+    "title": "Finland U20 vs USA U20",
+    "image": "o",
+    "cat": "IIHF World",
+    "eventInfo": {
+      "teamA": "Finland U20",
+      "teamB": "USA U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/6391/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/39515/image",
+      "eventName": "Finland U20 vs USA U20",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 20:30:00 +0000",
+      "endTime": "2026/12/29 23:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50145,
+    "title": "Switzerland U20 vs Czechia U20",
+    "image": "o",
+    "cat": "IIHF World",
+    "eventInfo": {
+      "teamA": "Switzerland U20",
+      "teamB": "Czechia U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/7689/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/39514/image",
+      "eventName": "Switzerland U20 vs Czechia U20",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 18:00:00 +0000",
+      "endTime": "2026/12/29 21:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "PREMIER SPORTS FHD",
+        "type": "1",
+        "name": "PREMIER SPORTS AQ ",
+        "scheme": 0,
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/C666AAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50146,
+    "title": "Real Madrid vs Dubai",
+    "image": "o",
+    "cat": "Euroleague",
+    "eventInfo": {
+      "teamA": "Real Madrid",
+      "teamB": "Dubai",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3540/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/526165/image",
+      "eventName": "Real Madrid vs BC Dubai",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 20:00:00 +0000",
+      "endTime": "2026/12/29 23:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50147,
+    "title": "Partizan Mozzart vs Žalgiris",
+    "image": "o",
+    "cat": "Euroleague",
+    "eventInfo": {
+      "teamA": "Partizan Mozzart",
+      "teamB": "Žalgiris",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/6637/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/6662/image",
+      "eventName": "KK Partizan Mozzart Bet vs Kauno Žalgiris",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:45:00 +0000",
+      "endTime": "2026/12/29 22:45:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "879fd59594f86b938a820d628a359bc1:a5dfe45fe92c9d7c85b84089b237cb72",
+        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uazcwlwjnz/out/v1/da87c90de90141c49e92f359d9a5f1b3/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "PARAMOUNT+ FHD",
+        "type": "1"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50148,
+    "title": "Baskonia vs Valencia",
+    "image": "o",
+    "cat": "Euroleague",
+    "eventInfo": {
+      "teamA": "Baskonia",
+      "teamB": "Valencia",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3553/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3545/image",
+      "eventName": "Kosner Baskonia vs Valencia Basket",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:30:00 +0000",
+      "endTime": "2026/12/29 22:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "",
+        "link": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
+        "logo": "",
+        "title": "Default",
+        "type": "0"
+      }
+    ],
+    "channel_status": "live"
+  },
+  {
+    "id": 50149,
+    "title": "Hapoel TA vs Maccabi Tel-Aviv",
+    "image": "o",
+    "cat": "Euroleague",
+    "eventInfo": {
+      "teamA": "Hapoel TA",
+      "teamB": "Maccabi Tel-Aviv",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/82179/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/6655/image",
+      "eventName": "Hapoel Tel-Aviv vs Maccabi Tel Aviv",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:00:00 +0000",
+      "endTime": "2026/12/29 22:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "TSN SPORTS FHD",
+        "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63434/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/C666A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50150,
+    "title": "Fenerbahçe vs Panathinaikos",
+    "image": "o",
+    "cat": "Euroleague",
+    "eventInfo": {
+      "teamA": "Fenerbahçe",
+      "teamB": "Panathinaikos",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3514/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3508/image",
+      "eventName": "Fenerbahçe Tarfin vs Panathinaikos BC",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 17:45:00 +0000",
+      "endTime": "2026/12/29 20:45:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "TSN SPORTS FHD",
+        "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 1 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "logo": "",
+        "title": "SERVER 2 HD",
+        "type": "0"
+      },
+      {
+        "api": "",
+        "link": "http://193.47.62.41/hls/C666A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "logo": "",
+        "title": "LOW QUALITY",
+        "type": "0"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50151,
+    "title": "South Carolina vs East Carolina",
+    "image": "o",
+    "cat": "NCAA",
+    "eventInfo": {
+      "teamA": "South Carolina",
+      "teamB": "East Carolina",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4278/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4326/image",
+      "eventName": "South Carolina Gamecocks vs East Carolina Pirates",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2026/12/29 19:00:00 +0000",
+      "endTime": "2026/12/29 22:20:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "4af9c6b49ce3cc217218aafddb9a4896:29cbd2babc75a900afa04c1dd8881412",
+        "link": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/dmdxvjxtfd/out/v1/af91ac1c9f22485e9f6acd4873d802db/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "Serie BKT FHD",
+        "type": "1"
+      }
+    ],
+    "channel_status": "cached"
+  },
+  {
+    "id": 50152,
+    "title": "DARTS PDC",
+    "image": "o",
+    "cat": "Darts",
+    "eventInfo": {
+      "teamA": "DARTS",
+      "teamB": "DARTS",
+      "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/616/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/616/image",
+      "eventName": "DARTS PDC World Championship",
+      "eventType": "null",
+      "startTime": "2026/12/29 12:45:00 +0000",
+      "endTime": "2026/12/29 17:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "SPORT 1 FHD",
+      "NOVA SPORTS FHD",
+      "PDC.TV [FHD]"
+    ],
+    "formatsNew": [
+      {
+        "title": "SPORT 1 FHD",
+        "logo": ""
+      },
+      {
+        "title": "NOVA SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PDC.TV [FHD]",
+        "logo": ""
+      }
+    ],
+    "decoded_channels": [
+      {
+        "api": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
+        "link": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+        "logo": "",
+        "title": "SPORT 1 FHD",
+        "type": "1"
+      },
+      {
+        "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "link": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "logo": "",
+        "title": "NOVA SPORTS FHD",
+        "type": "1"
+      },
+      {
+        "api": "",
+        "link": "https://streamer.st/embed/darts/2026-12-28/world-championships-day-15-evening-session",
+        "logo": "",
+        "title": "PDC.TV [FHD]",
+        "type": "2"
       }
     ],
     "channel_status": "live"
