@@ -89,8 +89,8 @@
       "eventName": "🥊 WWE NXT",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/30 01:00:00 +0000",
-      "endTime": "2026/12/30 03:00:00 +0000"
+      "startTime": "2027/01/06 01:00:00 +0000",
+      "endTime": "2027/01/06 03:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -575,8 +575,8 @@
       "eventName": "D3 T20 Trophy",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/30 12:00:00 +0000",
-      "endTime": "2026/12/30 16:30:00 +0000"
+      "startTime": "2026/12/31 06:30:00 +0000",
+      "endTime": "2026/12/31 16:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1050,59 +1050,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50070,
-    "title": "South Africa W vs India W",
-    "image": "o",
-    "cat": "Cricket",
-    "eventInfo": {
-      "teamA": "SA-W",
-      "teamB": "IND-W",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-      "eventName": "South Africa Women vs India Women",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/30 16:00:00 +0000",
-      "endTime": "2026/12/30 20:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "WILLOW FHD",
-      "WILLOW ALT",
-      "A SPORTS HD",
-      "HOTSTAR HIN (IND)",
-      "HOTSTAR ENG (IND)"
-    ],
-    "formatsNew": [
-      {
-        "title": "WILLOW FHD",
-        "logo": ""
-      },
-      {
-        "title": "WILLOW ALT",
-        "logo": ""
-      },
-      {
-        "title": "A SPORTS HD",
-        "logo": ""
-      },
-      {
-        "title": "HOTSTAR HIN (IND)",
-        "logo": ""
-      },
-      {
-        "title": "HOTSTAR ENG (IND)",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1127,7 +1079,9 @@
     "publish": "1",
     "formats": [
       "SKY SPORTS MIX",
-      "SKY TOP EVENT"
+      "SKY TOP EVENT",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -1136,6 +1090,14 @@
       },
       {
         "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1337,11 +1299,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1365,11 +1327,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1393,11 +1355,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1421,11 +1383,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -1509,18 +1471,63 @@
       "eventName": "Ipswich Town vs Chelsea",
       "eventType": "null",
       "eventBanner": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/30 20:15:00 +0000",
       "endTime": "2026/12/30 22:20:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PEACOCK TV FHD",
+      "FUBO SPORTS FHD",
+      "SKY SPORTS (DE/EN)",
+      "DAZN SPORTS (ES)",
+      "CAZE TV FHD",
+      "STAN SPORTS FHD",
+      "MyCO BD FHD",
+      "PEACOCK HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PEACOCK TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS (DE/EN)",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (ES)",
+        "logo": ""
+      },
+      {
+        "title": "CAZE TV FHD",
+        "logo": "https://duckduckgo.com/i/dab0d6887915781c.png"
+      },
+      {
+        "title": "STAN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "MyCO BD FHD",
+        "logo": ""
+      },
+      {
+        "title": "PEACOCK HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1537,18 +1544,91 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
       "eventName": "Aston Villa vs Liverpool FC",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/30 20:15:00 +0000",
       "endTime": "2026/12/30 22:20:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "FUBO SPORTS FHD",
+      "SKY SPORTS (DE/EN)",
+      "DAZN SPORTS (ES)",
+      "FUBO SPORTS ALT",
+      "STAN SPORTS FHD",
+      "MyCO BD FHD",
+      "USA NETWORK HD",
+      "beIN ARABIC HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS (DE/EN)",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (ES)",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS ALT",
+        "logo": ""
+      },
+      {
+        "title": "STAN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "MyCO BD FHD",
+        "logo": ""
+      },
+      {
+        "title": "USA NETWORK HD",
+        "logo": ""
+      },
+      {
+        "title": "beIN ARABIC HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50120,
+    "title": "EPL Goal Rush",
+    "image": "o",
+    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "eventInfo": {
+      "teamA": "Goals Rush",
+      "teamB": "Goal Rush",
+      "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
+      "eventName": "EPL Goal Rush",
+      "eventType": "null",
+      "isHot": "1",
+      "startTime": "2026/12/30 19:25:00 +0000",
+      "endTime": "2026/12/30 22:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "PEACOCK TV FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "PEACOCK TV FHD",
         "logo": ""
       }
     ]
@@ -1601,11 +1681,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "FUBO SPORTS FHD",
+      "SKY SPORT PL FHD",
+      "DUDE Tv TV+ HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORT PL FHD",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1629,11 +1724,31 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PEACOCK TV FHD",
+      "FUBO SPORTS FHD",
+      "SKY SPORTS (DE/EN)",
+      "DUDE Tv TV+ HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PEACOCK TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS (DE/EN)",
+        "logo": ""
+      },
+      {
+        "title": "DUDE Tv TV+ HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1650,18 +1765,63 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
       "eventName": "Fulham vs Arsenal",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/30 19:30:00 +0000",
       "endTime": "2026/12/30 21:35:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PEACOCK TV FHD",
+      "FUBO SPORTS FHD",
+      "SKY SPORTS (DE/EN)",
+      "DAZN SPORTS (ES)",
+      "STAN SPORTS FHD",
+      "SKY FOOTBALL HD",
+      "PEACOCK HD",
+      "MYCO BD FHD",
+      "BeIN ARABIC HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PEACOCK TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS (DE/EN)",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (ES)",
+        "logo": ""
+      },
+      {
+        "title": "STAN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY FOOTBALL HD",
+        "logo": ""
+      },
+      {
+        "title": "PEACOCK HD",
+        "logo": ""
+      },
+      {
+        "title": "MYCO BD FHD",
+        "logo": ""
+      },
+      {
+        "title": "BeIN ARABIC HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1678,18 +1838,68 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
       "eventName": "Manchester United vs Sunderland",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2026/12/30 19:30:00 +0000",
       "endTime": "2026/12/30 21:35:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PEACOCK TV FHD",
+      "FUBO SPORTS FHD",
+      "SKY SPORTS (DE/EN)",
+      "DAZN SPORTS (ES)",
+      "STAN SPORTS FHD",
+      "SKY MAIN EVENT HD",
+      "PEACOCK HD",
+      "MYCO BD FHD",
+      "beIN ARABIC HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PEACOCK TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS (DE/EN)",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (ES)",
+        "logo": ""
+      },
+      {
+        "title": "STAN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY MAIN EVENT HD",
+        "logo": ""
+      },
+      {
+        "title": "PEACOCK HD",
+        "logo": ""
+      },
+      {
+        "title": "MYCO BD FHD",
+        "logo": ""
+      },
+      {
+        "title": "beIN ARABIC HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1713,11 +1923,41 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "PEACOCK TV FHD",
+      "FUBO SPORTS FHD",
+      "SKY SPORT PL FHD",
+      "DAZN SPORTS (ES)",
+      "FUBO SPORTS HD",
+      "MyCO BD FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "PEACOCK TV FHD",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORT PL FHD",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (ES)",
+        "logo": ""
+      },
+      {
+        "title": "FUBO SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "MyCO BD FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1741,11 +1981,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1769,11 +2009,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "beIN ENGLISH FHD"
+      "PREMIER SPORTS FHD",
+      "beIN ENGLISH FHD",
+      "SportDigital Fussball",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
+        "title": "PREMIER SPORTS FHD",
+        "logo": ""
+      },
+      {
         "title": "beIN ENGLISH FHD",
+        "logo": ""
+      },
+      {
+        "title": "SportDigital Fussball",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1797,11 +2052,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1825,11 +2080,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1853,11 +2108,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1881,11 +2136,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1909,11 +2164,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1931,20 +2186,25 @@
       "eventName": "Darts Live - WM",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2026/12/30 12:45:00 +0000",
-      "endTime": "2026/12/30 17:00:00 +0000"
+      "startTime": "2026/12/30 19:00:00 +0000",
+      "endTime": "2026/12/30 23:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DAZN SPORTS FHD",
+      "DAZN SPORTS (EN)",
+      "DAZN SPORTS (DE)",
       "SPORT 1 FHD",
       "NOVA SPORT FHD",
       "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "DAZN SPORTS FHD",
+        "title": "DAZN SPORTS (EN)",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (DE)",
         "logo": ""
       },
       {
@@ -1981,40 +2241,7 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "ESPN DEPORTES HD"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "ESPN DEPORTES HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50136,
-    "title": "Auburn vs Louisville",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Auburn",
-      "teamB": "Louisville",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4294/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4335/image",
-      "eventName": "Auburn Tigers vs Louisville Cardinals",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/30 16:30:00 +0000",
-      "endTime": "2026/12/30 19:50:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TSN SPORTS FHD",
-      "ESPN SPORTS HD",
+      "ESPN DEPORTES HD",
       "SERVER 1 HD",
       "LOW QUALITY"
     ],
@@ -2024,7 +2251,7 @@
         "logo": ""
       },
       {
-        "title": "ESPN SPORTS HD",
+        "title": "ESPN DEPORTES HD",
         "logo": ""
       },
       {
@@ -2056,11 +2283,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2084,11 +2311,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2112,11 +2339,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2140,39 +2367,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50141,
-    "title": "Anadolu Efes vs Barça",
-    "image": "o",
-    "cat": "Euroleague",
-    "eventInfo": {
-      "teamA": "Anadolu Efes",
-      "teamB": "Barça",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3515/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3543/image",
-      "eventName": "Anadolu Efes vs Barça Basket",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/30 17:30:00 +0000",
-      "endTime": "2026/12/30 20:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -2196,11 +2395,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2224,11 +2423,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2252,11 +2451,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2280,11 +2479,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2308,11 +2507,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2336,11 +2535,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2364,11 +2563,16 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "BTN LIVE FHD",
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "BTN LIVE FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2392,11 +2596,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
         "logo": ""
       }
     ]
@@ -2420,70 +2624,9 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50151,
-    "title": "Western Carolina vs Chattanooga",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Western Carolina",
-      "teamB": "Chattanooga",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/86856/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34599/image",
-      "eventName": "Western Carolina Catamounts vs Chattanooga Mocs",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/30 18:00:00 +0000",
-      "endTime": "2026/12/30 21:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50152,
-    "title": "Michigan vs Toledo",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Michigan",
-      "teamB": "Toledo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34615/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/87820/image",
-      "eventName": "Michigan Wolverines vs Toledo Rockets",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2026/12/30 17:00:00 +0000",
-      "endTime": "2026/12/30 20:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "ESPN SPORTS HD",
       "SERVER 1 HD"
     ],
     "formatsNew": [
-      {
-        "title": "ESPN SPORTS HD",
-        "logo": ""
-      },
       {
         "title": "SERVER 1 HD",
         "logo": ""
