@@ -235,16 +235,11 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "beIN SPORTS FHD",
       "One Friday Fights FHD",
       "Server 3",
       "Server 4"
     ],
     "formatsNew": [
-      {
-        "title": "beIN SPORTS FHD",
-        "logo": ""
-      },
       {
         "title": "One Friday Fights FHD",
         "logo": ""
@@ -463,14 +458,13 @@
       "eventType": "null",
       "isHot": "0",
       "startTime": "2027/01/01 07:45:00 +0000",
-      "endTime": "2027/01/01 17:00:00 +0000"
+      "endTime": "2027/01/01 16:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
       "T SPORTS HD",
       "T SPORTS FHD",
-      "T SPORTS - AQ",
       "T SPORTS BDIX"
     ],
     "formatsNew": [
@@ -480,10 +474,6 @@
       },
       {
         "title": "T SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "T SPORTS - AQ",
         "logo": ""
       },
       {
@@ -507,6 +497,184 @@
       "isHot": "0",
       "startTime": "2027/01/02 01:00:00 +0000",
       "endTime": "2027/01/02 04:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD",
+      "TSN 3 SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 3 SPORTS FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50043,
+    "title": "Wizards vs Spurs",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Wizards",
+      "teamB": "Spurs",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+      "eventName": "Washington Wizards vs San Antonio Spurs",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/01 22:00:00 +0000",
+      "endTime": "2027/01/02 01:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50044,
+    "title": "Pistons vs Magic",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Pistons",
+      "teamB": "Magic",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+      "eventName": "Detroit Pistons vs Orlando Magic",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 00:30:00 +0000",
+      "endTime": "2027/01/02 03:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50045,
+    "title": "Raptors vs Clippers",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Raptors",
+      "teamB": "Clippers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+      "eventName": "Toronto Raptors vs Los Angeles Clippers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 00:30:00 +0000",
+      "endTime": "2027/01/02 03:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD",
+      "TSN 5 SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50046,
+    "title": "Bucks vs 76ers",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Bucks",
+      "teamB": "76ers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+      "eventName": "Milwaukee Bucks vs Philadelphia 76ers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 01:00:00 +0000",
+      "endTime": "2027/01/02 04:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50048,
+    "title": "Rockets vs Mavericks",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Rockets",
+      "teamB": "Mavericks",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+      "eventName": "Houston Rockets vs Dallas Mavericks",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 01:30:00 +0000",
+      "endTime": "2027/01/02 04:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50049,
+    "title": "Jazz vs Celtics",
+    "image": "o",
+    "cat": "NBA",
+    "eventInfo": {
+      "teamA": "Jazz",
+      "teamB": "Celtics",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+      "eventName": "Utah Jazz vs Boston Celtics",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 02:30:00 +0000",
+      "endTime": "2027/01/02 05:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -535,6 +703,151 @@
       "isHot": "0",
       "startTime": "2027/01/01 21:00:00 +0000",
       "endTime": "2027/01/02 00:30:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "TSN SPORTS FHD",
+      "TSN 3 SPORTS FHD"
+    ],
+    "formatsNew": [
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN 3 SPORTS FHD",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50071,
+    "title": "Predators vs Panthers",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Predators",
+      "teamB": "Panthers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3705/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3687/image",
+      "eventName": "Nashville Predators vs Florida Panthers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/01 19:00:00 +0000",
+      "endTime": "2027/01/01 22:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50072,
+    "title": "Blackhawks vs Bruins",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Blackhawks",
+      "teamB": "Bruins",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3681/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3677/image",
+      "eventName": "Chicago Blackhawks vs Boston Bruins",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/01 20:00:00 +0000",
+      "endTime": "2027/01/01 23:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50073,
+    "title": "Ducks vs Devils",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Ducks",
+      "teamB": "Devils",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
+      "eventName": "Anaheim Ducks vs New Jersey Devils",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/01 21:00:00 +0000",
+      "endTime": "2027/01/02 00:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50074,
+    "title": "Sharks vs Flyers",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Sharks",
+      "teamB": "Flyers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3696/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
+      "eventName": "San Jose Sharks vs Philadelphia Flyers",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/01 21:00:00 +0000",
+      "endTime": "2027/01/02 00:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50075,
+    "title": "Penguins vs Wild",
+    "image": "o",
+    "cat": "NHL",
+    "eventInfo": {
+      "teamA": "Penguins",
+      "teamB": "Wild",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3689/image",
+      "eventName": "Pittsburgh Penguins vs Minnesota Wild",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/01 23:00:00 +0000",
+      "endTime": "2027/01/02 02:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -1212,11 +1525,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "FUBO SPORTS FHD",
+      "SKY SPORTS (DE/EN)",
+      "SKY SPORTS PL (EN)",
+      "SKY TOP EVENT"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "FUBO SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS (DE/EN)",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS PL (EN)",
+        "logo": ""
+      },
+      {
+        "title": "SKY TOP EVENT",
         "logo": ""
       }
     ]
@@ -1240,11 +1568,41 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "DAZN SPORTS FHD",
+      "PARAMOUNT+ FHD",
+      "beIN ENGLISH FHD",
+      "SKY SPORTS (DE/EN)",
+      "SKY TOP EVENT",
+      "CBS NETWORK FHD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "DAZN SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "PARAMOUNT+ FHD",
+        "logo": "https://play-lh.googleusercontent.com/uGA0LQgKgpxcG8Dz8haVYKs1KZTUnPu5hGhcGmXyaVXFLS-yn1LLnECUG6lb4aZVMw"
+      },
+      {
+        "title": "beIN ENGLISH FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY SPORTS (DE/EN)",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVqp1Plsy44x_6pIyvUttdbXc5LMugRMGfldjYKQbI9X_X7txzS2d7WPph"
+      },
+      {
+        "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "CBS NETWORK FHD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -1261,451 +1619,59 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
       "eventName": "Al-Nassr vs Al-Hilal",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2027/01/01 16:30:00 +0000",
       "endTime": "2027/01/01 18:35:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50144,
-    "title": "Birmingham vs Portsmouth",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Birmingham",
-      "teamB": "Portsmouth",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
-      "eventName": "Birmingham City vs Portsmouth",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50145,
-    "title": "Bristol City vs West Ham",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Bristol City",
-      "teamB": "West Ham",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
-      "eventName": "Bristol City vs West Ham United",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50146,
-    "title": "Derby vs Blackburn",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Derby",
-      "teamB": "Blackburn",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
-      "eventName": "Derby County vs Blackburn Rovers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50147,
-    "title": "Middlesbrough vs Preston",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Middlesbrough",
-      "teamB": "Preston",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
-      "eventName": "Middlesbrough vs Preston North End",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50148,
-    "title": "Norwich vs Lincoln",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Norwich",
-      "teamB": "Lincoln",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
-      "eventName": "Norwich City vs Lincoln City",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50149,
-    "title": "Southampton vs Cardiff",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Southampton",
-      "teamB": "Cardiff",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-      "eventName": "Southampton vs Cardiff City",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50150,
-    "title": "Swansea vs Charlton",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Swansea",
-      "teamB": "Charlton",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
-      "eventName": "Swansea City vs Charlton Athletic",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50151,
-    "title": "Watford vs QPR",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Watford",
-      "teamB": "QPR",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
-      "eventName": "Watford vs Queens Park Rangers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50152,
-    "title": "West Brom vs Stoke",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "West Brom",
-      "teamB": "Stoke",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
-      "eventName": "West Bromwich Albion vs Stoke City",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50153,
-    "title": "Wrexham vs Bolton",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Wrexham",
-      "teamB": "Bolton",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
-      "eventName": "Wrexham vs Bolton Wanderers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 15:00:00 +0000",
-      "endTime": "2027/01/01 17:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50154,
-    "title": "Millwall vs Wolves",
-    "image": "o",
-    "cat": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "eventInfo": {
-      "teamA": "Millwall",
-      "teamB": "Wolves",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
-      "eventName": "Millwall vs Wolverhampton",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 12:30:00 +0000",
-      "endTime": "2027/01/01 14:35:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50155,
-    "title": "Neom vs Al-Ahli",
-    "image": "o",
-    "cat": "Pro League 🇸🇦",
-    "eventInfo": {
-      "teamA": "Neom",
-      "teamB": "Al-Ahli",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-      "eventName": "Neom SC vs Al-Ahli",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 14:00:00 +0000",
-      "endTime": "2027/01/01 16:05:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50156,
-    "title": "Abha vs Al-Fateh",
-    "image": "o",
-    "cat": "Pro League 🇸🇦",
-    "eventInfo": {
-      "teamA": "Abha",
-      "teamB": "Al-Fateh",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/168090/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/56023/image",
-      "eventName": "Abha vs Al-Fateh",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 12:50:00 +0000",
-      "endTime": "2027/01/01 14:55:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50157,
-    "title": "Brisbane Heat vs Hobart Hurricanes",
-    "image": "o",
-    "cat": "BBL",
-    "eventInfo": {
-      "teamA": "HEA",
-      "teamB": "HUR",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-      "eventName": "Brisbane Heat vs Hobart Hurricanes",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 08:15:00 +0000",
-      "endTime": "2027/01/01 12:15:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "WILLOW FHD",
-      "FOX CRICKET FHD",
-      "FANCODE FHD",
-      "WILLOW ALT",
-      "SKY CRICKET FHD",
-      "TEN SPORTS HD",
-      "PTV SPORTS HD",
-      "EUROSPORT HD",
+      "DAZN SPORTS FHD",
+      "FOX SPORTS FHD",
+      "FOX DEPORTES",
+      "SportDigital Fussball",
       "TAPMAD FHD",
+      "FOX SPORTS HD",
+      "TAHMANYAH - AQ",
+      "TAHMANYAH HD",
+      "HD QUALITY",
       "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "WILLOW FHD",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
-      },
-      {
-        "title": "FOX CRICKET FHD",
-        "logo": "https://yt3.googleusercontent.com/ytc/AIdro_mMJL3P-vcTLif2h4V_S17ksNozzOICQKXMMmfdowlx9Q=s900-c-k-c0x00ffffff-no-rj"
-      },
-      {
-        "title": "FANCODE FHD",
-        "logo": "https://m.media-amazon.com/images/I/21K+HipHr6L.png"
-      },
-      {
-        "title": "WILLOW ALT",
-        "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
-      },
-      {
-        "title": "SKY CRICKET FHD",
+        "title": "DAZN SPORTS FHD",
         "logo": ""
       },
       {
-        "title": "TEN SPORTS HD",
+        "title": "FOX SPORTS FHD",
+        "logo": "https://images.seeklogo.com/logo-png/28/1/fox-sports-logo-png_seeklogo-284763.png"
+      },
+      {
+        "title": "FOX DEPORTES",
         "logo": ""
       },
       {
-        "title": "PTV SPORTS HD",
-        "logo": ""
-      },
-      {
-        "title": "EUROSPORT HD",
+        "title": "SportDigital Fussball",
         "logo": ""
       },
       {
         "title": "TAPMAD FHD",
+        "logo": ""
+      },
+      {
+        "title": "FOX SPORTS HD",
+        "logo": ""
+      },
+      {
+        "title": "TAHMANYAH - AQ",
+        "logo": ""
+      },
+      {
+        "title": "TAHMANYAH HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
         "logo": ""
       },
       {
@@ -1727,16 +1693,26 @@
       "eventName": "PDC World Championship",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2027/01/01 12:45:00 +0000",
-      "endTime": "2027/01/01 17:00:00 +0000"
+      "startTime": "2027/01/01 19:15:00 +0000",
+      "endTime": "2027/01/01 22:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
+      "DAZN SPORTS (EN)",
+      "DAZN SPORTS (DE)",
       "SPORT 1 FHD",
       "NOVA SPORT FHD"
     ],
     "formatsNew": [
+      {
+        "title": "DAZN SPORTS (EN)",
+        "logo": ""
+      },
+      {
+        "title": "DAZN SPORTS (DE)",
+        "logo": ""
+      },
       {
         "title": "SPORT 1 FHD",
         "logo": ""
@@ -1759,18 +1735,48 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
       "eventName": "Notre Dame Fighting Irish vs Iowa Hawkeyes",
       "eventType": "null",
-      "isHot": "0",
+      "isHot": "1",
       "startTime": "2027/01/01 17:00:00 +0000",
       "endTime": "2027/01/01 20:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "HBO MAX FHD",
+      "TSN SPORTS FHD",
+      "HBO MAX (ES)",
+      "TSN 3 SPORTS FHD",
+      "TSN 4 SPORTS FHD",
+      "SERVER 1 HD",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "HBO MAX FHD",
+        "logo": ""
+      },
+      {
+        "title": "TSN SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "HBO MAX (ES)",
+        "logo": ""
+      },
+      {
+        "title": "TSN 3 SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "TSN 4 SPORTS FHD",
+        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
