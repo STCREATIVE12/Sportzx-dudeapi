@@ -216,45 +216,6 @@
     ]
   },
   {
-    "id": 50009,
-    "title": "ONE Friday Fights",
-    "image": "o",
-    "cat": "Boxing",
-    "eventInfo": {
-      "teamA": "Friday Fights",
-      "teamB": "Friday Fights",
-      "teamAFlag": "https://iili.io/FDjaT1R.md.png",
-      "teamBFlag": "https://iili.io/FDjaT1R.md.png",
-      "eventName": "ONE Friday Fights",
-      "eventType": "null",
-      "eventBanner": "https://iili.io/BihxDjj.png",
-      "isHot": "0",
-      "startTime": "2027/01/01 13:30:00 +0000",
-      "endTime": "2027/01/01 16:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "One Friday Fights FHD",
-      "Server 3",
-      "Server 4"
-    ],
-    "formatsNew": [
-      {
-        "title": "One Friday Fights FHD",
-        "logo": ""
-      },
-      {
-        "title": "Server 3",
-        "logo": ""
-      },
-      {
-        "title": "Server 4",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50010,
     "title": "WWE Raw",
     "image": "o",
@@ -445,44 +406,6 @@
     ]
   },
   {
-    "id": 50033,
-    "title": "D3 T20",
-    "image": "o",
-    "cat": "Cricket",
-    "eventInfo": {
-      "teamA": "D3 T20",
-      "teamB": "D3 T20",
-      "teamAFlag": "https://tikolu.net/i/atduv",
-      "teamBFlag": "https://tikolu.net/i/atduv",
-      "eventName": "D3 T20 Trophy",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 07:45:00 +0000",
-      "endTime": "2027/01/01 16:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "T SPORTS HD",
-      "T SPORTS FHD",
-      "T SPORTS BDIX"
-    ],
-    "formatsNew": [
-      {
-        "title": "T SPORTS HD",
-        "logo": ""
-      },
-      {
-        "title": "T SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "T SPORTS BDIX",
-        "logo": ""
-      }
-    ]
-  },
-  {
     "id": 50034,
     "title": "Wake Forest vs Texas",
     "image": "o",
@@ -502,7 +425,9 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "TSN 3 SPORTS FHD"
+      "TSN 3 SPORTS FHD",
+      "SERVER 1 HD",
+      "SERVER 2 HD"
     ],
     "formatsNew": [
       {
@@ -512,53 +437,13 @@
       {
         "title": "TSN 3 SPORTS FHD",
         "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50043,
-    "title": "Wizards vs Spurs",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Wizards",
-      "teamB": "Spurs",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-      "eventName": "Washington Wizards vs San Antonio Spurs",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 22:00:00 +0000",
-      "endTime": "2027/01/02 01:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "SERVER 3 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
+      },
       {
         "title": "SERVER 1 HD",
         "logo": ""
       },
       {
         "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 3 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -582,11 +467,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -611,7 +506,10 @@
     "publish": "1",
     "formats": [
       "TSN SPORTS FHD",
-      "TSN 5 SPORTS FHD"
+      "TSN 5 SPORTS FHD",
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
@@ -620,6 +518,18 @@
       },
       {
         "title": "TSN 5 SPORTS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -643,11 +553,26 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "SERVER 2 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "SERVER 2 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -671,11 +596,21 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
+      "SERVER 1 HD",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "formatsNew": [
       {
-        "title": "Default",
+        "title": "SERVER 1 HD",
+        "logo": ""
+      },
+      {
+        "title": "HD QUALITY",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -699,117 +634,9 @@
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "Default"
-    ],
-    "formatsNew": [
-      {
-        "title": "Default",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50052,
-    "title": "Georgia Bulldogs vs BYU",
-    "image": "o",
-    "cat": "NCAA",
-    "eventInfo": {
-      "teamA": "Georgia Bulldogs",
-      "teamB": "BYU",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/47358/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4330/image",
-      "eventName": "Georgia Bulldogs vs Brigham Young Cougars",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 21:00:00 +0000",
-      "endTime": "2027/01/02 00:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TSN SPORTS FHD",
-      "TSN 3 SPORTS FHD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "TSN 3 SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50071,
-    "title": "Predators vs Panthers",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Predators",
-      "teamB": "Panthers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3705/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3687/image",
-      "eventName": "Nashville Predators vs Florida Panthers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 19:00:00 +0000",
-      "endTime": "2027/01/01 22:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SKY SPORTS MIX",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SKY SPORTS MIX",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50072,
-    "title": "Blackhawks vs Bruins",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Blackhawks",
-      "teamB": "Bruins",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3681/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3677/image",
-      "eventName": "Chicago Blackhawks vs Boston Bruins",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 20:00:00 +0000",
-      "endTime": "2027/01/01 23:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
       "SERVER 1 HD",
       "SERVER 2 HD",
+      "HD QUALITY",
       "LOW QUALITY"
     ],
     "formatsNew": [
@@ -822,117 +649,7 @@
         "logo": ""
       },
       {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50073,
-    "title": "Ducks vs Devils",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Ducks",
-      "teamB": "Devils",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
-      "eventName": "Anaheim Ducks vs New Jersey Devils",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 21:00:00 +0000",
-      "endTime": "2027/01/02 00:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD",
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50074,
-    "title": "Sharks vs Flyers",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Sharks",
-      "teamB": "Flyers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3696/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
-      "eventName": "San Jose Sharks vs Philadelphia Flyers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 21:00:00 +0000",
-      "endTime": "2027/01/02 00:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50075,
-    "title": "Penguins vs Wild",
-    "image": "o",
-    "cat": "NHL",
-    "eventInfo": {
-      "teamA": "Penguins",
-      "teamB": "Wild",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3689/image",
-      "eventName": "Pittsburgh Penguins vs Minnesota Wild",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/01 23:00:00 +0000",
-      "endTime": "2027/01/02 02:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "PREMIER SPORTS FHD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "PREMIER SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
+        "title": "HD QUALITY",
         "logo": ""
       },
       {
@@ -1560,6 +1277,62 @@
   },
   {
     "id": 50140,
+    "title": "Sporting vs Santa Clara",
+    "image": "o",
+    "cat": "Liga Portugal",
+    "eventInfo": {
+      "teamA": "Sporting",
+      "teamB": "Santa Clara",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3011/image",
+      "eventName": "Sporting CP vs Santa Clara",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 20:30:00 +0000",
+      "endTime": "2027/01/02 22:35:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50141,
+    "title": "Granada vs Almería",
+    "image": "o",
+    "cat": "LaLiga 2",
+    "eventInfo": {
+      "teamA": "Granada",
+      "teamB": "Almería",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2858/image",
+      "eventName": "Granada vs Almería",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 20:00:00 +0000",
+      "endTime": "2027/01/02 22:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
+      {
+        "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50142,
     "title": "Brest vs Marseille",
     "image": "o",
     "cat": "Ligue 1 🇫🇷",
@@ -1587,165 +1360,169 @@
     ]
   },
   {
-    "id": 50141,
-    "title": "Leeds vs Everton",
+    "id": 50143,
+    "title": "Al-Qadsiah vs Al-Khaleej",
     "image": "o",
-    "cat": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "cat": "Pro League 🇸🇦",
     "eventInfo": {
-      "teamA": "Leeds",
-      "teamB": "Everton",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
-      "eventName": "Leeds United vs Everton",
+      "teamA": "Al-Qadsiah",
+      "teamB": "Al-Khaleej",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/167228/image",
+      "eventName": "Al-Qadsiah vs Al-Khaleej",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2027/01/01 20:00:00 +0000",
-      "endTime": "2027/01/01 22:05:00 +0000"
+      "startTime": "2027/01/02 16:30:00 +0000",
+      "endTime": "2027/01/02 18:35:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "FUBO SPORTS FHD",
-      "SKY SPORTS (DE/EN)",
-      "SKY SPORTS PL (EN)",
-      "SKY TOP EVENT",
-      "USA NETWORK HD",
-      "USA TV HD",
-      "HD QUALITY",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "FUBO SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS (DE/EN)",
-        "logo": ""
-      },
-      {
-        "title": "SKY SPORTS PL (EN)",
-        "logo": ""
-      },
-      {
-        "title": "SKY TOP EVENT",
-        "logo": ""
-      },
-      {
-        "title": "USA NETWORK HD",
-        "logo": ""
-      },
-      {
-        "title": "USA TV HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
   },
   {
-    "id": 50158,
-    "title": "DARTS PDC",
+    "id": 50144,
+    "title": "Diriyah vs Al-Shabab",
     "image": "o",
-    "cat": "Darts",
+    "cat": "Pro League 🇸🇦",
     "eventInfo": {
-      "teamA": "DARTS",
-      "teamB": "DARTS",
-      "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/616/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/616/image",
-      "eventName": "PDC World Championship",
+      "teamA": "Diriyah",
+      "teamB": "Al-Shabab",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/853574/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
+      "eventName": "Diriyah vs Al-Shabab",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2027/01/01 19:15:00 +0000",
-      "endTime": "2027/01/01 22:30:00 +0000"
+      "startTime": "2027/01/02 14:55:00 +0000",
+      "endTime": "2027/01/02 17:00:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "DAZN SPORTS (EN)",
-      "DAZN SPORTS (DE)",
-      "SPORT 1 FHD",
-      "NOVA SPORT FHD"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "DAZN SPORTS (EN)",
-        "logo": ""
-      },
-      {
-        "title": "DAZN SPORTS (DE)",
-        "logo": ""
-      },
-      {
-        "title": "SPORT 1 FHD",
-        "logo": ""
-      },
-      {
-        "title": "NOVA SPORT FHD",
+        "title": "Default",
         "logo": ""
       }
     ]
   },
   {
-    "id": 50159,
-    "title": "Notre Dame vs Iowa",
+    "id": 50145,
+    "title": "Al Faisaly vs Al-Riyadh",
     "image": "o",
-    "cat": "NCAA",
+    "cat": "Pro League 🇸🇦",
     "eventInfo": {
-      "teamA": "Notre Dame",
-      "teamB": "Iowa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4372/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
-      "eventName": "Notre Dame Fighting Irish vs Iowa Hawkeyes",
+      "teamA": "Al Faisaly",
+      "teamB": "Al-Riyadh",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/56035/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/168088/image",
+      "eventName": "Al Faisaly vs Al-Riyadh",
       "eventType": "null",
       "isHot": "0",
-      "startTime": "2027/01/01 17:00:00 +0000",
-      "endTime": "2027/01/01 20:30:00 +0000"
+      "startTime": "2027/01/02 13:30:00 +0000",
+      "endTime": "2027/01/02 15:35:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
     "formats": [
-      "HBO MAX FHD",
-      "TSN SPORTS FHD",
-      "HBO MAX (ES)",
-      "TSN 3 SPORTS FHD",
-      "TSN 4 SPORTS FHD",
-      "SERVER 1 HD",
-      "LOW QUALITY"
+      "Default"
     ],
     "formatsNew": [
       {
-        "title": "HBO MAX FHD",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50146,
+    "title": "Valladolid vs Burgos",
+    "image": "o",
+    "cat": "LaLiga 2",
+    "eventInfo": {
+      "teamA": "Valladolid",
+      "teamB": "Burgos",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+      "eventName": "Real Valladolid vs Burgos Club de Fútbol",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 17:30:00 +0000",
+      "endTime": "2027/01/02 19:35:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "TSN SPORTS FHD",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
-      },
-      {
-        "title": "HBO MAX (ES)",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50147,
+    "title": "Girona vs Sabadell",
+    "image": "o",
+    "cat": "LaLiga 2",
+    "eventInfo": {
+      "teamA": "Girona",
+      "teamB": "Sabadell",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/24335/image",
+      "eventName": "Girona FC vs CE Sabadell",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 15:15:00 +0000",
+      "endTime": "2027/01/02 17:20:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "TSN 3 SPORTS FHD",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
-      },
-      {
-        "title": "TSN 4 SPORTS FHD",
-        "logo": "https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg"
-      },
-      {
-        "title": "SERVER 1 HD",
+        "title": "Default",
         "logo": ""
-      },
+      }
+    ]
+  },
+  {
+    "id": 50148,
+    "title": "Eibar vs Real Sociedad B",
+    "image": "o",
+    "cat": "LaLiga 2",
+    "eventInfo": {
+      "teamA": "Eibar",
+      "teamB": "Real Sociedad B",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
+      "eventName": "Eibar vs Real Sociedad B",
+      "eventType": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 13:00:00 +0000",
+      "endTime": "2027/01/02 15:05:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "Default"
+    ],
+    "formatsNew": [
       {
-        "title": "LOW QUALITY",
+        "title": "Default",
         "logo": ""
       }
     ]
