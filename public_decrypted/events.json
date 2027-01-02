@@ -167,13 +167,14 @@
     "publish": "1",
     "formats": [
       "WILLOW FHD",
-      "FOX SPORTS FHD",
+      "FOX CRICKET FHD",
       "FANCODE FHD",
+      "SKY CRICKET FHD",
       "WILLOW ALT",
       "TEN SPORTS HD",
+      "TAPMAD - FHD",
       "PTV SPORTS HD",
       "EUROSPORT HD",
-      "TAPMAD FHD",
       "LOW QUALITY"
     ],
     "formatsNew": [
@@ -182,12 +183,16 @@
         "logo": "https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png"
       },
       {
-        "title": "FOX SPORTS FHD",
-        "logo": "https://images.seeklogo.com/logo-png/28/1/fox-sports-logo-png_seeklogo-284763.png"
+        "title": "FOX CRICKET FHD",
+        "logo": "https://yt3.googleusercontent.com/ytc/AIdro_mMJL3P-vcTLif2h4V_S17ksNozzOICQKXMMmfdowlx9Q=s900-c-k-c0x00ffffff-no-rj"
       },
       {
         "title": "FANCODE FHD",
         "logo": "https://m.media-amazon.com/images/I/21K+HipHr6L.png"
+      },
+      {
+        "title": "SKY CRICKET FHD",
+        "logo": ""
       },
       {
         "title": "WILLOW ALT",
@@ -198,15 +203,15 @@
         "logo": ""
       },
       {
+        "title": "TAPMAD - FHD",
+        "logo": ""
+      },
+      {
         "title": "PTV SPORTS HD",
         "logo": ""
       },
       {
         "title": "EUROSPORT HD",
-        "logo": ""
-      },
-      {
-        "title": "TAPMAD FHD",
         "logo": ""
       },
       {
@@ -272,8 +277,8 @@
       "eventType": "null",
       "eventBanner": "https://iili.io/B60OM3Q.gif",
       "isHot": "0",
-      "startTime": "2027/01/02 01:00:00 +0000",
-      "endTime": "2027/01/02 03:30:00 +0000"
+      "startTime": "2027/01/09 01:00:00 +0000",
+      "endTime": "2027/01/09 03:30:00 +0000"
     },
     "adsLimit": "0",
     "publish": "1",
@@ -332,6 +337,50 @@
     "formatsNew": [
       {
         "title": "Default",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": 50019,
+    "title": "United Cup",
+    "image": "o",
+    "cat": "Tennis",
+    "eventInfo": {
+      "teamA": "United Cup",
+      "teamB": "United Cup",
+      "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
+      "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
+      "eventName": "United Cup",
+      "eventType": "null",
+      "eventBanner": "null",
+      "isHot": "0",
+      "startTime": "2027/01/02 02:00:00 +0000",
+      "endTime": "2027/01/02 15:00:00 +0000"
+    },
+    "adsLimit": "0",
+    "publish": "1",
+    "formats": [
+      "SKY TENNIS FHD",
+      "SKY TOP EVENT",
+      "SonyLiv (ENG)",
+      "LOW QUALITY"
+    ],
+    "formatsNew": [
+      {
+        "title": "SKY TENNIS FHD",
+        "logo": ""
+      },
+      {
+        "title": "SKY TOP EVENT",
+        "logo": ""
+      },
+      {
+        "title": "SonyLiv (ENG)",
+        "logo": ""
+      },
+      {
+        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
@@ -444,216 +493,6 @@
       },
       {
         "title": "SERVER 2 HD",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50044,
-    "title": "Pistons vs Magic",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Pistons",
-      "teamB": "Magic",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-      "eventName": "Detroit Pistons vs Orlando Magic",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/02 00:30:00 +0000",
-      "endTime": "2027/01/02 03:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50045,
-    "title": "Raptors vs Clippers",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Raptors",
-      "teamB": "Clippers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-      "eventName": "Toronto Raptors vs Los Angeles Clippers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/02 00:30:00 +0000",
-      "endTime": "2027/01/02 03:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "TSN SPORTS FHD",
-      "TSN 5 SPORTS FHD",
-      "SERVER 1 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "TSN SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "TSN 5 SPORTS FHD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50046,
-    "title": "Bucks vs 76ers",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Bucks",
-      "teamB": "76ers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-      "eventName": "Milwaukee Bucks vs Philadelphia 76ers",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/02 01:00:00 +0000",
-      "endTime": "2027/01/02 04:00:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50048,
-    "title": "Rockets vs Mavericks",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Rockets",
-      "teamB": "Mavericks",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-      "eventName": "Houston Rockets vs Dallas Mavericks",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/02 01:30:00 +0000",
-      "endTime": "2027/01/02 04:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "id": 50049,
-    "title": "Jazz vs Celtics",
-    "image": "o",
-    "cat": "NBA",
-    "eventInfo": {
-      "teamA": "Jazz",
-      "teamB": "Celtics",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-      "eventName": "Utah Jazz vs Boston Celtics",
-      "eventType": "null",
-      "isHot": "0",
-      "startTime": "2027/01/02 02:30:00 +0000",
-      "endTime": "2027/01/02 05:30:00 +0000"
-    },
-    "adsLimit": "0",
-    "publish": "1",
-    "formats": [
-      "SERVER 1 HD",
-      "SERVER 2 HD",
-      "HD QUALITY",
-      "LOW QUALITY"
-    ],
-    "formatsNew": [
-      {
-        "title": "SERVER 1 HD",
-        "logo": ""
-      },
-      {
-        "title": "SERVER 2 HD",
-        "logo": ""
-      },
-      {
-        "title": "HD QUALITY",
-        "logo": ""
-      },
-      {
-        "title": "LOW QUALITY",
         "logo": ""
       }
     ]
